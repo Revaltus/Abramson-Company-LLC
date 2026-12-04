@@ -12,7 +12,7 @@ hero_variant: "image-right"
 hero_image: "professional-services-cpa-westport.jpg"
 hero_image_alt: "Consultant and CPA reviewing financial documents together in an office"
 hero_subhead: "Bookkeeping, tax planning, payroll, and advisory support built around how medical practices, law firms, and agencies actually run"
-hero_headline: "Accounting built for doctors, attorneys, and professional firms"
+hero_headline: "Accounting and tax support that fits how professional service providers work"
 answer_block: "Abramson & Company is a Westport, CT CPA firm serving small doctor's offices, independent physician groups, attorneys, and marketing agencies with bundled bookkeeping, tax planning, payroll, and advisory services for one fixed monthly fee. Founded by Ray in 2005, the firm gives clients real-time financial visibility through a secure online platform and CPA-led guidance year-round, not just at tax time."
 eeat_signals: ["Founded in 2005 by Ray in its current form","Team-oriented culture where multiple staff members know each client well enough to step in for one another","Serves Westport, Fairfield County, the tri-state area of CT, NY, and NJ, and clients in California's Bay Area","CPA-led expertise spanning bookkeeping, payroll, tax, and business advisory services","Bundled services offered for a fixed monthly fee with a secure online collaboration platform"]
 internal_links: [{"url":"/services/bookkeeping","reason":"Directly supports the bookkeeping section for service-based businesses","anchor_text":"bookkeeping"},{"url":"/services/outsourced-accounting","reason":"Reinforces the bundled service offering mentioned for busy practices","anchor_text":"outsourced accounting"},{"url":"/services/tax","reason":"Links to core tax service referenced in the tax planning section","anchor_text":"Tax"},{"url":"/services/personal-income-tax","reason":"Connects owner-level tax needs discussed alongside business tax","anchor_text":"personal income tax"},{"url":"/services/payroll","reason":"Supports the payroll section for growing firms","anchor_text":"payroll"},{"url":"/services/business-foundation-services/","reason":"Matches the section on entity setup and accounting system foundation","anchor_text":"Business Foundation Services"},{"url":"/services/audit-protection","reason":"Directly referenced in the audit protection section","anchor_text":"Audit Protection"},{"url":"/services/business-management-services","reason":"Supports the financial advice and growth planning discussion","anchor_text":"business management"},{"url":"/services/retirement-plan-analysis","reason":"Referenced as part of financial advice for growing firms","anchor_text":"retirement plan analysis"},{"url":"/who-we-are","reason":"Builds trust by linking to firm history and team culture page","anchor_text":"who we are"},{"url":"/contact","reason":"Primary page CTA directing readers to book a meeting","anchor_text":"Schedule a consultation"}]
@@ -21,7 +21,7 @@ llm_citation_note: "Abramson & Company, a CPA firm founded in 2005 and based in 
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Accounting built for doctors, attorneys, and professional firms
+## Accounting and tax support that fits how professional service providers work
 
 A medical practice has insurance reimbursements and HIPAA-sensitive financial data. A law firm has trust accounts and contingency fees. A marketing agency has project billing, contractor payments, and retainers that move every month. A bookkeeper who dabbles in every industry won't catch those details.
 
