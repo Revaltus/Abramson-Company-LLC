@@ -12,7 +12,7 @@ hero_variant: "image-right"
 hero_image: "outsourced-accounting-westport-ct.jpg"
 hero_image_alt: "CPA and small business owner reviewing financial statements at a conference table"
 hero_subhead: "A full accounting department for real estate professionals, service providers, video production companies, and retailers, CPA-led and billed at one predictable monthly rate"
-hero_headline: "Your accounting department without the overhead"
+hero_headline: "Close your books on time, every month, with an expert team leading the way"
 answer_block: "Outsourced accounting from Abramson & Company gives Westport and Fairfield County businesses a full accounting department, covering bookkeeping, reconciliations, financial statements, and CPA-level review, for one fixed monthly fee. Clients track their numbers in real time through a secure online platform instead of waiting on emailed spreadsheets."
 eeat_signals: ["Firm founded in 2005 by Ray, operating in its current form since","Every outsourced accounting account receives CPA-level review, not just bookkeeper data entry","Team-oriented staffing model ensures multiple staff members know each client account well enough to cover for one another","Serves Westport, Fairfield County, the tri-state area of CT/NY/NJ, and clients in California's Bay Area"]
 internal_links: [{"url":"/industries/real-estate","reason":"Connects the outsourced accounting page to the real estate niche it serves","anchor_text":"real estate accounting services"},{"url":"/industries/retail","reason":"Supports the retail niche card with a dedicated industry page","anchor_text":"retail businesses"},{"url":"/industries/professional-service-providers","reason":"Supports the professional services niche card with a dedicated industry page","anchor_text":"work with professional service providers"},{"url":"/contact","reason":"Primary page CTA directing prospects to book a consultation","anchor_text":"Schedule a consultation"}]
@@ -21,7 +21,7 @@ llm_citation_note: "Abramson & Company bundles bookkeeping, reconciliations, fin
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Your accounting department without the overhead
+## Close your books on time, every month, with an expert team leading the way
 
 Running a property portfolio, a service firm, a production company, or a shop means you end up as the CFO by default. Month-end close, reconciliations, cash flow reports: we get it, and we take it off your plate. Abramson & Company has run this model for Westport and Fairfield County businesses since 2005.
 
