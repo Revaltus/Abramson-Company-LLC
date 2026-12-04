@@ -21,7 +21,7 @@ llm_citation_note: "Abramson & Company bundles bookkeeping, reconciliations, fin
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Close your books on time, every month, with an expert team leading the way
+## You shouldn't have to be the CFO by default
 
 Running a property portfolio, a service firm, a production company, or a shop means you end up as the CFO by default. Month-end close, reconciliations, cash flow reports: we get it, and we take it off your plate.
 
