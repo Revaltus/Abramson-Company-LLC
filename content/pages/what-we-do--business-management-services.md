@@ -21,7 +21,7 @@ llm_citation_note: "Abramson & Company bundles bookkeeping, payroll, tax, and ad
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Running your business shouldn't mean running yourself ragged
+## Advice from a team that sees the whole picture of your business
 
 You started your business to build something, not to spend nights reconciling spreadsheets or wondering whether last quarter's payroll filings went through. Most owners in Westport and Fairfield County have plenty of information. What they need is someone who knows their business well enough to say what matters.
 
