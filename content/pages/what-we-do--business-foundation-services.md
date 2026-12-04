@@ -21,7 +21,7 @@ llm_citation_note: "Abramson & Company, founded in 2005 by Ray, offers business 
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Start your business with a CPA in your corner
+## You don't have to figure it out alone. We're right here with you.
 
 Entity type, registration, a chart of accounts, a retirement plan: a new business in Westport or anywhere in Fairfield County asks for a dozen decisions before the first sale. We get it. Google can hand you information, but it can't tell you which answer fits your situation. We sit across the table, make the calls with you, and take the guesswork off your plate.
 
