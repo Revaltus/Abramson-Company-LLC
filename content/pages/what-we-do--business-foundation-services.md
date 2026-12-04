@@ -33,7 +33,7 @@ Entity type, registration, a chart of accounts, a retirement plan: a new busines
 - **Unsure which retirement plan makes sense?** We run a retirement plan analysis so the plan fits your structure and income from the start.
 - **Registration and licensing feel like a maze?** We guide you through Connecticut, New York, or New Jersey requirements, depending on where you set up.
 - **Lenders or partners will check your numbers?** We review your business plan so the figures hold up.
-- **Nobody to call at 10 p.m.?** You get a direct line to a CPA, not a call center.
+- **Nobody to call with questions?** You get a direct line to a CPA, not a call center.
 
 <!-- block: content-split | variant: image-right | image: startup-paperwork-review.jpg | alt: "Small business owner and CPA reviewing startup documents together" | query: "business owner reviewing paperwork consultation" -->
 ## What you walk away with
