@@ -33,7 +33,7 @@ Those small charges add up over a year, and that money could be put to work in w
 
 Subscriptions are designed to be easy to start and easy to forget, so it's understandable when they slip by. Free trials often convert automatically. Cancellation steps can take a few clicks to find. Annual plans renew on dates that rarely make it onto a calendar. And because each charge is small, it doesn't feel urgent.
 
-Businesses can face a version of the same thing. A retail shop might have several overlapping point-of-sale add-ons. A professional services firm might have software licenses added by different team members for different projects, some with similar features. An equine business might use scheduling, invoicing, and client-communication tools that overlap. Nobody signed up for all of it on purpose. It built up as the business grew.
+Businesses can face a version of the same thing. A retail shop might have several overlapping point-of-sale add-ons. A professional services firm might have software licenses added by different team members for different projects, some with similar features. A real estate office might have a CRM, an e-signature platform, and marketing tools that overlap. Nobody signed up for all of it on purpose. It built up as the business grew.
 
 ## Running a subscription audit in under an hour
 
