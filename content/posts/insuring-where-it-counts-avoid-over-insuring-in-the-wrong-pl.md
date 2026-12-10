@@ -14,6 +14,7 @@ secondary_keywords: ["types of insurance for financial protection", "business in
 canonical_url: https://www.abramsonco.com/resources/insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 schema_markup: "FAQPage"
 answer_block: "The right amount of insurance coverage fits the gap between your worst-case financial exposure and what you could comfortably pay out of pocket. Start with your net worth, liquid savings, cash flow, and your family's income needs rather than a generic rule of thumb, and review it at least once a year as your assets and business change."
+faq_block: [{"question":"How much insurance coverage do I need?","answer":"The right amount fits the gap between what you could lose in a worst-case situation and what you could comfortably pay out of pocket. It starts with your net worth, liquid savings, cash flow, and your family's income needs, not a generic rule of thumb. Our firm can help you organize those figures before you talk with an insurance professional."},{"question":"What types of insurance matter most for financial protection?","answer":"For individuals, common categories include health, disability, life insurance if others depend on your income, homeowners or renters, auto, and umbrella liability. Business owners often add general liability, professional liability, commercial property, business interruption, and workers' compensation. The SBA describes these business coverage types, and a licensed insurance professional can confirm what fits."},{"question":"Can I deduct business insurance premiums?","answer":"Premiums for many types of business insurance are generally deductible as ordinary and necessary business expenses, but treatment depends on the type of policy and your circumstances. IRS Publication 535 covers business expenses in detail. Our firm can help you understand how it applies to your business and keep your records organized."},{"question":"Do I need workers' compensation insurance?","answer":"Requirements vary by state and depend on factors such as how many employees you have. Premiums are often tied to payroll, so accurate payroll records matter. Confirm your specific obligations with your state and a licensed insurance professional, and our team can support the payroll side of the process."},{"question":"How often should I review my coverage?","answer":"At least once a year, and any time something significant changes, such as buying a home or property, hiring employees, growing revenue, or changing your business structure. A yearly review works well alongside your tax planning, since both draw on the same financial picture."},{"question":"How can Abramson & Company help me review my insurance needs?","answer":"Our team looks at your full financial picture, including your income, assets, entity structure, and growth plans, so you can have a clearer conversation with your insurance professional. Clients on our business management services get this kind of check-in as part of regular support for one predictable monthly fee."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
@@ -86,3 +87,24 @@ If your business runs on bundled bookkeeping, payroll, and advisory support, thi
 If you're not sure whether your current coverage matches your actual exposure, our firm can help you look at the full financial picture. [Schedule a coverage review conversation](/contact) with our team.
 
 *This article is for general informational purposes only and is not insurance, legal, or tax advice. Rules and requirements change and vary by state and individual circumstances. Please consult a licensed insurance professional, and contact our firm to discuss your specific situation.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How much insurance coverage do I need?**
+A: The right amount fits the gap between what you could lose in a worst-case situation and what you could comfortably pay out of pocket. It starts with your net worth, liquid savings, cash flow, and your family's income needs, not a generic rule of thumb. Our firm can help you organize those figures before you talk with an insurance professional.
+
+**Q: What types of insurance matter most for financial protection?**
+A: For individuals, common categories include health, disability, life insurance if others depend on your income, homeowners or renters, auto, and umbrella liability. Business owners often add general liability, professional liability, commercial property, business interruption, and workers' compensation. The SBA describes these business coverage types, and a licensed insurance professional can confirm what fits.
+
+**Q: Can I deduct business insurance premiums?**
+A: Premiums for many types of business insurance are generally deductible as ordinary and necessary business expenses, but treatment depends on the type of policy and your circumstances. IRS Publication 535 covers business expenses in detail. Our firm can help you understand how it applies to your business and keep your records organized.
+
+**Q: Do I need workers' compensation insurance?**
+A: Requirements vary by state and depend on factors such as how many employees you have. Premiums are often tied to payroll, so accurate payroll records matter. Confirm your specific obligations with your state and a licensed insurance professional, and our team can support the payroll side of the process.
+
+**Q: How often should I review my coverage?**
+A: At least once a year, and any time something significant changes, such as buying a home or property, hiring employees, growing revenue, or changing your business structure. A yearly review works well alongside your tax planning, since both draw on the same financial picture.
+
+**Q: How can Abramson & Company help me review my insurance needs?**
+A: Our team looks at your full financial picture, including your income, assets, entity structure, and growth plans, so you can have a clearer conversation with your insurance professional. Clients on our business management services get this kind of check-in as part of regular support for one predictable monthly fee.
