@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/insuring-where-it-counts-avo
 schema_markup: "FAQPage"
 answer_block: "The right amount of insurance coverage equals the gap between your worst-case financial exposure and what you could realistically pay out of pocket. Calculate it from your net worth, liquid savings, and dependents' income needs rather than a generic multiple of your salary, and reassess it annually as your assets and business change."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Most insurance advice sounds like a shopping list: get life insurance, get disability insurance, get an umbrella policy, get this, get that. That approach treats insurance like a box to check instead of a math problem to solve. The real question isn't which policies exist. It's how much financial exposure you actually carry, and where a loss would actually hurt.
 
 We see this constantly with clients in Westport and across Fairfield County: a family with a modest income but a $2.5 million home carrying a $300,000 umbrella policy, while a business owner generating $400,000 a year in revenue has no disability coverage at all. The first client is probably fine. The second one is one bad diagnosis away from losing the business. Insurance planning done right starts with your balance sheet and your cash flow, not a generic checklist.
