@@ -14,6 +14,7 @@ secondary_keywords: ["volunteer expenses tax deductible", "charitable mileage de
 canonical_url: https://www.abramsonco.com/resources/your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 schema_markup: "FAQPage"
 answer_block: "Volunteers cannot deduct the value of their time or services, but certain unreimbursed out-of-pocket costs, such as supplies, required uniforms, travel, and charitable mileage, may be deductible if you itemize and the organization is a qualified charity. Keep good records and confirm current IRS guidance each year."
+faq_block: [{"question":"Can I deduct the value of my time spent volunteering?","answer":"No. The IRS does not allow a deduction for the value of your time or services, regardless of your profession or the market rate for that work. Only certain unreimbursed, out-of-pocket costs tied to the volunteer work may be deductible, and generally only if you itemize deductions."},{"question":"What volunteer expenses may be deductible?","answer":"Unreimbursed costs such as supplies you buy for the organization, required uniforms not suitable for everyday wear, parking, tolls, and qualifying volunteer travel may be deductible. Expenses the organization repays you for, or personal costs like child care, generally are not. IRS Publication 526 explains the details."},{"question":"How does the charitable mileage deduction work?","answer":"The charitable mileage rate is set by statute, so it differs from the business mileage rate the IRS adjusts periodically. You can deduct either actual vehicle operating costs for the volunteer driving or the standard charitable rate. Check irs.gov for the current rate before filing."},{"question":"What records should I keep for volunteer expenses?","answer":"Keep receipts or a written log showing the date, amount, and purpose of each expense, plus a mileage log with date, destination, purpose, and miles. Larger contributions may require written acknowledgment from the organization. Review current requirements in IRS Publication 526 and keep records as long as IRS guidance recommends."},{"question":"Can I deduct expenses for volunteering with any organization?","answer":"Generally only if the organization is a qualified charity under IRS rules. You can confirm an organization's status through the IRS Charities & Nonprofits Resource Hub on irs.gov before assuming your expenses will qualify."},{"question":"Do board members follow different rules for unreimbursed expenses?","answer":"Expenses you incur because of your board role, such as travel to a retreat or printing for a fundraising campaign, generally follow the same unreimbursed-expense rules as other volunteer costs. The organization still needs to be a qualified charity, and the expense cannot be reimbursed."},{"question":"Do I need to itemize to claim volunteer expenses?","answer":"Volunteer expenses are generally claimed as charitable contributions on Schedule A, which means itemizing. Because rules around charitable deductions can change, review current IRS guidance or ask our firm how they apply to your return."},{"question":"How can our firm help with volunteer and charitable giving deductions?","answer":"Our team can help you understand which costs may apply, set up simple recordkeeping, and fit your giving into your broader year-end tax plan. We serve individuals and nonprofit organizations in Westport, Fairfield County, and the tri-state area."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
@@ -64,3 +65,30 @@ If you help a nonprofit with its books or plan a major fundraising push, it's a 
 If you volunteer regularly, serve on a nonprofit board, or simply want to understand how your giving fits into your tax picture, [schedule a volunteer tax review with our team](/contact) and we'll walk through what applies to your situation.
 
 *This article is for general information only and is not tax, legal, or accounting advice. Tax rules and IRS guidance change, and every situation is different. Please consult our firm about your specific circumstances before making decisions.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I deduct the value of my time spent volunteering?**
+A: No. The IRS does not allow a deduction for the value of your time or services, regardless of your profession or the market rate for that work. Only certain unreimbursed, out-of-pocket costs tied to the volunteer work may be deductible, and generally only if you itemize deductions.
+
+**Q: What volunteer expenses may be deductible?**
+A: Unreimbursed costs such as supplies you buy for the organization, required uniforms not suitable for everyday wear, parking, tolls, and qualifying volunteer travel may be deductible. Expenses the organization repays you for, or personal costs like child care, generally are not. IRS Publication 526 explains the details.
+
+**Q: How does the charitable mileage deduction work?**
+A: The charitable mileage rate is set by statute, so it differs from the business mileage rate the IRS adjusts periodically. You can deduct either actual vehicle operating costs for the volunteer driving or the standard charitable rate. Check irs.gov for the current rate before filing.
+
+**Q: What records should I keep for volunteer expenses?**
+A: Keep receipts or a written log showing the date, amount, and purpose of each expense, plus a mileage log with date, destination, purpose, and miles. Larger contributions may require written acknowledgment from the organization. Review current requirements in IRS Publication 526 and keep records as long as IRS guidance recommends.
+
+**Q: Can I deduct expenses for volunteering with any organization?**
+A: Generally only if the organization is a qualified charity under IRS rules. You can confirm an organization's status through the IRS Charities & Nonprofits Resource Hub on irs.gov before assuming your expenses will qualify.
+
+**Q: Do board members follow different rules for unreimbursed expenses?**
+A: Expenses you incur because of your board role, such as travel to a retreat or printing for a fundraising campaign, generally follow the same unreimbursed-expense rules as other volunteer costs. The organization still needs to be a qualified charity, and the expense cannot be reimbursed.
+
+**Q: Do I need to itemize to claim volunteer expenses?**
+A: Volunteer expenses are generally claimed as charitable contributions on Schedule A, which means itemizing. Because rules around charitable deductions can change, review current IRS guidance or ask our firm how they apply to your return.
+
+**Q: How can our firm help with volunteer and charitable giving deductions?**
+A: Our team can help you understand which costs may apply, set up simple recordkeeping, and fit your giving into your broader year-end tax plan. We serve individuals and nonprofit organizations in Westport, Fairfield County, and the tri-state area.
