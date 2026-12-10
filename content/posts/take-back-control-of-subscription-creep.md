@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/take-back-control-of-subscri
 schema_markup: "FAQPage"
 answer_block: "Subscription creep is the gradual accumulation of small recurring charges that go unreviewed for months or years, often adding up to $2,000 to $7,000 annually. You stop it by auditing three months of statements for every recurring charge, canceling what's unused, and treating remaining subscriptions as a fixed, quarterly-reviewed budget line item instead of background noise."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 A business owner in Westport recently pulled up three months of credit card statements while prepping for a meeting with us and found $340 a month disappearing into fourteen different subscriptions. Some she used daily. Four she couldn't identify at all. That's subscription creep: the slow, near-invisible accumulation of recurring charges that never shows up as one big number, so it never triggers alarm the way a single large purchase would.
 
 The problem isn't the $12 app or the $9 streaming service on its own. It's what happens when a dozen small charges sit quietly on a card for years, renewing automatically, surviving job changes and software upgrades and the point where anyone actually opens the app again. Treat subscription creep as an occasional annoyance and it stays small in your head while growing steadily in your bank account. Treat it as a real budget line item, and it becomes something you can actually manage.
