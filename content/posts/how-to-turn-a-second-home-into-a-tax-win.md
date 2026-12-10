@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/how-to-turn-a-second-home-in
 schema_markup: "FAQPage"
 answer_block: "Whether a second home is taxed as a personal residence or a rental property depends on two counts: rental days and personal-use days. Rent it 14 days or fewer and the income is tax-free with no deductions; rent it 15 or more days and your personal use determines whether losses are deductible or expenses are capped at rental income."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Say a client in Westport buys a place in the Litchfield Hills, or maybe a condo in Stratton, Vermont, planning to use it most weekends and rent it out the rest of the time. The first question isn't "how much can I charge?" It's "how many days am I renting this, and how many days am I using it myself?" Those two numbers, tracked on a calendar, determine whether the IRS treats that property as a personal retreat with a nice tax break attached, or a rental business with income to report and losses to justify. Get the days wrong, or don't track them at all, and you either leave deductions on the table or invite a notice from the IRS.
 
 This is the piece most real estate content skips. Realtors talk about square footage and lake frontage. The tax code talks about days.
