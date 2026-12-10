@@ -70,7 +70,7 @@ This is also where the estate and tax picture connects. Some long-term care expe
 
 Start with three numbers: your current age, your family health history, and a rough estimate of investable assets outside your primary residence. Those three data points determine whether insurance, self-funding, or a blend makes sense, and whether VA benefits apply to anyone in the household. From there, a real plan involves an insurance quote comparison, a savings target tied to actual local care costs, and a benefits eligibility check, not a single decision made in a single afternoon.
 
-This is also a good moment to look at your overall financial picture rather than long-term care in isolation. If retirement income, insurance coverage, and investment allocation haven't been reviewed together recently, a broader [financial planning](/resources/5-tips-to-build-a-healthy-money-mindset-and-grow-your-finances) conversation often surfaces gaps that a long-term care discussion alone would miss.
+This is also a good moment to look at your overall financial picture rather than long-term care in isolation. If retirement income, insurance coverage, and investment allocation haven't been reviewed together recently, a broader financial planning conversation often surfaces gaps that a long-term care discussion alone would miss.
 
 Long-term care is one of the biggest unbudgeted expenses a family can face, and funding decisions work best when they're made well before they're needed. If you'd like help building a plan that blends insurance, savings, and any available benefits into one coordinated strategy, our firm is here to help. [Schedule a long-term care planning conversation](/contact) and we'll talk through your situation together.
 
