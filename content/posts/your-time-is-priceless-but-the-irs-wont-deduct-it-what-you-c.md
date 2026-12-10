@@ -19,7 +19,7 @@ faq_block: [{"question":"Can I deduct the value of my time spent volunteering?",
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
 
-Say you spend a season coordinating a food drive at a local church in Westport. Or maybe you give your weekends to an equine rescue and assume nothing you spend along the way could possibly count. Both situations lead to the same mix-up, and it's one of the most common tax questions our team hears during tax season.
+Maybe you spent a season coordinating a food drive at a local church in Westport. Or you give your weekends to an equine rescue and assume nothing you spend along the way could possibly count. Both situations lead to the same mix-up, and it's one of the most common tax questions our team hears during tax season.
 
 Here's the short version: the IRS does not allow a deduction for the value of your time or services, no matter how skilled you are or how many hours you give. But certain costs you pay out of pocket while volunteering for a qualified organization may be deductible if you itemize and keep the right records. Rules can change from year to year, so it helps to know which costs generally count, which don't, and where to confirm the latest guidance.
 
