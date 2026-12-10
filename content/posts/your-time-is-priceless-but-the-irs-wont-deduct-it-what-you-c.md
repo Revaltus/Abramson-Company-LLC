@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/your-time-is-priceless-but-t
 schema_markup: "FAQPage"
 answer_block: "Volunteers cannot deduct the value of their time or services, but unreimbursed out-of-pocket costs, such as supplies, uniforms, travel, and mileage at 14 cents per mile, are deductible if you itemize and the organization is a qualified 501(c)(3). Expenses of $250 or more require a written acknowledgment from the organization."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 A client called us last April convinced she deserved a deduction for the 200 hours she spent coordinating a food drive at her church in Westport. Another client swore the opposite: that none of what he'd spent volunteering at an equine rescue in Wilton could possibly count. Both were partly right and partly wrong, and that mix-up is one of the most common tax questions we hear between January and April.
 
 Here's the short version: the IRS will never let you deduct the value of your time or services, no matter how skilled you are or how many hours you gave. But the money you spend out of pocket while doing that volunteer work, for a qualified organization, is often deductible if you itemize and keep the right paperwork. The confusion isn't really about the law. It's about which costs count, which don't, and what records the IRS expects to see if it asks.
