@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/why-tax-advantaged-planning-
 schema_markup: "FAQPage"
 answer_block: "Planning for unexpected medical expenses works best when a cash reserve is paired with tax-advantaged tools: an HSA for pretax savings and tax-free withdrawals, itemized deductions for costs exceeding 7.5% of adjusted gross income, and FSA timing for predictable procedures. Together these reduce the actual tax liability tied to a medical crisis, not just the cash-flow timing."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 A torn ACL, a surprise diagnosis, an ER visit for a child's broken arm: these show up without warning, and the bill that follows often has more zeros than the emergency fund built to cover it. The Federal Reserve's [Report on the Economic Well-Being of U.S. Households](https://www.federalreserve.gov/publications/report-economic-well-being-us-households.htm) has repeatedly found that roughly one in three adults would struggle to cover a $400 unplanned expense using cash or its equivalent. A medical bill running into the thousands is a different order of problem. Building a cash cushion matters, but cash alone doesn't touch the tax code, and the tax code is where the real, permanent savings sit.
 
 We talk to clients across Westport and Fairfield County who did everything the personal finance articles told them to do. They saved three to six months of expenses. Then a hospital stay or a surgery still knocked them sideways, because a savings account doesn't reduce what you owe in taxes, and it doesn't stretch nearly as far once a deductible, coinsurance, and out-of-network bills start stacking up. The clients who come through a medical crisis in better financial shape are almost always the ones who had a tax strategy in place before the bill arrived, not just a balance in checking.
