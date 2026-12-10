@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/burnout-isnt-a-business-stra
 schema_markup: "FAQPage"
 answer_block: "Self-care for business owners protects the judgment and decision-making capacity a business depends on, since exhausted owners make more costly mistakes with taxes, payroll, and contracts. Building rest, delegation, and CPA-led support into a growth plan is a financial safeguard, not an indulgence."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Ray started Abramson & Company in 2005 after watching too many good business owners run themselves into the ground trying to prove they could do it all. Twenty years later, the conversation hasn't changed much. A retail owner in downtown Westport works six days a week through the holiday season and calls it dedication. A real estate agent in Fairfield County answers calls at 9 p.m. because a deal might fall apart if she doesn't. An equine business owner does the books at midnight after a full day in the barn, because that's the only quiet hour she has. Every one of them would tell you exhaustion is just the cost of doing business.
 
 It isn't. It's a cost to the business, and it shows up on the balance sheet whether an owner tracks it or not. Missed deadlines, late fees, a payroll mistake that triggers a state notice, a contract signed without reading the fine print because it's 11 p.m. and the owner just wants to be done. None of that is a strategy problem. It's a capacity problem, and capacity is something a CPA firm can actually help protect.
@@ -51,16 +54,12 @@ Owners serving clients across the tri-state area, from Fairfield County to the B
 
 ## Common Questions
 
-**Is self-care really a financial issue, or is that a stretch?**
-It's a financial issue in a direct, measurable way. Decision fatigue leads to missed deadlines, penalty payments, bad hires, and contracts signed without proper review. A CPA who sees the downstream cost of these mistakes across dozens of clients a year has a clear view of how burnout turns into real dollars.
+**Is self-care really a financial issue, or is that a stretch**?It's a financial issue in a direct, measurable way. Decision fatigue leads to missed deadlines, penalty payments, bad hires, and contracts signed without proper review. A CPA who sees the downstream cost of these mistakes across dozens of clients a year has a clear view of how burnout turns into real dollars.
 
-**How much time off is realistic for a small business owner?**
-There's no universal number, but the principle matters more than the count: time off needs to be scheduled in advance and protected the same way a tax deadline is protected. Owners who wait for a slow month to finally rest usually find that month never comes.
+**How much time off is realistic for a small business owner**?There's no universal number, but the principle matters more than the count: time off needs to be scheduled in advance and protected the same way a tax deadline is protected. Owners who wait for a slow month to finally rest usually find that month never comes.
 
-**What's the fastest way to reduce financial stress without hiring a full accounting department?**
-Bundling bookkeeping, payroll, and tax planning with one CPA-led team, rather than piecing together separate vendors, cuts down on both cost and mental overhead. A fixed monthly fee also means an owner can ask a quick question without worrying about a surprise bill.
+**What's the fastest way to reduce financial stress without hiring a full accounting department**?Bundling bookkeeping, payroll, and tax planning with one CPA-led team, rather than piecing together separate vendors, cuts down on both cost and mental overhead. A fixed monthly fee also means an owner can ask a quick question without worrying about a surprise bill.
 
-**Does this apply to solo entrepreneurs, or just larger companies with staff?**
-It applies especially to solo entrepreneurs and owner-operators, since there's no one else to catch a missed deadline or a bookkeeping error. Influencers, video production freelancers, and single-agent real estate businesses are some of the clients who benefit most from having a second set of eyes on the numbers.
+**Does this apply to solo entrepreneurs, or just larger companies with staff**?It applies especially to solo entrepreneurs and owner-operators, since there's no one else to catch a missed deadline or a bookkeeping error. Influencers, video production freelancers, and single-agent real estate businesses are some of the clients who benefit most from having a second set of eyes on the numbers.
 
 If running the business is starting to run you, that's worth a conversation before it turns into a bigger problem. [Contact Abramson & Company](/contact) to talk through what a bundled, CPA-led approach to bookkeeping, payroll, and tax planning could take off your plate this year.
