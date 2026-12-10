@@ -75,7 +75,7 @@ Here's a quick reference for where different situations tend to land:
 
 ## Keep records before the IRS asks for them
 
-Every scenario above depends on documentation. Training records, incident logs, a written security policy, or a breeding license all help show the dog's role if the IRS ever asks. Our firm helps clients across Westport and Fairfield County put good records in place early, so there's less to worry about later. If you've already claimed dog-related costs and want to feel confident in the support, our [audit protection](/services/audit-protection) service can help.
+Every scenario above depends on documentation. Training records, incident logs, a written security policy, or a breeding license all help show the dog's role if the IRS ever asks. Our firm helps clients across Westport and Fairfield County put good records in place early, so there's less to worry about later. If you've already claimed dog-related costs and want to feel confident in the support, our team is happy to take a second look with you.
 
 If you're wondering whether your dog-related expenses, or any other gray-area cost, belong on your return, our CPA-led team is happy to review your situation and talk it through with you. [Get in touch](/contact) and our firm will help you sort out what applies.
 
