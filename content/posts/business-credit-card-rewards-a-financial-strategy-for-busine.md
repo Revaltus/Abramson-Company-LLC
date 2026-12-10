@@ -57,7 +57,7 @@ Rewards can raise a few bookkeeping questions worth planning for:
 - Redeemed points for travel or gift cards can be missed in the books, which makes your financial picture less complete.
 - When several team members hold cards on one account, it takes a clear process to match each charge to the right client or project.
 
-A simple, consistent system makes all of this easier. Our [bookkeeping](/services/bookkeeping) clients work with their books on a secure online platform in real time, so card activity and rewards can be reviewed together with the rest of their financials. For businesses managing several cards, team members, and vendors, our [outsourced accounting](/services/outsourced-accounting) service includes account reconciliation as part of a bundled, fixed monthly fee.
+A simple, consistent system makes all of this easier. Our clients work with their books on a secure online platform in real time, so card activity and rewards can be reviewed together with the rest of their financials. For businesses managing several cards, team members, and vendors, our [outsourced accounting](/services/outsourced-accounting) service includes account reconciliation as part of a bundled, fixed monthly fee.
 
 ## Choosing the right card for your business
 
