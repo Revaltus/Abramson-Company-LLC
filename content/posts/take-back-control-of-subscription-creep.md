@@ -19,7 +19,7 @@ faq_block: [{"question":"What exactly is subscription creep?","answer":"Subscrip
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
 
-When was the last time you looked at what leaves your account every month without you lifting a finger? For most of us, it's been a while. Streaming plans, software licenses, memberships, and app renewals tend to pile up quietly, and that's what we call subscription creep. No single charge feels big enough to worry about, so none of them get the attention a larger purchase would.
+When was the last time you reviewed what leaves your bank account every month? For most of us, it's been a while. Streaming plans, software licenses, memberships, and app renewals tend to pile up quietly, and that's what we call subscription creep. No single charge feels big enough to worry about, so none of them get the attention a larger purchase would.
 
 It's easy to see how it happens. Charges renew automatically, carry on through job changes and software upgrades, and keep going long after anyone opens the app. The good news is that it's very manageable. Treat subscriptions as a regular budget line item, and they become something you can see and plan for.
 
