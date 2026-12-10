@@ -14,6 +14,7 @@ secondary_keywords: ["long-term care insurance vs self-funding", "veterans aid a
 canonical_url: https://www.abramsonco.com/resources/long-term-care-how-you-can-financially-prepare-for-the-expen
 schema_markup: "FAQPage"
 answer_block: "Long-term care planning costs are best managed years in advance through a blend of insurance purchased while still insurable, dedicated savings earmarked for care, and benefits like VA Aid and Attendance for eligible veterans and spouses, rather than paid for out of pocket after a crisis hits."
+faq_block: [{"question":"What does long-term care typically involve financially?","answer":"Costs depend on the type of care, such as a nursing home, assisted living, or home health aides, plus the hours and skill level needed and where you live. In Fairfield County, local wages and demand can push costs higher. Because care can last several years, planning ahead matters more than any single estimate."},{"question":"Is long-term care insurance worth considering later in life?","answer":"It depends on your health, your family history, and how much of your estate you want to protect. Underwriting and pricing can change with age and health, so comparing quotes earlier is worthwhile. A combined life and long-term care product or a self-funding approach may fit better in some situations."},{"question":"What is the difference between long-term care insurance and self-funding?","answer":"Insurance transfers part of the risk to a carrier under defined policy terms and requires qualifying medically. Self-funding means earmarking savings or investments, which offers flexibility but depends on market performance and discipline. Many families combine both so one strategy is not carrying all the risk."},{"question":"Can veterans get help paying for long-term care?","answer":"Eligible wartime veterans and surviving spouses may qualify for the VA Aid and Attendance and Housebound benefit, an increased pension for those who need help with daily activities or are housebound. Eligibility depends on service dates, income, medical expenses, and net worth. Current rules are published at va.gov."},{"question":"Are long-term care expenses tax deductible?","answer":"Some long-term care costs and qualified insurance premiums may count as medical expenses on your tax return if you itemize and they exceed the threshold set by the IRS. Limits change, so review IRS Publication 502 at irs.gov and talk with our firm about how it applies to you."},{"question":"How do I start planning for long-term care?","answer":"Begin by gathering the basics: your age, your family health history, and a general picture of your investable assets. From there, compare insurance options, decide how much to earmark in savings, and check benefit eligibility. Our firm can help you fit these pieces into your overall financial and tax plan."},{"question":"Why plan for long-term care alongside tax and retirement planning?","answer":"Long-term care decisions touch retirement income, investment allocation, estate goals, and potential deductions. Looking at them together helps avoid gaps and surprises. Our team can help coordinate these pieces so your long-term care plan supports your broader goals."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
@@ -74,3 +75,27 @@ This is also a good moment to look at your overall financial picture rather than
 Long-term care is one of the biggest unbudgeted expenses a family can face, and funding decisions work best when they're made well before they're needed. If you'd like help building a plan that blends insurance, savings, and any available benefits into one coordinated strategy, our firm is here to help. [Schedule a long-term care planning conversation](/contact) and we'll talk through your situation together.
 
 *This content is for general informational purposes only and is not tax, legal, insurance, or investment advice. Tax rules, VA benefit rules, and program details change, and every situation is different. Please consult with our firm and review current guidance at irs.gov and va.gov before making decisions.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What does long-term care typically involve financially?**
+A: Costs depend on the type of care, such as a nursing home, assisted living, or home health aides, plus the hours and skill level needed and where you live. In Fairfield County, local wages and demand can push costs higher. Because care can last several years, planning ahead matters more than any single estimate.
+
+**Q: Is long-term care insurance worth considering later in life?**
+A: It depends on your health, your family history, and how much of your estate you want to protect. Underwriting and pricing can change with age and health, so comparing quotes earlier is worthwhile. A combined life and long-term care product or a self-funding approach may fit better in some situations.
+
+**Q: What is the difference between long-term care insurance and self-funding?**
+A: Insurance transfers part of the risk to a carrier under defined policy terms and requires qualifying medically. Self-funding means earmarking savings or investments, which offers flexibility but depends on market performance and discipline. Many families combine both so one strategy is not carrying all the risk.
+
+**Q: Can veterans get help paying for long-term care?**
+A: Eligible wartime veterans and surviving spouses may qualify for the VA Aid and Attendance and Housebound benefit, an increased pension for those who need help with daily activities or are housebound. Eligibility depends on service dates, income, medical expenses, and net worth. Current rules are published at va.gov.
+
+**Q: Are long-term care expenses tax deductible?**
+A: Some long-term care costs and qualified insurance premiums may count as medical expenses on your tax return if you itemize and they exceed the threshold set by the IRS. Limits change, so review IRS Publication 502 at irs.gov and talk with our firm about how it applies to you.
+
+**Q: How do I start planning for long-term care?**
+A: Begin by gathering the basics: your age, your family health history, and a general picture of your investable assets. From there, compare insurance options, decide how much to earmark in savings, and check benefit eligibility. Our firm can help you fit these pieces into your overall financial and tax plan.
+
+**Q: Why plan for long-term care alongside tax and retirement planning?**
+A: Long-term care decisions touch retirement income, investment allocation, estate goals, and potential deductions. Looking at them together helps avoid gaps and surprises. Our team can help coordinate these pieces so your long-term care plan supports your broader goals.
