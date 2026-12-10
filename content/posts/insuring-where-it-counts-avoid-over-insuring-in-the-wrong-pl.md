@@ -46,8 +46,7 @@ If you run a business, your personal and business insurance needs belong in the 
 
 - **Real estate:** liability can arise whenever a property is shown or managed.
 - **Retail:** inventory, customer injury, and workers' compensation obligations may apply once you hire employees.
-- **Equine:** boarding and training operations can carry liability that general policies don't contemplate.
-- **Influencers and content creators:** valuable equipment taken on location may not be covered by a standard business policy.
+- **Professional services:** claims of negligent advice or a missed deadline can arise from the work you deliver for clients.
 
 The [U.S. Small Business Administration](https://www.sba.gov) describes common business coverage types, including general liability, professional liability, commercial property, business interruption, and workers' compensation. Requirements vary by state, industry, and number of employees, so confirm what applies to you with a licensed insurance professional. This framework can help you think through each category:
 
@@ -80,7 +79,7 @@ Run this exercise once a year, ideally when you do your tax planning:
 4. Compare that estimate to your current policy limits.
 5. Flag any gap, and any overlap where two policies cover the same exposure.
 
-For business owners in real estate, retail, or professional services, this exercise should happen alongside your annual tax and cash flow review, not as a separate errand. Our firm already knows your revenue, your entity structure, and your growth plans, which makes it easier to see where coverage and finances line up. Our team works this way with clients across [real estate](/industries/real-estate) and other niche industries, because coverage decisions and tax decisions draw on the same financial picture.
+For business owners in real estate, retail, or professional services, this exercise should happen alongside your annual tax and cash flow review, not as a separate errand. Our firm already knows your revenue, your entity structure, and your growth plans, which makes it easier to see where coverage and finances line up. Our team works this way with clients across [real estate](/industries/real-estate), professional services, and retail, because coverage decisions and tax decisions draw on the same financial picture.
 
 If your business runs on bundled bookkeeping, payroll, and advisory support, this kind of annual review is already part of the rhythm. Clients on our [business management services](/services/business-management-services) get this risk conversation built into their regular check-ins, for one predictable monthly fee, instead of a once-a-decade scramble after something goes wrong.
 
