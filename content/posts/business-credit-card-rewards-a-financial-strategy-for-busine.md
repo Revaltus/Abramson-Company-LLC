@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/business-credit-card-rewards
 schema_markup: "FAQPage"
 answer_block: "Business credit card rewards are generally not taxable because the IRS treats them as a rebate on purchases rather than income, though redeemed rewards should reduce the deductible cost of the purchase. The best strategy matches a card's bonus categories to your actual spending pattern and keeps rewards activity reconciled cleanly in your bookkeeping."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 A Westport retailer we work with put $340,000 through a single business credit card last year, almost all of it inventory and shipping costs. A real estate agent down the street put barely $18,000 through hers, mostly gas and client dinners. Both asked us the same question: is my card actually working for me? The answer has less to do with which card has the flashiest sign-up bonus and more to do with matching the card's reward structure to how your business actually spends money.
 
 Most business owners treat credit card rewards as a nice-to-have, something that shows up as a statement credit around tax season and gets forgotten. That's a missed opportunity. Used deliberately, a business credit card program is a cash-flow tool and, in some cases, a tax-planning lever. Used carelessly, it becomes a bookkeeping headache that your CPA has to untangle every March.
