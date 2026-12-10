@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/strategically-balancing-your
 schema_markup: "FAQPage"
 answer_block: "A balanced investment portfolio requires ongoing rebalancing because market growth causes asset allocations to drift over time, quietly increasing risk beyond what an investor originally chose. Regular, tax-aware rebalancing, ideally reviewed alongside a CPA who understands both your investments and your tax situation, keeps a portfolio aligned with actual goals and risk tolerance rather than whatever the market happened to do last."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 A client came to us three years ago with a portfolio that looked great on paper: steady returns, a name-brand fund lineup, nothing dramatic. When we pulled it apart, it turned out the equity allocation had drifted from 65% to nearly 82% because he hadn't touched it since 2019. He wasn't wrong to like the returns. But he was carrying far more risk than he realized, and one bad quarter would have hit him much harder than he expected. That's the quiet cost of "set it and forget it" investing: it feels responsible because you're not making impulsive trades, but the portfolio is drifting anyway, just without anyone watching.
 
 A balanced investment portfolio isn't a single decision you make once and revisit at retirement. It's a discipline, closer to maintaining a house than framing a photograph. Markets move, some holdings grow faster than others, and your own life changes shape what "balanced" even means for you. Skipping the maintenance doesn't preserve your original strategy. It slowly replaces it with something else.
