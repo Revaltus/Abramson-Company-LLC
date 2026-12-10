@@ -43,7 +43,7 @@ In general, the two paths work differently:
 - **Buying:** the business-use portion of a vehicle may be recovered through depreciation. Heavier vehicles that meet IRS weight and use requirements may qualify for faster write-offs under Section 179, while lighter passenger vehicles are subject to annual limits.
 - **Leasing:** the business-use portion of lease payments is generally deductible, and the IRS may require a small income adjustment for higher-value vehicles. The deduction tends to be steady and straightforward to track.
 
-Neither path is automatically better. Someone who likes to change vehicles often and prefers predictable deductions may lean toward leasing. Someone who plans to keep a work vehicle for many years and wants to use depreciation may lean toward buying. Our firm can help you look at how each option fits your entity type, your overall tax picture, and your plans through our [tax planning](/services/tax) services.
+Neither path is automatically better. Someone who likes to change vehicles often and prefers predictable deductions may lean toward leasing. Someone who plans to keep a work vehicle for many years and wants to use depreciation may lean toward buying. Our firm can help you look at how each option fits your entity type, your overall tax picture, and your plans through our [tax planning](/services/tax-plus/) services.
 
 ## The cash flow test that matters more than the payment
 
