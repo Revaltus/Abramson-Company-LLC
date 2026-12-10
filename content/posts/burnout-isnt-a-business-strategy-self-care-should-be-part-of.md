@@ -19,7 +19,7 @@ faq_block: [{"question":"Is self-care really a business and financial issue?","a
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
 
-Abramson & Company has supported business owners since 2005, and one theme comes up again and again: many hardworking owners feel they have to do it all. Think of a retail owner in downtown Westport working six days a week through the holiday season. Or a real estate professional in Fairfield County answering calls at 9 p.m. because a deal might slip away. Or an equine business owner doing the books late at night after a full day in the barn. These are hypothetical examples, but they may feel familiar, and the dedication behind them is admirable.
+Abramson & Company has supported business owners since 2005, and one theme comes up again and again: many hardworking owners feel they have to do it all. You may know the picture well: a retail owner in downtown Westport working six days a week through the holiday season, a real estate professional in Fairfield County taking calls at 9 p.m. because a deal might slip away, or an equine business owner doing the books late at night after a full day in the barn. If any of that sounds familiar, you're in good company, and the dedication behind it is admirable.
 
 Still, exhaustion can carry a cost for the business. Missed deadlines, late fees, payroll errors, or a contract signed in a hurry can all follow a long stretch of overwork. That is less a strategy problem than a capacity problem, and capacity is something our team can help protect.
 
