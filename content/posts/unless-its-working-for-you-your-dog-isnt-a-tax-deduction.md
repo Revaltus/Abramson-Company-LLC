@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/unless-its-working-for-you-y
 schema_markup: "FAQPage"
 answer_block: "A dog care tax deduction is rarely available for a family pet, but it can apply in specific cases: guard dogs protecting a business (Publication 535), guide dogs for medical needs (Publication 502), or dogs central to a profit-driven business like breeding or content creation. Documentation of the dog's business or medical role is what separates a valid deduction from a denied one."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 If you've ever joked that your golden retriever should count as a dependent, you're not alone, and you're not entirely wrong to wonder. Dog-related costs add up fast: food, vet bills, boarding, training. Somewhere along the way, a lot of pet owners start Googling whether any of it is deductible. Mostly, the answer is no. But not always, and the exceptions are specific enough that it's worth knowing exactly where the line sits before you claim anything on a return.
 
 At Abramson & Company, we work with small business owners across Westport, CT and Fairfield County who run warehouses, retail shops, farms, and video production companies, several of which involve actual working animals. We also field the occasional question from someone who just really loves their dog and wants to know if the IRS shares the feeling. It doesn't, not by default. But there are legitimate paths to a dog care tax deduction, a guard dog business expense, or a service animal tax deduction, and this post walks through each one.
