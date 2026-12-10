@@ -25,7 +25,7 @@ Many business owners think of credit card rewards as a nice extra that shows up 
 
 ## Why rewards deserve a real strategy, not an afterthought
 
-Rewards are most useful when a card's bonus categories line up with where your money goes. A video production company with frequent equipment rentals and travel will likely want a different card than a professional service provider whose main expenses are software subscriptions and contractors. A card built around categories you rarely use simply won't give you much back.
+Rewards are most useful when a card's bonus categories line up with where your money goes. A real estate agent with frequent travel and client meals will likely want a different card than a professional service provider whose main expenses are software subscriptions and contractors. A card built around categories you rarely use simply won't give you much back.
 
 Cash flow matters too. Some business cards offer introductory financing terms or a longer window before payment is due, which can help smooth out uneven months, something many retail businesses experience between the holiday season and the slower weeks that follow. Always read the current card terms carefully, since they vary by issuer and can change.
 
@@ -43,9 +43,7 @@ Before comparing cards, pull several months of spending from your bookkeeping so
 |---|---|
 | Inventory, wholesale purchases, shipping (retail) | Flat-rate cash back or category bonuses on shipping and vendor payments |
 | Travel, client meals, mileage (real estate, professional services) | Travel and dining multipliers, airport lounge access, no foreign transaction fees |
-| Equipment rentals, software, contractor payments (video production) | Rotating category bonuses or high flat rates on general business purchases |
-| Boarding, feed, veterinary supplies (equine businesses) | Cards with strong general merchandise categories, since specialty suppliers rarely fall into standard bonus categories |
-| Ad spend, platform fees, shipping to fans or followers (influencers) | Cards rewarding digital advertising and online purchases |
+| Equipment rentals, software, contractor payments (professional services) | Rotating category bonuses or high flat rates on general business purchases |
 
 A single card rarely covers every category well, so some businesses use two: one for everyday recurring spending and another for a specific category such as advertising or travel. That approach works best when the bookkeeping stays organized, which is the next piece of the puzzle.
 
