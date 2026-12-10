@@ -56,14 +56,6 @@ We like to hear from clients before a decision, not after. That is the approach 
 
 Our secure online platform lets clients upload medical bills, HSA statements, and receipts throughout the year, so records are organized and ready when tax time arrives. Combined with personalized tax strategies and a fixed monthly fee that bundles bookkeeping, payroll, tax, and business advisory services, our team keeps the whole picture in one place.
 
-## Common Questions
+A medical event is stressful enough without worrying about tax deadlines. If you would like a plan that fits your health coverage, income, and filing situation, [contact our team](/contact) and we'll walk through it together.
 
-**What's the single most effective step to reduce the cost of an unexpected medical bill**?Maxing out an HSA if you're on a high-deductible health plan is usually the highest-leverage move, since it reduces taxable income immediately and the funds withdraw tax-free for qualified expenses. Pairing that with careful tracking of deductible medical costs under IRS Publication 502 covers the two biggest levers most households never use.
-
-**How much can I contribute to an HSA**?For 2024, the limits are $4,150 for self-only coverage and $8,300 for family coverage, plus a $1,000 catch-up contribution if you're 55 or older. You need to be enrolled in a qualifying high-deductible health plan to contribute.
-
-**Are health insurance premiums tax deductible**?If you're self-employed, premiums may be deductible above the line in many cases. If you're an employee itemizing deductions, premiums paid with after-tax dollars can count toward the medical expense deduction once total unreimbursed costs exceed 7.5% of adjusted gross income, per IRS Publication 502.
-
-**Can I deduct medical expenses I put on a credit card but haven't paid off yet**?Yes. IRS Publication 502 treats the expense as paid on the date it's charged, not the date the card balance is paid off, so a bill charged in December counts toward that tax year even if it takes months to pay down.
-
-A medical crisis is stressful enough without discovering after the fact that a deduction or contribution window has already closed. If you want a plan that accounts for your actual health coverage, income, and filing situation before the next bill arrives, [contact our team](/contact) and we'll walk through it together.
+*This article is for general information only and is not tax, legal, or medical advice. Tax rules, limits, and thresholds change, and your situation is unique. Please consult our firm or review current guidance at irs.gov before making decisions.*
