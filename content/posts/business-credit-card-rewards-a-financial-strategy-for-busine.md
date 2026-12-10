@@ -14,6 +14,7 @@ secondary_keywords: ["best business credit card for small business taxes", "are 
 canonical_url: https://www.abramsonco.com/resources/business-credit-card-rewards-a-financial-strategy-for-busine
 schema_markup: "FAQPage"
 answer_block: "Rewards earned on ordinary business purchases are often treated as a rebate on those purchases rather than income, while other payments, such as referral bonuses, can be treated differently. A strong strategy matches a card's bonus categories to how your business actually spends and keeps rewards activity organized in your bookkeeping. Our firm can help you apply the rules to your situation."
+faq_block: [{"question":"Are business credit card rewards taxable?","answer":"Rewards earned on ordinary business purchases are often treated as a rebate on those purchases rather than income. Other payments, such as referral bonuses, can be treated differently. Because the details depend on how a reward is earned and paid, our firm can help you apply the current IRS guidance to your situation."},{"question":"How do I choose a business credit card based on my spending?","answer":"Start by reviewing several months of spending in your bookkeeping records. Then look for a card whose bonus categories match where your business spends most, and consider payment terms, fees, and whether the card works with your accounting software. Our team can help you compare options."},{"question":"Does redeeming rewards affect my deductible expenses?","answer":"It can. When a rebate or statement credit reduces what you paid for a deductible purchase, the deductible cost may be reduced too. How this applies depends on the type of reward and your records, so our firm can review it with you at tax time."},{"question":"Should I use one card or multiple cards for my business?","answer":"Multiple cards can make sense when one category, such as advertising or travel, is large enough to justify a specialized rewards card. The tradeoff is added reconciliation, which is easier with an organized bookkeeping system and a secure online platform that keeps card activity in one place."},{"question":"How should card rewards be recorded in my books?","answer":"Rewards should be recorded consistently so your financial statements stay accurate. Statement credits are often handled as a reduction to an expense, and redeemed points should be tracked rather than left out. Our bookkeeping and outsourced accounting services can build this into your regular process."},{"question":"Can a business card help with cash flow?","answer":"Some cards offer payment terms that can help smooth uneven months, which many seasonal businesses appreciate. Terms vary by issuer and can change, so read the current details carefully. The SBA's guide to managing your finances is a helpful resource, and our firm can talk through how a card fits your cash flow plan."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
@@ -75,3 +76,24 @@ This decision also ties into broader tax planning. Organized card records make y
 If you'd like help matching a card to your business and keeping rewards organized in your books, [contact us](/contact) and our team will walk through it with you.
 
 *This article is for general informational purposes only and is not tax, legal, or financial advice. Tax rules and card terms change and every situation is different, so please speak with our firm before making decisions based on this content.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Are business credit card rewards taxable?**
+A: Rewards earned on ordinary business purchases are often treated as a rebate on those purchases rather than income. Other payments, such as referral bonuses, can be treated differently. Because the details depend on how a reward is earned and paid, our firm can help you apply the current IRS guidance to your situation.
+
+**Q: How do I choose a business credit card based on my spending?**
+A: Start by reviewing several months of spending in your bookkeeping records. Then look for a card whose bonus categories match where your business spends most, and consider payment terms, fees, and whether the card works with your accounting software. Our team can help you compare options.
+
+**Q: Does redeeming rewards affect my deductible expenses?**
+A: It can. When a rebate or statement credit reduces what you paid for a deductible purchase, the deductible cost may be reduced too. How this applies depends on the type of reward and your records, so our firm can review it with you at tax time.
+
+**Q: Should I use one card or multiple cards for my business?**
+A: Multiple cards can make sense when one category, such as advertising or travel, is large enough to justify a specialized rewards card. The tradeoff is added reconciliation, which is easier with an organized bookkeeping system and a secure online platform that keeps card activity in one place.
+
+**Q: How should card rewards be recorded in my books?**
+A: Rewards should be recorded consistently so your financial statements stay accurate. Statement credits are often handled as a reduction to an expense, and redeemed points should be tracked rather than left out. Our bookkeeping and outsourced accounting services can build this into your regular process.
+
+**Q: Can a business card help with cash flow?**
+A: Some cards offer payment terms that can help smooth uneven months, which many seasonal businesses appreciate. Terms vary by issuer and can change, so read the current details carefully. The SBA's guide to managing your finances is a helpful resource, and our firm can talk through how a card fits your cash flow plan.
