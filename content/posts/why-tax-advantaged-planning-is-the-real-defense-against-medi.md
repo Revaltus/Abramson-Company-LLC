@@ -14,6 +14,7 @@ secondary_keywords: ["HSA tax benefits", "medical expense tax deduction", "emerg
 canonical_url: https://www.abramsonco.com/resources/why-tax-advantaged-planning-is-the-real-defense-against-medi
 schema_markup: "FAQPage"
 answer_block: "Planning for unexpected medical expenses works best when a cash reserve is paired with tax-advantaged tools: an HSA for pretax savings and tax-free withdrawals for qualified expenses, the itemized medical deduction for unreimbursed costs above the IRS threshold, and FSA timing for predictable care. Current limits and rules are published by the IRS, and our firm can help you apply them to your situation."
+faq_block: [{"question":"What is the best way to plan for unexpected medical expenses?","answer":"A strong plan pairs a cash reserve with tax-advantaged tools. Savings help with timing, while an HSA, the itemized medical deduction, and FSA contributions may lower the taxes tied to medical costs. Which tools fit best depends on your coverage, income, and filing situation, and our firm can help you sort that out."},{"question":"How do HSA tax benefits work?","answer":"If you are covered by a qualifying high-deductible health plan, HSA contributions are generally pretax, the balance can grow tax-free, and withdrawals for qualified medical expenses are generally tax-free. Unused funds roll over each year. The IRS sets annual contribution limits, so check irs.gov for the current figures."},{"question":"Can I deduct medical expenses on my tax return?","answer":"You may be able to deduct unreimbursed medical and dental expenses that exceed a set percentage of your adjusted gross income, if you itemize. IRS Publication 502 explains what qualifies. Whether the deduction benefits you depends on your total costs and income, so our firm can review it with you."},{"question":"How is an FSA different from an HSA?","answer":"An FSA is funded through pretax payroll contributions and is tied to your employer's plan. Many FSAs have a use-it-or-lose-it feature, though some allow a carryover or grace period. An HSA requires a qualifying high-deductible plan, and its balance rolls over each year. Review your plan's terms for details."},{"question":"Are health insurance premiums tax deductible?","answer":"It depends on your situation. Self-employed individuals may have a separate deduction for premiums, while employees who itemize may be able to include premiums paid with after-tax dollars in the medical expense deduction. IRS Publication 502 has the details, and our firm can help you apply them."},{"question":"Does timing of medical care affect my taxes?","answer":"It can. Because the medical deduction depends on total unreimbursed costs for the year, the timing of planned, non-urgent care may affect whether the deduction is available. Always follow your doctor's guidance first, and talk with our firm before year-end about how timing may fit your tax picture."},{"question":"How can Abramson & Company help me prepare?","answer":"Our team offers personalized tax strategies, year-round tax support, and a secure online platform for uploading medical bills and HSA statements as they arrive. Our fixed monthly fee can bundle bookkeeping, payroll, tax, and advisory services, so everything stays organized in one place for clients in Westport and Fairfield County."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
@@ -59,3 +60,27 @@ Our secure online platform lets clients upload medical bills, HSA statements, an
 A medical event is stressful enough without worrying about tax deadlines. If you would like a plan that fits your health coverage, income, and filing situation, [contact our team](/contact) and we'll walk through it together.
 
 *This article is for general information only and is not tax, legal, or medical advice. Tax rules, limits, and thresholds change, and your situation is unique. Please consult our firm or review current guidance at irs.gov before making decisions.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What is the best way to plan for unexpected medical expenses?**
+A: A strong plan pairs a cash reserve with tax-advantaged tools. Savings help with timing, while an HSA, the itemized medical deduction, and FSA contributions may lower the taxes tied to medical costs. Which tools fit best depends on your coverage, income, and filing situation, and our firm can help you sort that out.
+
+**Q: How do HSA tax benefits work?**
+A: If you are covered by a qualifying high-deductible health plan, HSA contributions are generally pretax, the balance can grow tax-free, and withdrawals for qualified medical expenses are generally tax-free. Unused funds roll over each year. The IRS sets annual contribution limits, so check irs.gov for the current figures.
+
+**Q: Can I deduct medical expenses on my tax return?**
+A: You may be able to deduct unreimbursed medical and dental expenses that exceed a set percentage of your adjusted gross income, if you itemize. IRS Publication 502 explains what qualifies. Whether the deduction benefits you depends on your total costs and income, so our firm can review it with you.
+
+**Q: How is an FSA different from an HSA?**
+A: An FSA is funded through pretax payroll contributions and is tied to your employer's plan. Many FSAs have a use-it-or-lose-it feature, though some allow a carryover or grace period. An HSA requires a qualifying high-deductible plan, and its balance rolls over each year. Review your plan's terms for details.
+
+**Q: Are health insurance premiums tax deductible?**
+A: It depends on your situation. Self-employed individuals may have a separate deduction for premiums, while employees who itemize may be able to include premiums paid with after-tax dollars in the medical expense deduction. IRS Publication 502 has the details, and our firm can help you apply them.
+
+**Q: Does timing of medical care affect my taxes?**
+A: It can. Because the medical deduction depends on total unreimbursed costs for the year, the timing of planned, non-urgent care may affect whether the deduction is available. Always follow your doctor's guidance first, and talk with our firm before year-end about how timing may fit your tax picture.
+
+**Q: How can Abramson & Company help me prepare?**
+A: Our team offers personalized tax strategies, year-round tax support, and a secure online platform for uploading medical bills and HSA statements as they arrive. Our fixed monthly fee can bundle bookkeeping, payroll, tax, and advisory services, so everything stays organized in one place for clients in Westport and Fairfield County.
