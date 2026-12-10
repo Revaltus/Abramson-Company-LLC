@@ -44,7 +44,7 @@ There are really three ways to pay for long-term care: a dedicated insurance pol
 
 Insurance can make sense for people who are still healthy enough to qualify and who want to protect a specific pool of assets, such as a business or a home they intend to pass down. Policy pricing and terms vary and can change over time, so comparing quotes earlier rather than later is worthwhile.
 
-Self-funding tends to work best for households with substantial investment portfolios that can absorb a major care expense without disrupting retirement income. It requires discipline: the money has to actually be earmarked, not folded into a general investment account and hoped for later. If your portfolio strategy hasn't been stress-tested against a scenario like this, it's worth revisiting how your [balanced investment portfolio](/resources/strategically-balancing-your-investment-portfolio-why-set-it) is positioned for a large, unplanned withdrawal a decade or two out.
+Self-funding tends to work best for households with substantial investment portfolios that can absorb a major care expense without disrupting retirement income. It requires discipline: the money has to actually be earmarked, not folded into a general investment account and hoped for later. If your portfolio strategy hasn't been stress-tested against a scenario like this, it's worth revisiting how your balanced investment portfolio is positioned for a large, unplanned withdrawal a decade or two out.
 
 Many families choose a hybrid: an insurance policy or combined life and long-term care product to cover a base level of risk, paired with dedicated savings to cover the gap. This spreads the risk instead of concentrating it in one strategy.
 
