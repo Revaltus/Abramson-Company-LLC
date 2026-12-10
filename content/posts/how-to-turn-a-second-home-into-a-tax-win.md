@@ -66,7 +66,7 @@ Once you know which bucket your property falls into, a few habits can make filin
 - **Weigh personal use against rental goals.** How much you use the property yourself affects how its rental income and expenses are treated, so it helps to decide your priorities before the season starts.
 - **Revisit the numbers every year.** Rental demand, vacation plans, and family circumstances change, and a property's treatment can change with them.
 
-For real estate professionals and investors, our [real estate accounting](/industries/real-estate) services cover depreciation and passive loss planning tied to rental property ownership.
+For real estate professionals and investors, our [real estate accounting](/specialties/real-estate) services cover depreciation and passive loss planning tied to rental property ownership.
 
 If you're weighing a second home purchase, or you already own one and want to understand how these rules apply, our firm can help. [Contact Abramson & Company](/contact) to talk through your situation and what it may mean for your return.
 
