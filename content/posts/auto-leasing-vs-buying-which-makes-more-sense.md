@@ -64,7 +64,7 @@ Here is a simplified comparison to use as a starting point:
 
 Imagine a hypothetical real estate professional who drives to showings across Fairfield County most days. Lease mileage limits and overage charges could matter a great deal, and owning might be worth a closer look. Now imagine a hypothetical consultant who drives mainly to nearby client meetings and enjoys a newer vehicle every few years. Leasing could be a comfortable fit.
 
-The same goes for retail owners, professional service providers, and creative businesses that haul equipment. How much you drive, what you carry, and how long you keep a vehicle all matter.
+The same goes for retail owners and professional service providers who carry inventory or equipment to clients. How much you drive, what you carry, and how long you keep a vehicle all matter.
 
 Entity structure matters too. Whether a vehicle sits on a personal return, a Schedule C, or inside an S-corp changes how deductions are handled and documented. If you're setting up or restructuring a business, our [business foundation services](/services/business-foundation-services) can help you think through the vehicle decision alongside your entity choice.
 
