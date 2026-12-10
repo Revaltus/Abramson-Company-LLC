@@ -3,12 +3,12 @@ title: "Unless it's working for you, your dog isn't a tax deduction"
 slug: unless-its-working-for-you-your-dog-isnt-a-tax-deduction
 date: 2026-08-25
 author: "Ray Abramson, CPA"
-excerpt: "Most dog-related costs aren't deductible, but guard dogs and service animals sometimes are. Here's where the IRS draws the line."
+excerpt: "Most dog-related costs aren't deductible, but guard dogs, service animals, and working dogs in a real business sometimes are. Here's where the IRS draws the line."
 image: guard-dog-warehouse-business.jpg
 image_alt: "A trained guard dog standing watch inside a commercial warehouse, illustrating a legitimate business tax deduction"
 tags: ["tax deductions", "small business tax", "IRS rules"]
 meta_title: "Dog Care Tax Deduction: What the IRS Actually Allows"
-meta_description: "Can you deduct dog expenses? Learn when guard dogs and service animals may qualify, from a Westport, CT CPA firm."
+meta_description: "Can you deduct dog expenses? Learn when guard dogs, service animals, and breeding or boarding dogs may qualify, from a Westport, CT CPA firm."
 target_keyword: "dog care tax deduction"
 secondary_keywords: ["service animal tax deduction", "guard dog business expense", "business dog tax write-off", "therapy dog deduction IRS"]
 canonical_url: https://www.abramsonco.com/resources/unless-its-working-for-you-your-dog-isnt-a-tax-deduction
@@ -21,7 +21,7 @@ faq_block: [{"question":"Can I deduct my dog as a business expense if it keeps m
 
 If you've ever joked that your golden retriever should count as a dependent, you're not alone, and you're not entirely wrong to wonder. Dog-related costs add up fast: food, vet bills, boarding, training. Somewhere along the way, a lot of pet owners start Googling whether any of it is deductible. Mostly, the answer is no. But not always, and the exceptions are specific enough that it's worth knowing exactly where the line sits before you claim anything on a return.
 
-Small business owners across Westport, CT and Fairfield County run warehouses, retail shops, and commercial properties, and some of them rely on working animals. Plenty of other people simply love their dog and wonder if the IRS shares the feeling. By default, it doesn't. But there are legitimate paths to a dog care tax deduction, a guard dog business expense, or a service animal tax deduction, and each one depends on the specific facts.
+Small business owners across Westport, CT and Fairfield County run warehouses, retail shops, farms, and commercial properties, and some of them rely on working animals. Plenty of other people simply love their dog and wonder if the IRS shares the feeling. By default, it doesn't. But there are legitimate paths to a dog care tax deduction, a guard dog business expense, or a service animal tax deduction, and each one depends on the specific facts.
 
 ## Why your family pet isn't a write-off
 
@@ -56,6 +56,10 @@ Therapy dog deduction questions come up more than you'd expect.
 
 A therapy dog that visits hospitals or schools as a volunteer activity generally doesn't create a personal deduction for the handler, even though the work is valuable. There's typically no direct business or medical connection for the individual.
 
+## Breeding, boarding, and working dogs as a real business
+
+If dogs are the business itself, the rules shift again. A licensed breeder, a boarding kennel, or a working farm with herding or livestock protection dogs can deduct ordinary and necessary costs under Publication 535: food, veterinary care, registration fees, advertising, and depreciation on kennel facilities. This applies whether it's a full-time operation or a side business reported on Schedule C, as long as it's run with the intent to make a profit and not treated by the IRS as a hobby.
+
 Here's a quick reference for where different situations tend to land:
 
 | Situation | Generally deductible? | Where it applies |
@@ -64,10 +68,11 @@ Here's a quick reference for where different situations tend to land:
 | Guard dog protecting inventory or a facility | Yes, as a business expense | Schedule C, Publication 535 |
 | Guide or service dog for a person with a qualifying disability | Possibly, as a medical expense if you itemize and exceed the IRS threshold | Schedule A, Publication 502 |
 | Emotional support animal without task-specific training | Generally no | N/A |
+| Breeding or boarding operation run for profit | Yes, ordinary business costs | Schedule C, Publication 535 |
 
 ## Keep records before the IRS asks for them
 
-Every scenario above depends on documentation. Training records, incident logs, and a written security policy all help show the dog's role if the IRS ever asks. Our firm helps clients across Westport and Fairfield County put good records in place early, so there's less to worry about later. If you've already claimed dog-related costs and want to feel confident in the support, our team is happy to take a second look with you.
+Every scenario above depends on documentation. Training records, incident logs, a written security policy, or a breeding license all help show the dog's role if the IRS ever asks. Our firm helps clients across Westport and Fairfield County put good records in place early, so there's less to worry about later. If you've already claimed dog-related costs and want to feel confident in the support, our team is happy to take a second look with you.
 
 If you're wondering whether your dog-related expenses, or any other gray-area cost, belong on your return, our CPA-led team is happy to review your situation and talk it through with you. [Get in touch](/contact) and our firm will help you sort out what applies.
 
