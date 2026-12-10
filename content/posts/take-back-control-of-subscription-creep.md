@@ -19,9 +19,9 @@ faq_block: [{"question":"What exactly is subscription creep?","answer":"Subscrip
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
 
-Picture a Westport business owner pulling up a few months of credit card statements while getting ready for a planning meeting. Some of the recurring charges are tools used every day. A few are ones nobody can quite place. That's subscription creep: the slow accumulation of recurring charges that never show up as one big number, so they never get the attention a single large purchase would.
+Say a Westport business owner opens a few months of credit card statements to prepare for a planning meeting. Some of the recurring charges are for tools used every day. A few are ones nobody can quite place. That's subscription creep: small recurring charges that build up slowly and never show up as one big number, so they don't get the attention a single large purchase would.
 
-It's easy to see how it happens. Small charges renew automatically, carry on through job changes and software upgrades, and keep going long after anyone opens the app. The good news is that it's very manageable. Treat it as a regular budget line item, and it becomes something you can see and plan for.
+It's easy to see how it happens. Charges renew automatically, carry on through job changes and software upgrades, and keep going long after anyone opens the app. The good news is that it's very manageable. Treat subscriptions as a regular budget line item, and they become something you can see and plan for.
 
 ## The leak that hides in plain sight
 
