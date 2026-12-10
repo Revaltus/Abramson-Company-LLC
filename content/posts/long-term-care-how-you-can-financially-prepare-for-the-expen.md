@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/long-term-care-how-you-can-f
 schema_markup: "FAQPage"
 answer_block: "Long-term care planning costs are best managed years in advance through a blend of insurance purchased while still insurable, dedicated savings earmarked for care, and benefits like VA Aid and Attendance for eligible veterans and spouses, rather than paid for out of pocket after a crisis hits."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Nobody plans for long-term care the way they plan for a mortgage or a child's college fund, and that's exactly the problem. By the time a parent needs help bathing, dressing, or managing medication, the family is usually making decisions under pressure, often paying retail rates for care that could have been funded years earlier at a fraction of the stress. Long-term care is not a medical emergency you insure against after the fact. It's a financial risk you manage in advance, the same way you'd manage liability exposure or a concentrated stock position. For families in Westport and across Fairfield County, where home health aide rates run higher than the national average, the earlier this conversation happens, the more options stay on the table.
 
 This post walks through what long-term care actually costs, how insurance stacks up against self-funding, where the VA Aid and Attendance benefit fits for veterans and surviving spouses, and how to build a funding plan that blends all three instead of betting everything on one.
