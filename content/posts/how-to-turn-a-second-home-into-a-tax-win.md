@@ -14,6 +14,7 @@ secondary_keywords: ["second home vs investment property", "renting out a second
 canonical_url: https://www.abramsonco.com/resources/how-to-turn-a-second-home-into-a-tax-win
 schema_markup: "FAQPage"
 answer_block: "Whether a second home is treated as a personal residence or a rental property depends on two counts: rental days and personal-use days. If you rent it 14 days or fewer, the income isn't reported and rental expenses aren't deductible. If you rent it 15 or more days, your personal use determines whether rental expenses are limited to rental income or losses may be allowed under passive activity rules."
+faq_block: [{"question":"Do I have to report rental income if I only rent my second home for a short time each year?","answer":"Under the IRS 14-day rule, if you rent a home for 14 days or fewer during the year, you generally don't report that rental income. In exchange, you can't deduct rental-specific expenses. Mortgage interest and property taxes can still be itemized as they would be for any second home. See IRS Publication 527 for details."},{"question":"What counts as a personal-use day?","answer":"Personal use generally includes days you or your family use the home, and days anyone uses it while paying less than a fair rental price. Days spent working substantially full time on repairs and maintenance generally don't count. Because the definitions have exceptions, our firm can help you review how your own days should be counted."},{"question":"What's the difference between a second home and an investment property for tax purposes?","answer":"For tax purposes, the label depends on your rental days and personal-use days. If personal use is more than the greater of 14 days or 10% of the days rented, the home is treated as a personal residence, and rental expenses are limited to rental income. Below that threshold, it is treated as a rental property."},{"question":"Can I deduct a loss on my vacation home?","answer":"Only if the home qualifies as a rental under the personal-use test. If you use it personally more than the greater of 14 days or 10% of rental days, rental expenses can't create a loss. Even for rental-treated homes, passive activity loss rules may limit when a loss can offset other income."},{"question":"Does the 14-day rule reset every year?","answer":"Yes. Rental days and personal-use days are counted for each calendar year. A property that fell under the 14-day rule one year could become reportable rental property the next if you rent it more often, so it helps to review your plans and records annually."},{"question":"Does my mortgage classification decide how the IRS taxes the property?","answer":"No. Lenders and the IRS use different tests. A home financed as a second home can still be taxed as a rental if rental days pass the 14-day mark and personal use stays low. Occupancy and loan terms are set by your lender, so confirm those details with them directly."},{"question":"What records should I keep for a second home I rent out?","answer":"Keep a calendar showing who stayed and when, whether each stay was at a fair rental price, and any days spent on repairs or maintenance. Also save rental agreements, payment records, and expense receipts. Clear records make it easier to prepare an accurate return, and our team can help you set up a simple system."},{"question":"How can Abramson & Company help with a second home?","answer":"Our firm can help you understand how rental and personal-use days apply to your property, prepare accurate returns, and plan ahead for the year. We serve Westport, Fairfield County, and the tri-state area, and we work with real estate owners and investors on rental property questions."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
@@ -70,3 +71,30 @@ For real estate professionals and investors, our [real estate accounting](/indus
 If you're weighing a second home purchase, or you already own one and want to understand how these rules apply, our firm can help. [Contact Abramson & Company](/contact) to talk through your situation and what it may mean for your return.
 
 *This article is for general information only and is not tax, legal, or financial advice. Tax rules change and depend on individual facts, so please review your specific situation with our firm and refer to current IRS guidance, including Publication 527 and Tax Topic 415, before making decisions.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Do I have to report rental income if I only rent my second home for a short time each year?**
+A: Under the IRS 14-day rule, if you rent a home for 14 days or fewer during the year, you generally don't report that rental income. In exchange, you can't deduct rental-specific expenses. Mortgage interest and property taxes can still be itemized as they would be for any second home. See IRS Publication 527 for details.
+
+**Q: What counts as a personal-use day?**
+A: Personal use generally includes days you or your family use the home, and days anyone uses it while paying less than a fair rental price. Days spent working substantially full time on repairs and maintenance generally don't count. Because the definitions have exceptions, our firm can help you review how your own days should be counted.
+
+**Q: What's the difference between a second home and an investment property for tax purposes?**
+A: For tax purposes, the label depends on your rental days and personal-use days. If personal use is more than the greater of 14 days or 10% of the days rented, the home is treated as a personal residence, and rental expenses are limited to rental income. Below that threshold, it is treated as a rental property.
+
+**Q: Can I deduct a loss on my vacation home?**
+A: Only if the home qualifies as a rental under the personal-use test. If you use it personally more than the greater of 14 days or 10% of rental days, rental expenses can't create a loss. Even for rental-treated homes, passive activity loss rules may limit when a loss can offset other income.
+
+**Q: Does the 14-day rule reset every year?**
+A: Yes. Rental days and personal-use days are counted for each calendar year. A property that fell under the 14-day rule one year could become reportable rental property the next if you rent it more often, so it helps to review your plans and records annually.
+
+**Q: Does my mortgage classification decide how the IRS taxes the property?**
+A: No. Lenders and the IRS use different tests. A home financed as a second home can still be taxed as a rental if rental days pass the 14-day mark and personal use stays low. Occupancy and loan terms are set by your lender, so confirm those details with them directly.
+
+**Q: What records should I keep for a second home I rent out?**
+A: Keep a calendar showing who stayed and when, whether each stay was at a fair rental price, and any days spent on repairs or maintenance. Also save rental agreements, payment records, and expense receipts. Clear records make it easier to prepare an accurate return, and our team can help you set up a simple system.
+
+**Q: How can Abramson & Company help with a second home?**
+A: Our firm can help you understand how rental and personal-use days apply to your property, prepare accurate returns, and plan ahead for the year. We serve Westport, Fairfield County, and the tri-state area, and we work with real estate owners and investors on rental property questions.
