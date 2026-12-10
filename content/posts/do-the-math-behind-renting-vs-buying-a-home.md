@@ -15,6 +15,9 @@ canonical_url: https://www.abramsonco.com/resources/do-the-math-behind-renting-v
 schema_markup: "FAQPage"
 answer_block: "Whether buying or renting is better financially depends on how long you'll stay, what a comparable home costs to carry monthly versus rent, and what your down payment could earn if invested instead. Buying typically only outperforms renting financially after five to seven years, once closing and selling costs are recovered."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Ask five people in Westport whether they should buy or rent, and you'll get five different answers rooted in feelings: fear of missing the market, dread of "throwing money away" on rent, or the itch to finally own something with their name on it. None of that is wrong exactly, but none of it is math either. Whether you buy or rent a home in Fairfield County, or anywhere else, comes down to a financial statement question with a specific answer for your specific numbers. Treat it that way and the emotional noise gets a lot quieter.
 
 ## Build a real balance sheet before you build an opinion
