@@ -15,65 +15,58 @@ canonical_url: https://www.abramsonco.com/resources/auto-leasing-vs-buying-which
 schema_markup: "FAQPage"
 answer_block: "Leasing usually wins on lower monthly payments and easier upgrades every two to three years, while buying wins for high-mileage drivers and business owners who want larger Section 179 depreciation deductions on vehicles kept five or more years. The right choice depends on your tax situation, entity structure, and driving habits, not just the payment amount."
 ---
-Every few years, the lease-versus-buy conversation resurfaces, usually right after a windshield chip turns into a crack or a lease notice shows up in the mail. Dealerships are happy to steer that conversation toward the monthly payment, because a lower payment closes a sale faster. That's not the number that matters most. The real answer depends on your tax situation, how you use the vehicle, and what happens to your cash flow over the next three to six years. We've walked dozens of Westport and Fairfield County clients through this decision, from real estate agents who log 20,000 miles a year showing properties to video production owners hauling gear to shoots, and the right answer rarely matches the dealership's recommendation.
+*By Abramson & Company LLC, Westport, CT*
 
-This isn't a car blog checklist. It's the framework a CPA actually uses when a client asks, over coffee or on a call, "should I lease or buy?"
+Every few years, the lease-versus-buy question comes back, often when a lease notice arrives in the mail or a trusted vehicle starts needing more attention. It's a big decision, and it's a good one to slow down on. The monthly payment is easy to compare, but the best answer also depends on your tax situation, how you use the vehicle, and what you want your cash flow to look like over the years ahead.
+
+For individuals and business owners across Westport, Fairfield County, and the tri-state area, here is a friendly framework for thinking it through.
 
 ## Why the monthly payment is the wrong starting point
 
-A lease payment is almost always lower than a loan payment on the same vehicle, because you're only financing the depreciation during the lease term, not the full purchase price. That makes leasing look cheaper on paper. But the monthly payment doesn't tell you what happens at mileage limits, at lease-end wear charges, or at the moment you want to modify the vehicle for business use. It also ignores the tax treatment, which for a self-employed professional or small business owner can be worth thousands of dollars a year, in either direction.
+A lease payment is usually lower than a loan payment on the same vehicle, because you're paying for the vehicle's depreciation during the lease term rather than its full price. That can make leasing look more affordable at first glance. The payment alone doesn't show mileage limits, wear charges at lease-end, or how the vehicle's tax treatment fits your situation.
 
-Start instead with three questions: How is the vehicle actually used? Is it titled personally or through a business? And how long do you typically keep a car before you're itching to trade it in? Those answers, not the sticker payment, determine which option wins.
+A helpful place to start is with three questions:
+
+- How will the vehicle be used?
+- Will it be owned personally or through a business?
+- How long do you usually like to keep a vehicle?
+
+Your answers shape which option fits best.
 
 ## The tax picture looks different once a business is involved
 
-If you're an employee driving a personal vehicle, the tax code doesn't offer much of a lever anymore. The 2017 tax law suspended unreimbursed employee business expense deductions through 2025, so commuting and even some work-related mileage as a W-2 employee generally isn't deductible. That changes the moment self-employment, an LLC, or an S-corp enters the picture.
+Tax rules for vehicles depend on whether the vehicle is used in a trade or business, and the rules can change from year to year. For employees driving a personal vehicle, deductions for work-related use are generally limited. Self-employed individuals, LLC owners, and S-corp owners may have more options. The [IRS](https://www.irs.gov) publishes the current rules, including [Publication 463](https://www.irs.gov/publications/p463) on car expenses and [Publication 946](https://www.irs.gov/publications/p946) on depreciation.
 
-For business owners, real estate agents, and professional service providers who use a vehicle for client meetings, property showings, or job sites, the deduction math depends on whether you buy or lease and how the vehicle is classified.
+In general, the two paths work differently:
 
-**If you buy:** you can generally depreciate the vehicle over its useful life, and heavier vehicles may qualify for accelerated write-offs. Under [IRS Publication 946](https://www.irs.gov/publications/p946), vehicles with a gross vehicle weight rating (GVWR) over 6,000 pounds, think many SUVs and pickup trucks, can qualify for a Section 179 deduction of up to $30,500 in 2024, on top of standard depreciation. Lighter passenger vehicles face annual depreciation caps under the luxury auto rules, so the payoff is smaller and slower.
+- **Buying:** the business-use portion of a vehicle may be recovered through depreciation. Heavier vehicles that meet IRS weight and use requirements may qualify for faster write-offs under Section 179, while lighter passenger vehicles are subject to annual limits.
+- **Leasing:** the business-use portion of lease payments is generally deductible, and the IRS may require a small income adjustment for higher-value vehicles. The deduction tends to be steady and straightforward to track.
 
-**If you lease:** you generally deduct the business-use percentage of your lease payments each year, plus a small "lease inclusion" adjustment if the vehicle's value exceeds IRS thresholds. There's no big first-year Section 179 windfall, but the deduction is steady and simple to track.
-
-Neither path is automatically better. A real estate agent who trades vehicles every two to three years and wants predictable, level deductions often does better leasing. A contractor who needs a heavy-duty truck for five-plus years and wants the largest possible first-year write-off often does better buying and electing Section 179. This is exactly the kind of decision we work through with clients in our [tax planning](/services/tax) engagements, because the right answer changes based on your entity type, your income level, and what else is happening on your return that year.
+Neither path is automatically better. Someone who likes to change vehicles often and prefers predictable deductions may lean toward leasing. Someone who plans to keep a work vehicle for many years and wants to use depreciation may lean toward buying. Our firm can help you look at how each option fits your entity type, your overall tax picture, and your plans through our [tax planning](/services/tax) services.
 
 ## The cash flow test that matters more than the payment
 
-Even after the tax analysis, cash flow decides the winner more often than not. Leasing preserves cash today: lower monthly payments, little or no equity built, and a built-in upgrade cycle every two to four years. Buying ties up cash today (or increases financed debt) in exchange for equity and, eventually, a paid-off asset with no payment at all.
+Cash flow often plays a big role in the final choice. Leasing generally keeps more cash available today and builds no ownership. Buying generally uses more cash up front or adds financed debt, in exchange for equity and, eventually, a vehicle with no payment. Interest rates affect both options, so it's worth comparing current financing and lease terms side by side.
 
-Auto financing costs have moved meaningfully over the past few years. The Federal Reserve's [G.19 Consumer Credit report](https://www.federalreserve.gov/releases/g19/current/) tracks outstanding auto loan balances and terms nationally, and financing costs directly affect which option makes sense for you. When rates are elevated, the gap between a lease payment and a loan payment on the same vehicle widens, which is exactly when leasing starts looking more attractive on cash flow alone, even before you factor in taxes.
-
-Here's a simplified side-by-side to use as a starting point, not a final answer:
+Here is a simplified comparison to use as a starting point:
 
 | Factor | Leasing | Buying |
 |---|---|---|
-| Monthly payment | Typically lower | Typically higher |
-| Equity built | None | Yes, over time |
-| Mileage limits | Usually 10,000–15,000/year | None |
-| Tax deduction (business use) | Deduct lease payment percentage | Depreciation, possible Section 179 |
-| Best for | Vehicles replaced every 2–3 years | Vehicles kept 5+ years |
-| End-of-term flexibility | Turn in, buy out, or re-lease | Sell, trade, or keep driving |
+| Monthly payment | Often lower | Often higher |
+| Ownership | None at lease-end unless you buy out | Yes, over time |
+| Mileage | Limits set by the lease | Generally none |
+| Business tax treatment | Lease payment deduction for business use | Depreciation, possible Section 179 |
+| Best for | Drivers who like newer vehicles more often | Drivers who keep vehicles longer |
+| End-of-term flexibility | Return, buy out, or re-lease | Sell, trade, or keep driving |
 
 ## Driving habits change the answer more than people expect
 
-A client who drives 8,000 miles a year commuting into a home office in Westport has a very different equation than one showing properties across Fairfield County or hauling video equipment between Bay Area shoots. Mileage caps on leases (typically 10,000 to 15,000 miles a year, with per-mile overage charges around 15 to 30 cents) can turn an attractive lease payment into an expensive surprise at turn-in. High-mileage drivers, including many of the real estate professionals we work with, are frequently better off buying, both for the tax depreciation and to avoid overage penalties that can run into the thousands.
+Imagine a hypothetical real estate professional who drives to showings across Fairfield County most days. Lease mileage limits and overage charges could matter a great deal, and owning might be worth a closer look. Now imagine a hypothetical consultant who drives mainly to nearby client meetings and enjoys a newer vehicle every few years. Leasing could be a comfortable fit.
 
-On the other hand, a professional service provider who drives mostly for client meetings within a 20-mile radius and likes driving a newer, better-equipped vehicle every couple of years often comes out ahead leasing, especially once the business-use lease deduction is factored in.
+The same goes for retail owners, professional service providers, and creative businesses that haul equipment. How much you drive, what you carry, and how long you keep a vehicle all matter.
 
-We also see this decision get more complicated once entity structure enters the picture, since whether the vehicle sits on a personal return, a Schedule C, or inside an S-corp changes both the deduction mechanics and the audit exposure. If you're setting up a new entity or restructuring an existing one, that's worth reviewing alongside our [business foundation services](/services/business-foundation-services) before you sign paperwork on a vehicle.
+Entity structure matters too. Whether a vehicle sits on a personal return, a Schedule C, or inside an S-corp changes how deductions are handled and documented. If you're setting up or restructuring a business, our [business foundation services](/services/business-foundation-services) can help you think through the vehicle decision alongside your entity choice.
 
-## Common Questions
+A vehicle is a significant decision, and you don't have to make it alone. If you'd like to talk through how leasing or buying fits your tax situation, your business, and your goals, [schedule a vehicle tax planning conversation with our team](/contact).
 
-**Is it ever better to buy a car outright instead of financing or leasing?**
-Yes, if you have the cash available and don't need it for other purposes, buying outright eliminates interest cost entirely and gives you full ownership and depreciation rights from day one. For business owners in a high-income year, that can also mean a larger Section 179 deduction than financing would allow, since the deduction is tied to the vehicle's cost basis, not how it's paid for.
-
-**Can I deduct my car lease if I'm self-employed?**
-Generally yes, for the business-use percentage of the lease payment, tracked through mileage logs or a consistent business-use percentage. The IRS also requires an income inclusion adjustment on higher-value leased vehicles, which reduces the deduction slightly. [IRS Publication 946](https://www.irs.gov/publications/p946) covers the related depreciation rules for owned vehicles, and a CPA can walk through the lease-specific adjustment for your situation.
-
-**Does the Section 179 vehicle deduction apply to any car I buy for my business?**
-No. Section 179 favors heavier vehicles, generally those with a GVWR over 6,000 pounds, which is why many SUVs and trucks qualify for larger first-year deductions than sedans. Lighter passenger vehicles fall under separate luxury auto depreciation limits that cap the deduction significantly.
-
-**How do interest rates affect the lease vs. buy decision right now?**
-Higher auto financing rates widen the gap between loan and lease payments, since lease pricing is driven more by projected depreciation than by the prevailing interest rate. The Federal Reserve's [G.19 report](https://www.federalreserve.gov/releases/g19/current/) tracks these financing trends, and when rates climb, the cash flow argument for leasing tends to get stronger, even before tax considerations come into play.
-
-A vehicle decision this size deserves the same scrutiny you'd give a business investment, because for many of our clients, it is one. If you want a straight answer based on your actual tax return, your entity structure, and how you really use the vehicle, [reach out to our team](/contact) and we'll run the numbers with you before you sign anything.
+*This article is for general informational purposes only and is not tax, legal, or financial advice. Tax rules change and depend on individual facts, so please review current guidance at irs.gov or speak with our firm before making a decision.*
