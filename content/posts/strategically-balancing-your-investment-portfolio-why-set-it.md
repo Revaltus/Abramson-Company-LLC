@@ -14,6 +14,7 @@ secondary_keywords: ["asset allocation strategy", "portfolio diversification", "
 canonical_url: https://www.abramsonco.com/resources/strategically-balancing-your-investment-portfolio-why-set-it
 schema_markup: "FAQPage"
 answer_block: "A balanced investment portfolio requires ongoing rebalancing because market growth causes asset allocations to drift over time, quietly increasing risk beyond what an investor originally chose. Regular, tax-aware rebalancing, reviewed with a team like ours that understands both your investments and your tax situation, can help keep a portfolio aligned with your goals and risk tolerance rather than whatever the market happened to do last."
+faq_block: [{"question":"How often should I rebalance my investment portfolio?","answer":"Many investors choose a set schedule, such as once or twice a year, or rebalance when an asset class moves a chosen distance from its target. The right rhythm depends on your goals, your account types, and your tax situation. Our firm can help you pick a routine that feels manageable and consistent."},{"question":"Does rebalancing always mean selling investments and triggering taxes?","answer":"Not always. New contributions, dividends, and interest can sometimes be directed toward underweighted holdings instead of selling appreciated ones. When selling makes sense, timing and tax planning matter. Tax rules change, so review current guidance at irs.gov and talk with our firm about your situation."},{"question":"How is asset allocation different from diversification?","answer":"Asset allocation is the mix between broad categories like stocks, bonds, and cash. Diversification is how varied your holdings are within and across those categories. A portfolio can have a sensible stock and bond mix and still be concentrated if many holdings overlap in the same sector or region."},{"question":"Why does a balanced investment portfolio drift over time?","answer":"Different investments grow at different speeds. Over time, the faster-growing holdings take up a larger share of the portfolio, which can raise risk beyond what you originally chose. Regular reviews help bring the mix back in line with your goals and comfort level."},{"question":"Does my risk tolerance change if I own a business?","answer":"It can. Business owners often have a large share of their wealth tied to the business itself, which may change how much risk the rest of their portfolio should carry. Our team can talk through how your business, retirement plan, and personal investments work together."},{"question":"Why do taxes matter when rebalancing a portfolio?","answer":"Selling appreciated investments in a taxable account can create capital gains, while changes inside retirement accounts are treated differently. Looking at taxes before making changes helps you understand the trade-offs. Our firm can review your investments alongside your tax picture so decisions are made with the full story in view."},{"question":"Where can I find current tax and small business guidance?","answer":"The IRS website at irs.gov publishes current tax rules and guidance, and the U.S. Small Business Administration at sba.gov offers resources for business owners. Because rules and regulations change, our firm can help you apply the latest guidance to your own circumstances."},{"question":"How can Abramson & Company help with portfolio and tax planning?","answer":"Our team works with individuals and business owners in Westport, Fairfield County, and the tri-state area. We combine tax, bookkeeping, payroll, and advisory support for a fixed monthly fee, with a secure online platform for real-time collaboration, so your investment decisions connect to your broader plan."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
@@ -61,3 +62,30 @@ If retirement plans are part of the picture, our retirement plan analysis, part 
 If you'd like a second set of eyes on how your investments and your tax picture fit together, [schedule a portfolio and tax review with our team](/contact). We'll walk through where things stand and talk about what, if anything, you may want to adjust.
 
 *This article is for general informational purposes only and is not tax, legal, or investment advice. Rules and regulations change, and every situation is different. Please speak with our firm or another qualified professional before making decisions based on this content.*
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: How often should I rebalance my investment portfolio?**
+A: Many investors choose a set schedule, such as once or twice a year, or rebalance when an asset class moves a chosen distance from its target. The right rhythm depends on your goals, your account types, and your tax situation. Our firm can help you pick a routine that feels manageable and consistent.
+
+**Q: Does rebalancing always mean selling investments and triggering taxes?**
+A: Not always. New contributions, dividends, and interest can sometimes be directed toward underweighted holdings instead of selling appreciated ones. When selling makes sense, timing and tax planning matter. Tax rules change, so review current guidance at irs.gov and talk with our firm about your situation.
+
+**Q: How is asset allocation different from diversification?**
+A: Asset allocation is the mix between broad categories like stocks, bonds, and cash. Diversification is how varied your holdings are within and across those categories. A portfolio can have a sensible stock and bond mix and still be concentrated if many holdings overlap in the same sector or region.
+
+**Q: Why does a balanced investment portfolio drift over time?**
+A: Different investments grow at different speeds. Over time, the faster-growing holdings take up a larger share of the portfolio, which can raise risk beyond what you originally chose. Regular reviews help bring the mix back in line with your goals and comfort level.
+
+**Q: Does my risk tolerance change if I own a business?**
+A: It can. Business owners often have a large share of their wealth tied to the business itself, which may change how much risk the rest of their portfolio should carry. Our team can talk through how your business, retirement plan, and personal investments work together.
+
+**Q: Why do taxes matter when rebalancing a portfolio?**
+A: Selling appreciated investments in a taxable account can create capital gains, while changes inside retirement accounts are treated differently. Looking at taxes before making changes helps you understand the trade-offs. Our firm can review your investments alongside your tax picture so decisions are made with the full story in view.
+
+**Q: Where can I find current tax and small business guidance?**
+A: The IRS website at irs.gov publishes current tax rules and guidance, and the U.S. Small Business Administration at sba.gov offers resources for business owners. Because rules and regulations change, our firm can help you apply the latest guidance to your own circumstances.
+
+**Q: How can Abramson & Company help with portfolio and tax planning?**
+A: Our team works with individuals and business owners in Westport, Fairfield County, and the tri-state area. We combine tax, bookkeeping, payroll, and advisory support for a fixed monthly fee, with a secure online platform for real-time collaboration, so your investment decisions connect to your broader plan.
