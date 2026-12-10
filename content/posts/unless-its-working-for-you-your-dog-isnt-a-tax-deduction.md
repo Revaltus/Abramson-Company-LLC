@@ -40,7 +40,7 @@ A few things make the case stronger:
 - The business has a documented reason for the expense, like a prior theft, high-value inventory, or a location in an area with known security risks.
 - The costs claimed (food, training, veterinary care, handling) are reasonably tied to the dog's working hours and role.
 
-If a dog's time is split between guarding a shop and living at home, costs generally need to be allocated between business and personal use, the same way they would be for a vehicle or a home office. A simple log of hours on-site, incidents, and training records helps support a business dog tax write-off. If you run a shop or manage commercial property and want to see how this fits into your bigger tax picture, our [retail accounting](/industries/retail) and [real estate accounting](/industries/real-estate) teams can walk through it with you.
+If a dog's time is split between guarding a shop and living at home, costs generally need to be allocated between business and personal use, the same way they would be for a vehicle or a home office. A simple log of hours on-site, incidents, and training records helps support a business dog tax write-off. If you run a shop or manage commercial property and want to see how this fits into your bigger tax picture, our [retail accounting](/specialties/retail) and [real estate accounting](/specialties/real-estate) teams can walk through it with you.
 
 ## Service and guide dogs: a real medical deduction
 
