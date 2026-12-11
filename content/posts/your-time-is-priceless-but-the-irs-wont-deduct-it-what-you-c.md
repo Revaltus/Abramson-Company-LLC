@@ -4,8 +4,8 @@ slug: your-time-is-priceless-but-the-irs-wont-deduct-it-what-you-c
 date: 2026-08-26
 author: "Ray Abramson, CPA"
 excerpt: "Volunteer hours are not deductible, but some mileage, supplies, and travel costs you pay out of pocket may be. Here's what generally qualifies and what records to keep."
-image: volunteer-driving-supplies-delivery.jpg
-image_alt: "A volunteer loading donated supplies into a car trunk before a charitable delivery"
+image: volunteering.jpg
+image_alt: "A group of volunteers pose in front of a bunch of boxes that they have filled with donated supplies."
 tags: ["tax planning", "charitable giving", "nonprofits", "deductions"]
 meta_title: "Tax Deductions for Volunteering: What Qualifies | Abramson & Company"
 meta_description: "Learn which volunteer expenses may be tax deductible, from charitable mileage to unreimbursed supplies, and what records to keep. Westport CPA guidance."
