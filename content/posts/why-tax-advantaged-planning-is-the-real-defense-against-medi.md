@@ -4,8 +4,8 @@ slug: why-tax-advantaged-planning-is-the-real-defense-against-medi
 date: 2026-08-26
 author: "Ray Abramson, CPA"
 excerpt: "An emergency fund only buys time. See how HSAs, itemized medical deductions, and FSA timing actually reduce what a medical crisis costs you."
-image: family-reviewing-medical-bills-documents.jpg
-image_alt: "A family sitting at a kitchen table reviewing medical bills and financial paperwork together"
+image: medical-debt.jpg
+image_alt: "A pile of medical bills on a wooden table."
 tags: ["tax planning", "HSA", "medical expenses", "financial planning"]
 meta_title: "How to Plan for Unexpected Medical Expenses | Abramson & Company"
 meta_description: "Learn how to plan for unexpected medical expenses using HSA tax benefits, medical expense deductions, and FSA timing, explained by a Westport, CT CPA firm."
