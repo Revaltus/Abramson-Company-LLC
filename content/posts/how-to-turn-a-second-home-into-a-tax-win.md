@@ -4,8 +4,8 @@ slug: how-to-turn-a-second-home-into-a-tax-win
 date: 2026-08-25
 author: "Ray Abramson, CPA"
 excerpt: "Whether your vacation home is a tax-free perk or a full rental business comes down to two numbers: rental days and personal-use days. Here's how the IRS draws that line."
-image: lakehouse-porch-vacation-property.jpg
-image_alt: "A vacation lake house with a porch, representing a second home that could qualify for rental tax treatment"
+image: second-home.jpg
+image_alt: "A vacation beach house, representing a second home that could qualify for rental tax treatment"
 tags: ["tax planning", "real estate", "second home", "vacation rental"]
 meta_title: "Second Home Tax Rules: The IRS 14-Day Rule Explained | Abramson & Company LLC"
 meta_description: "Understand second home tax rules: how the IRS 14-day rule, rental days, and personal-use days affect your vacation property's reporting and deductions."
