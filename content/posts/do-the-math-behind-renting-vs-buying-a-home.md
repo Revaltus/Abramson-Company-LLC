@@ -4,8 +4,8 @@ slug: do-the-math-behind-renting-vs-buying-a-home
 date: 2026-08-25
 author: "Ray Abramson, CPA"
 excerpt: "Renting vs. buying isn't only a lifestyle question, it's a financial one. See how to weigh the true costs, the tax picture, opportunity cost, and your timeline before you decide."
-image: couple-reviewing-finances-at-home.jpg
-image_alt: "A couple sitting at a kitchen table reviewing financial documents while deciding between renting and buying a home"
+image: rent-vs-buy-home.jpg
+image_alt: "A couple stands outside their new home holding up the key."
 tags: ["financial planning", "homeownership", "tax planning"]
 meta_title: "Renting vs. Buying a Home: How to Weigh the Costs | Westport, CT"
 meta_description: "Is renting better than buying? Learn which costs to compare, how the mortgage interest deduction and home sale rules work, and why your timeline matters. Guidance from Abramson & Company in Westport, CT."
