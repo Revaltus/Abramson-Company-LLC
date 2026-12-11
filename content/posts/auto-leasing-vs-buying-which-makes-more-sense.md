@@ -4,8 +4,8 @@ slug: auto-leasing-vs-buying-which-makes-more-sense
 date: 2026-08-24
 author: "Abramson & Company LLC, Westport, CT"
 excerpt: "A friendly look at leasing versus buying a car, covering business tax treatment, cash flow, and driving habits, so you can make the decision with confidence."
-image: car-keys-dealership-handoff.jpg
-image_alt: "Business owner reviewing paperwork while deciding between leasing and buying a car"
+image: auto-lease-vs-buy.jpg
+image_alt: "A woman gets handed the keys to her new car."
 tags: ["tax planning", "small business", "vehicle deductions"]
 meta_title: "Lease vs Buy a Car: A CPA's Tax and Cash Flow Guide"
 meta_description: "Deciding to lease vs buy a car? Learn how business tax treatment, Section 179, and cash flow shape the choice for individuals and small business owners in CT."
