@@ -4,8 +4,8 @@ slug: take-back-control-of-subscription-creep
 date: 2026-08-25
 author: "Ray Abramson, CPA"
 excerpt: "Subscription creep quietly adds up for households and small businesses alike. Here's a friendly, step-by-step way to review recurring charges and make them a planned part of your budget."
-image: reviewing-monthly-bills-at-desk.jpg
-image_alt: "Person reviewing monthly credit card statements and subscription charges at a desk with a laptop"
+image: subscription-creep.jpg
+image_alt: "Person reviewing monthly credit card statements and subscription charges at a desk on their mobile phone."
 tags: ["budgeting", "small business finance", "personal finance", "cash flow"]
 meta_title: "Subscription Creep: How to Audit & Cut Recurring Costs | Abramson & Company, Westport CT"
 meta_description: "Subscription creep can quietly drain your cash flow. Learn how to review recurring charges and manage them like a real budget line item, with support from Abramson & Company in Westport, CT."
