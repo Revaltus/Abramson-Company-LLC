@@ -4,7 +4,7 @@ slug: strategically-balancing-your-investment-portfolio-why-set-it
 date: 2026-08-24
 author: "Ray Abramson, CPA"
 excerpt: "A balanced investment portfolio isn't a one-time decision. See why allocation drift can quietly increase risk, and how tax-aware rebalancing can help keep your plan on track."
-image: reviewing-investment-portfolio-documents.jpg
+image: investment-portfolio.jpg
 image_alt: "Financial advisor and client reviewing investment portfolio charts and documents at a desk"
 tags: ["investment planning", "tax strategy", "financial advice", "retirement planning"]
 meta_title: "Balanced Investment Portfolio: Why Rebalancing Matters"
