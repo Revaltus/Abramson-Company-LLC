@@ -4,8 +4,8 @@ slug: long-term-care-how-you-can-financially-prepare-for-the-expen
 date: 2026-08-25
 author: "Ray Abramson, CPA"
 excerpt: "Long-term care can be one of the largest expenses a family faces. See how insurance, VA benefits, and savings can work together to fund it before a crisis forces the decision."
-image: senior-couple-reviewing-documents-at-home.jpg
-image_alt: "An older couple sitting at a kitchen table reviewing financial paperwork together"
+image: long-term-care.jpg
+image_alt: "An older couple sits on a couch as they meet with an advisor in their living room."
 tags: ["long-term care", "retirement planning", "tax planning", "estate planning"]
 meta_title: "Long-Term Care Planning Costs: A Funding Guide | Abramson & Company LLC, Westport CT"
 meta_description: "Planning for long-term care costs? Compare insurance vs self-funding, VA Aid and Attendance benefits, and tax considerations. Abramson & Company LLC, Westport, CT CPA firm."
