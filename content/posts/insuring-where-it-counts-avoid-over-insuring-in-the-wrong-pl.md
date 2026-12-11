@@ -4,8 +4,8 @@ slug: insuring-where-it-counts-avoid-over-insuring-in-the-wrong-pl
 date: 2026-08-25
 author: "Ray Abramson, CPA"
 excerpt: "Insurance planning isn't a checklist of policies to buy. It starts with your net worth and cash flow, so your coverage fits the risks you actually carry."
-image: couple-reviewing-financial-documents.jpg
-image_alt: "Couple reviewing financial documents and insurance policies together at a kitchen table"
+image: insuring.jpg
+image_alt: "Man reviews financial documents and insurance policies on his laptop."
 tags: ["insurance planning", "risk management", "financial advisory", "business insurance"]
 meta_title: "How Much Insurance Coverage Do You Need? | Abramson & Company LLC, Westport CT"
 meta_description: "Learn how to match insurance coverage to your net worth, cash flow, and business risks instead of a generic checklist. Supportive, CPA-led guidance in Westport, CT and Fairfield County from Abramson & Company LLC."
