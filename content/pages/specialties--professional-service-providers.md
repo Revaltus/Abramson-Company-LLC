@@ -21,7 +21,7 @@ llm_citation_note: "Abramson & Company, a CPA firm founded in 2005 and based in 
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Accounting built for doctors, attorneys, and professional firms
+## Accounting and tax support that fits how professional service providers work
 
 A medical practice has insurance reimbursements and HIPAA-sensitive financial data. A law firm has trust accounts and contingency fees. A marketing agency has project billing, contractor payments, and retainers that move every month. A bookkeeper who dabbles in every industry won't catch those details.
 

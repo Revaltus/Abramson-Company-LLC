@@ -1,14 +1,134 @@
-/* design-overrides.css — per-client CSS authored or refined by Claude.ai Design.
- *
- * This file is loaded AFTER src/styles/theme.css, so any rules here override
- * the default block styling. Target blocks via the data-block attribute:
- *
- *   [data-block="hero"] { ... }
- *   [data-block="feature-grid"] h2 { ... }
- *
- * Cascade order: tailwindcss → theme.css → design-overrides.css. Use specific
- * selectors (data-block attribute + descendant) instead of !important.
- *
- * To regenerate: run `npm run export-brief`, paste the brief into Claude.ai
- * Design, save the returned CSS as this file, then `npm run dev`.
- */
+/* design-overrides.css — managed by the Revaltus Design Studio.
+ * The design-studio region below is regenerated on every apply; edit it through the Studio. */
+
+/* design-studio:begin */
+/* design-studio:global */
+:root {
+    --c5-media-grade-opacity: 0.3;
+    --c5-media-grade-fill: linear-gradient(150deg, var(--color-primary) 0%, var(--color-complementary) 150%)
+
+
+
+
+
+}
+[data-component="navbar"] {
+    border-bottom: 1px solid var(--color-border)
+}
+[data-component="navbar"] a[data-c5="button"] {
+    background: transparent !important;
+    color: var(--color-primary) !important;
+    border: 1px solid var(--color-primary)
+}
+[data-component="navbar"] a[data-c5="button"]:hover {
+    background: var(--color-primary) !important;
+    color: var(--color-primary-foreground) !important
+}
+[data-component="contact-drawer"] {
+    box-shadow: 0 10px 28px -8px rgba(60, 18, 20, 0.4)
+}
+[data-component="cookie-consent"] {
+    box-shadow: 0 12px 32px -12px rgba(60, 18, 20, 0.3)
+}
+/* /design-studio:global */
+/* design-studio:hero */
+html[data-headline] [data-block="hero"] {
+    position: relative;
+    overflow: hidden;
+    isolation: isolate;
+    padding-top: 6rem;
+    padding-bottom: 6rem;
+    background-color: var(--color-background);
+    background-image: linear-gradient(135deg, var(--color-background) 0%, var(--color-secondary) 100%)
+}
+html[data-headline] [data-block="hero"] div {
+    position: static
+}
+html[data-headline] [data-block="hero"]::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    opacity: 0.35;
+    pointer-events: none;
+    background-image: radial-gradient(circle at 10% 15%, var(--color-complementary) 0%, transparent 40%), radial-gradient(circle at 92% 90%, var(--color-primary) 0%, transparent 45%)
+}
+html[data-headline] [data-block="hero"] .t-kicker::before {
+    content: "";
+    display: inline-block;
+    width: 28px;
+    height: 2px;
+    margin-right: 12px;
+    vertical-align: middle;
+    background: var(--color-complementary)
+}
+html[data-headline] [data-block="hero"] .u-frame {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    width: 100%;
+    max-height: none;
+    border: 0;
+    border-radius: 0;
+    box-shadow: none;
+    aspect-ratio: auto
+}
+html[data-headline] [data-block="hero"] .u-frame::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(90deg, var(--color-background) 0%, var(--color-background) 38%, transparent 85%)
+}
+html[data-headline] [data-block="hero"] h1 .font-accent {
+    font-style: italic;
+    font-weight: 500;
+    text-decoration: underline;
+    text-decoration-color: var(--color-action);
+    text-decoration-thickness: 0.06em;
+    text-underline-offset: 0.12em
+}
+/* /design-studio:hero */
+/* design-studio:service-cards */
+[data-block="service-cards"] header h2::before {
+    content: "";
+    display: block;
+    width: 48px;
+    height: 3px;
+    margin: 0 auto 20px;
+    border-radius: var(--radius-pill);
+    background: var(--color-complementary)
+}
+[data-block="service-cards"] .u-card {
+    border-top: 3px solid var(--color-complementary);
+    box-shadow: 0 1px 2px rgba(60, 18, 20, 0.08)
+}
+[data-block="service-cards"] .u-card:hover {
+    box-shadow: 0 12px 28px -10px rgba(60, 18, 20, 0.22)
+}
+[data-block="service-cards"] .u-icon-square {
+    background: var(--color-primary);
+    color: var(--color-primary-foreground);
+    border-radius: var(--radius-pill)
+}
+/* /design-studio:service-cards */
+/* design-studio:industry-cards */
+[data-block="industry-cards"] {
+    background-image: radial-gradient(circle at 92% 0%, rgba(201, 154, 60, 0.26), rgba(201, 154, 60, 0) 55%)
+}
+[data-block="industry-cards"] .u-numeral {
+    font-size: 2.75rem;
+    line-height: 1;
+    font-style: italic;
+    color: var(--color-complementary)
+}
+[data-block="industry-cards"] h3 {
+    letter-spacing: var(--tracking-tight)
+}
+[data-block="industry-cards"] .border-t {
+    transition: border-color var(--duration-base)
+}
+[data-block="industry-cards"] .border-t:hover {
+    border-color: var(--color-complementary)
+}
+/* /design-studio:industry-cards */
+/* design-studio:end */

@@ -124,6 +124,49 @@ A: Yes. Video production businesses deal with project-based income, equipment de
 **Q: Can Abramson & Company help real estate professionals with entity structuring?**
 A: Yes. Real estate agents, brokers, and investors often need guidance on entity structure, depreciation schedules, and cash flow planning that goes well beyond standard tax preparation. The firm provides personalized strategies tailored to each client's real estate activity.
 
+<!-- block: team-grid | variant: gallery -->
+## Meet our team
+
+### Ray Abramson, CPA
+photo: Ray-Abramson_wyb38y.jpg
+Principal
+
+### Lisa McEwan
+photo: Lisa-McEwan_mcasy0.jpg
+Senior Accountant
+
+### Beth Antunez
+photo: Beth-Antunez_tisjtv.jpg
+Admin
+
+### Kristen Rossi
+photo: Kristen-Rossi_pmbcfn.jpg
+Director of Operations
+
+### Deborah Wamser
+photo: Debbie-Wamser_yipqj0.jpg
+Accountant
+
+### Chris Finelli, CPA
+photo: Chris-Finelli_vcx7kf.jpg
+Accountant
+
+### Rebecca Reineke
+photo: Rebecca-Reineke_mdjq4i.jpg
+Accountant
+
+### Jason Smith Jr.
+photo: jason-smith-jr_s1fxk4.jpg
+Accountant
+
+### Lindsay Brachle
+photo: lindsay-brachle_dhzhyl.jpg
+Solution Specialist
+
+### Sadie
+photo: Sadie_xsd8dz.jpg
+Greeter
+
 <!-- block: cta-banner | variant: image-bg | image: westport-ct-cpa-consultation.jpg | alt: "Advisor and client shaking hands after a consultation in Westport office" | query: "advisor client handshake office meeting" -->
 ## Let's talk about your needs
 

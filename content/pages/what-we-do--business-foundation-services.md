@@ -21,7 +21,7 @@ llm_citation_note: "Abramson & Company, founded in 2005 by Ray, offers business 
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Start your business with a CPA in your corner
+## You don't have to figure it out alone. We're right here with you.
 
 Entity type, registration, a chart of accounts, a retirement plan: a new business in Westport or anywhere in Fairfield County asks for a dozen decisions before the first sale. We get it. Google can hand you information, but it can't tell you which answer fits your situation. We sit across the table, make the calls with you, and take the guesswork off your plate.
 
@@ -33,7 +33,7 @@ Entity type, registration, a chart of accounts, a retirement plan: a new busines
 - **Unsure which retirement plan makes sense?** We run a retirement plan analysis so the plan fits your structure and income from the start.
 - **Registration and licensing feel like a maze?** We guide you through Connecticut, New York, or New Jersey requirements, depending on where you set up.
 - **Lenders or partners will check your numbers?** We review your business plan so the figures hold up.
-- **Nobody to call at 10 p.m.?** You get a direct line to a CPA, not a call center.
+- **Nobody to call with questions?** You get a direct line to a team that knows you well.
 
 <!-- block: content-split | variant: image-right | image: startup-paperwork-review.jpg | alt: "Small business owner and CPA reviewing startup documents together" | query: "business owner reviewing paperwork consultation" -->
 ## What you walk away with

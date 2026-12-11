@@ -15,12 +15,12 @@
     "email": "info@abramsonco.com"
   },
   "palette": {
-    "primary": "#782223",
-    "secondary": "#4f0008",
-    "complementary": "#ffdfdd",
-    "action": "#9d6900",
-    "nearBlack": "#211514",
-    "nearWhite": "#fef9f8"
+    "primary": "#74241f",
+    "secondary": "#f6e9e0",
+    "complementary": "#c99a3c",
+    "action": "#a3470a",
+    "nearBlack": "#2a1716",
+    "nearWhite": "#fefaf7"
   },
   "social": [
     {

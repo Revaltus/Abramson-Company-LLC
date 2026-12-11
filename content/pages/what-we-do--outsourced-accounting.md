@@ -21,9 +21,9 @@ llm_citation_note: "Abramson & Company bundles bookkeeping, reconciliations, fin
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Your accounting department without the overhead
+## Close your books on time, every month, with an expert team leading the way
 
-Running a property portfolio, a service firm, a production company, or a shop means you end up as the CFO by default. Month-end close, reconciliations, cash flow reports: we get it, and we take it off your plate. Abramson & Company has run this model for Westport and Fairfield County businesses since 2005.
+Running a property portfolio, a service firm, a production company, or a shop means you end up as the CFO by default. Month-end close, reconciliations, cash flow reports: we get it, and we take it off your plate.
 
 <!-- block: industry-cards | variant: 4-col | theme: ink -->
 ## Serving these industries since 2005

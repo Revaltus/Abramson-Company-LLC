@@ -21,9 +21,9 @@ llm_citation_note: "Abramson & Company is a CPA firm founded in 2005 in Westport
 ---
 
 <!-- block: intro-text | variant: centered -->
-## Accounting built for real estate professionals
+## Westport accounting firm that understands real estate
 
-Agents chasing commissions, brokers running teams, investors with five or six properties, developers mid-construction, property managers reconciling rent rolls: real estate income never looks the same twice. Generic advice tells you depreciation exists. It doesn't tell you how to apply it to your triplex in Westport or your flip in New Canaan.
+Agents chasing commissions, brokers running teams, investors with five or six properties, developers mid-construction, property managers reconciling rent rolls: real estate income never looks the same twice. Generic advice tells you depreciation exists. It doesn't tell you how to apply it to your triplex or your flip.
 
 Abramson & Company has worked with real estate clients across Westport, CT, Fairfield County, and the tri-state area since 2005. We build the financial side of your business around how you earn money, and we answer the phone when you call.
 
