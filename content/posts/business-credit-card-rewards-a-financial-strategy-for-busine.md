@@ -4,7 +4,7 @@ slug: business-credit-card-rewards-a-financial-strategy-for-busine
 date: 2026-08-25
 author: "Ray Abramson, CPA"
 excerpt: "Business credit card rewards can do more than add a little back to your budget. Here's how to match a card to your spending, understand how rewards are generally treated for tax purposes, and keep them organized in your books."
-image: business-owner-reviewing-credit-card-statement.jpg
+image: business-credit-card-rewards.jpg
 image_alt: "Small business owner reviewing a credit card statement alongside financial records"
 tags: ["tax planning", "bookkeeping", "small business finance"]
 meta_title: "Business Credit Card Rewards Strategy for Owners | Abramson & Company LLC"
