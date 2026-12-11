@@ -4,8 +4,8 @@ slug: unless-its-working-for-you-your-dog-isnt-a-tax-deduction
 date: 2026-08-25
 author: "Ray Abramson, CPA"
 excerpt: "Most dog-related costs aren't deductible, but guard dogs, service animals, and working dogs in a real business sometimes are. Here's where the IRS draws the line."
-image: guard-dog-warehouse-business.jpg
-image_alt: "A trained guard dog standing watch inside a commercial warehouse, illustrating a legitimate business tax deduction"
+image: working-dog.jpg
+image_alt: "A dog sits obediently next to its owner who is working at their desk."
 tags: ["tax deductions", "small business tax", "IRS rules"]
 meta_title: "Dog Care Tax Deduction: What the IRS Actually Allows"
 meta_description: "Can you deduct dog expenses? Learn when guard dogs, service animals, and breeding or boarding dogs may qualify, from a Westport, CT CPA firm."
