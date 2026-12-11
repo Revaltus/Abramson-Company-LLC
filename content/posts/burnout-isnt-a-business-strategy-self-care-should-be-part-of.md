@@ -4,8 +4,8 @@ slug: burnout-isnt-a-business-strategy-self-care-should-be-part-of
 date: 2026-08-26
 author: "Ray Abramson, CPA"
 excerpt: "Rest supports clear decisions. See why self-care for business owners belongs in the growth plan, and how our team can help lighten the load."
-image: business-owner-taking-break.jpg
-image_alt: "A small business owner pausing at a cluttered desk with paperwork and a cup of coffee"
+image: burnout.jpg
+image_alt: "A small business owner shows signs of stress while working at their desk."
 tags: ["burnout", "business owners", "work-life balance", "financial planning"]
 meta_title: "Self-Care for Business Owners: A CPA's Take on Burnout | Abramson & Company"
 meta_description: "Burnout can affect business decisions. See why Abramson & Company encourages self-care for business owners as part of a sustainable growth plan."
