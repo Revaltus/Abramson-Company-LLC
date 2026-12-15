@@ -16,6 +16,7 @@ secondary_keywords: ["employee training tax deductions", "workforce development 
 canonical_url: https://www.abramsonco.com/resources/stop-competing-for-scarce-talent-why-upskilling-your-current
 schema_markup: "BlogPosting"
 answer_block: "Training a current employee can be a thoughtful alternative to recruiting in a labor shortage. Section 127 lets an employer provide educational assistance to employees tax-free up to an annual IRS limit, and job-related training is generally deductible as a business expense. Real estate, professional service, and retail businesses can all use these tools. Confirm the details for your situation with a CPA."
+faq_block: [{"question":"Is employee training tax deductible for a small business?","answer":"Often, yes. Training that maintains or improves skills for an employee's current job may be deductible as an ordinary business expense. Education that prepares an employee for a new trade or business may fit better under a written Section 127 plan. Your CPA can help confirm how each course applies to your situation and keep good records."},{"question":"Can I use Section 127 for independent contractors?","answer":"No. Section 127 applies to employees, not independent contractors. Training for a contractor may still be handled as a business expense in some cases, but worker classification matters. We recommend reviewing the arrangement with our team before paying for any courses, so it is set up in a way that fits your situation."},{"question":"Does upskilling work for real estate, professional service, and retail businesses?","answer":"Yes, it can fit all three. A brokerage, a professional practice, and a retail store each have roles where a current team member can grow into more responsibility. The right approach depends on your goals, staffing, and budget, and our team can talk through the options with you in plain language."},{"question":"How much should a small business set aside for upskilling?","answer":"There is no one-size-fits-all answer. Our team can use your budget, payroll, and staffing needs to build a plan that fits your cash flow. Our business management services include budgeting and tax planning and projections, which help you test a training plan before you commit."},{"question":"Are there credits or grants for training?","answer":"Possibly. Federal training credits are limited, and the Work Opportunity Tax Credit is a hiring credit rather than a training credit. State and local workforce programs change often, so we check what is currently available before including anything in your plans."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Westport, Fairfield County, the tri-state area, and the Bay Area*
@@ -100,3 +101,21 @@ A thoughtful budget helps too. Our [business management services](/what-we-do/bu
 ## Start with the numbers for your own office
 
 If you own a real estate, professional service, or retail business in Westport or Fairfield County and the hiring pool feels thin, our team can walk through your options with you in plain language. [Book an upskilling planning conversation](/contact) and we will look at your staffing needs, your budget, and the tax treatment together.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Is employee training tax deductible for a small business?**
+A: Often, yes. Training that maintains or improves skills for an employee's current job may be deductible as an ordinary business expense. Education that prepares an employee for a new trade or business may fit better under a written Section 127 plan. Your CPA can help confirm how each course applies to your situation and keep good records.
+
+**Q: Can I use Section 127 for independent contractors?**
+A: No. Section 127 applies to employees, not independent contractors. Training for a contractor may still be handled as a business expense in some cases, but worker classification matters. We recommend reviewing the arrangement with our team before paying for any courses, so it is set up in a way that fits your situation.
+
+**Q: Does upskilling work for real estate, professional service, and retail businesses?**
+A: Yes, it can fit all three. A brokerage, a professional practice, and a retail store each have roles where a current team member can grow into more responsibility. The right approach depends on your goals, staffing, and budget, and our team can talk through the options with you in plain language.
+
+**Q: How much should a small business set aside for upskilling?**
+A: There is no one-size-fits-all answer. Our team can use your budget, payroll, and staffing needs to build a plan that fits your cash flow. Our business management services include budgeting and tax planning and projections, which help you test a training plan before you commit.
+
+**Q: Are there credits or grants for training?**
+A: Possibly. Federal training credits are limited, and the Work Opportunity Tax Credit is a hiring credit rather than a training credit. State and local workforce programs change often, so we check what is currently available before including anything in your plans.
