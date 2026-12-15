@@ -17,6 +17,9 @@ canonical_url: https://www.abramsonco.com/resources/the-remote-work-tax-trap-how
 schema_markup: "FAQPage"
 answer_block: "Remote work can create state withholding, unemployment registration, and even business tax nexus wherever an employee physically works. For Westport real estate firms, the convenience of the employer rules in New York and Connecticut add another layer for staff living across the tri-state area. The fix is to list where every employee actually works and match it to your state registrations."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 A Westport brokerage hires a transaction coordinator who happens to live in Brooklyn. Eighteen months later she moves to Austin, still working the same laptop-and-phone schedule. Nobody calls the accountant, because nothing about the job changed. But two state tax systems have now touched that paycheck, and a third has a claim on the brokerage's payroll registration. This is how remote work tax implications show up for real estate firms: quietly, and usually in a letter from a state agency you have never dealt with.
 
 The good news is that these problems are easy to see coming once someone looks. Here is what to check, with Westport real estate owners in mind.
