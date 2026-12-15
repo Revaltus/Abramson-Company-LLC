@@ -73,7 +73,7 @@ Not every hire will qualify, but a business that adds several roles in a year, s
 
 Wage increases are ongoing commitments. Benefits can often be sized to your cash flow and, in several cases, come with their own tax advantages. Three options a small business might consider:
 
-- **A small-business retirement plan.** A SIMPLE IRA or a safe harbor 401(k) are two common ways to offer a match. Federal law also provides a startup credit that may offset part of the setup cost for eligible small employers.
+- **A small-business retirement plan.** A SIMPLE IRA and a safe harbor 401(k) are two common ways to offer a match. Federal law also provides a startup credit that may offset part of the setup cost for eligible small employers.
 - **Health reimbursement or premium contributions.** A fixed monthly contribution is predictable and easier to budget than a rising salary scale.
 - **Performance bonuses.** A bonus tied to lease renewals, client engagements, or seasonal sales follows your revenue instead of adding a fixed cost.
 
