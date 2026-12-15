@@ -93,24 +93,6 @@ Wages, employer taxes, retirement contributions, and credits each affect taxable
 
 Bundling bookkeeping, payroll, and tax with one CPA-led team keeps everything in one place. The same team that processes your payroll sees your tax projection, our secure online platform lets you see updates in real time, and a fixed monthly fee keeps planning conversations simple.
 
-## Common Questions
-
-**Should I give raises now or wait until the labor market settles further?**
-
-Give raises where the replacement cost exceeds the raise. For a $55,000 employee, a 4% increase costs about $2,370 with employer taxes, while a vacancy plus training can easily run several times that. For roles that are easy to fill, hold steady and use a one-time bonus instead.
-
-**Can a small real estate company claim the Work Opportunity Tax Credit?**
-
-Yes, if the new hire belongs to a targeted group and you file Form 8850 within 28 days of their start date. Credit amounts vary by group, and the program's extension status can change, so confirm it for the year of hire before you count on it in your budget.
-
-**Are real estate agents employees or independent contractors?**
-
-Licensed agents are often statutory nonemployees if their pay is tied to sales output and a written contract says so. Office staff, hourly assistants, and maintenance workers generally do not fit that rule and are usually employees. When the facts are mixed, document the analysis before you hire.
-
-**How much should I budget for a new hire beyond salary?**
-
-Plan on roughly 15% to 25% above base wages once you include employer payroll taxes, unemployment insurance, workers' compensation, and benefits. Your actual number depends on the benefits you offer and your Connecticut unemployment rate. A fully loaded budget prevents mid-year cash surprises.
-
 ## Talk through your hiring numbers with a CPA
 
 If you are weighing a hire, a raise, or a new benefit for your real estate, professional services, or retail business, Abramson & Company is glad to look at the numbers with you before you commit. [Book a hiring and payroll planning conversation](/contact) and our team will walk through your payroll, tax picture, and cash flow together.
