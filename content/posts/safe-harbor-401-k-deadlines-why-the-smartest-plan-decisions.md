@@ -17,6 +17,9 @@ canonical_url: https://www.abramsonco.com/resources/safe-harbor-401-k-deadlines-
 schema_markup: "FAQPage"
 answer_block: "For a calendar-year plan, the safe harbor decision generally has to be made by about December 1 to adopt a 3% nonelective contribution, and match-based plans need a notice 30–90 days before the plan year starts. After December 1, a retroactive 4% nonelective option remains until the end of the following plan year, but it costs more. Waiting until the tax return is prepared leaves only repair options."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Most real estate owners in Westport think about their 401(k) in March, when the tax return is on the table and the commission income for the year is already booked. By then, the best options are gone. The safe harbor election, the nonelective contribution that lets your plan skip testing, and the notice that makes a match-based safe harbor valid all have windows that close in the fall, some as early as December 1 for a calendar-year plan.
 
 If you own a property management company, a small brokerage, or a real estate investment business with a handful of employees, November is the month the decisions still matter. This post walks through the dates, a worked example, and the real estate wrinkles that change the answer.
