@@ -24,7 +24,7 @@ Imagine a small business that posts an open role and waits months for the right 
 
 Growing that person's skills can be a thoughtful path forward. Upskilling is a strategy many owners in Westport and across Fairfield County are weighing, and the tax code offers some helpful support. Here is how it can work for real estate, professional service, and retail businesses.
 
-## What an empty seat costs a real estate office
+## What an open position can cost a small business
 
 A vacancy often brings costs beyond the open salary line. Recruiting, interviewing, temporary coverage, and the time it takes a new hire to settle in all add up, and they look different for every business.
 
@@ -39,7 +39,7 @@ Every business is different, so we suggest comparing the two paths side by side 
 
 A team member you promote already knows your clients, your systems, and your routines. Upskilling does involve some uncertainty, since an employee may decide the new work is not a fit, or a trained employee may later move on. We cover ways to plan for that below.
 
-## Section 127: up to $5,250 per employee, tax-free
+## Section 127: employer-provided educational assistance
 
 One helpful provision for this strategy is employer-provided educational assistance under Section 127 of the Internal Revenue Code. When a plan meets the requirements, an employer can provide education benefits to employees up to an annual limit set by the IRS, generally without the employee owing income tax on that benefit.
 
