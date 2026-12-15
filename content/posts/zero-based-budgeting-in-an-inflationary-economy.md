@@ -16,6 +16,7 @@ secondary_keywords: ["budgeting during inflation", "how to budget when prices ke
 canonical_url: https://www.abramsonco.com/resources/zero-based-budgeting-in-an-inflationary-economy
 schema_markup: "FAQPage"
 answer_block: "Zero-based budgeting starts every period at zero and asks each expense to earn its place, which can serve small businesses well when prices rise unevenly. For real estate, retail and professional service businesses in Westport, that means repricing costs at today's rates, planning for taxes early, and giving every dollar of income a purpose. A full rebuild once a year with lighter check-ins is a common rhythm."
+faq_block: [{"question":"What is zero-based budgeting?","answer":"Zero-based budgeting starts every budget period at zero instead of copying last year's numbers. Each expense is listed, given a purpose, priced at today's cost and funded in order of priority. Every dollar of expected income is assigned a job, including savings, tax planning and cash reserves, so nothing drifts into unplanned spending."},{"question":"Does zero-based budgeting mean spending every dollar?","answer":"No. Zero-based means every dollar of income has an assigned purpose, and savings, tax planning and cash reserves all count as purposes. The goal is to make sure money goes where you chose to send it, rather than moving into spending by default or habit."},{"question":"Can zero-based budgeting work for a small business with irregular income?","answer":"Yes. Many owners build the plan around a cautious view of a slower period, fund fixed costs and tax planning first, and decide how to use any surplus when it arrives. Seasonal real estate, retail and professional service businesses can each adapt the approach to their own calendar."},{"question":"How does zero-based budgeting apply to real estate professionals?","answer":"Agents, investors and property managers can list each expense from scratch, from marketing and photography to insurance, repairs and property costs. Each line is tied to a purpose, such as supporting a signed listing, and major repair needs can be planned around the age of building systems."},{"question":"How can retail businesses and professional service providers use it?","answer":"Retailers can start from inventory, cost of goods, rent, payroll and processing fees, with seasonal plans for busy and slow periods. Professional service providers can start from payroll, software, licensing, insurance and office costs, connecting each to the client work it supports."},{"question":"How does budgeting connect to tax planning?","answer":"A line-by-line budget gives your CPA the inputs for a tax projection, and it helps you plan for estimated tax payments earlier. The right amount to set aside depends on your entity type, income and deductions, so we recommend reviewing it with your CPA. The IRS also publishes helpful basics online."},{"question":"How often should I rerun my budget?","answer":"Many businesses find a full rebuild once a year, plus a lighter check-in each quarter, works well when prices are moving. The quarterly pass is a chance to update changed quotes, redirect unspent funds and confirm that your tax planning still matches your year-to-date income."},{"question":"How can Abramson & Company help with budgeting in Westport?","answer":"Our CPA-led team supports small businesses in Westport, Fairfield County and the tri-state area. Our business management services bundle budgeting, revenue and expense analysis, and tax planning into one fixed monthly fee, and our secure online platform lets you and our team work from the same numbers in real time."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving Westport, Fairfield County, the tri-state area and the Bay Area*
@@ -101,3 +102,30 @@ A shared online platform helps here, because the numbers your CPA sees are the s
 ## Start from zero with someone who knows the numbers
 
 If you'd like a partner for a fresh start, our team would be glad to sit down with you. Abramson & Company has served Westport and Fairfield County since 2005, with CPA-led support for real estate professionals, retail businesses and professional service providers who want costs, cash flow and taxes planned in one place. [Book a budget rebuild conversation](/contact), or read more about how we work with [real estate clients](/specialties/real-estate).
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: What is zero-based budgeting?**
+A: Zero-based budgeting starts every budget period at zero instead of copying last year's numbers. Each expense is listed, given a purpose, priced at today's cost and funded in order of priority. Every dollar of expected income is assigned a job, including savings, tax planning and cash reserves, so nothing drifts into unplanned spending.
+
+**Q: Does zero-based budgeting mean spending every dollar?**
+A: No. Zero-based means every dollar of income has an assigned purpose, and savings, tax planning and cash reserves all count as purposes. The goal is to make sure money goes where you chose to send it, rather than moving into spending by default or habit.
+
+**Q: Can zero-based budgeting work for a small business with irregular income?**
+A: Yes. Many owners build the plan around a cautious view of a slower period, fund fixed costs and tax planning first, and decide how to use any surplus when it arrives. Seasonal real estate, retail and professional service businesses can each adapt the approach to their own calendar.
+
+**Q: How does zero-based budgeting apply to real estate professionals?**
+A: Agents, investors and property managers can list each expense from scratch, from marketing and photography to insurance, repairs and property costs. Each line is tied to a purpose, such as supporting a signed listing, and major repair needs can be planned around the age of building systems.
+
+**Q: How can retail businesses and professional service providers use it?**
+A: Retailers can start from inventory, cost of goods, rent, payroll and processing fees, with seasonal plans for busy and slow periods. Professional service providers can start from payroll, software, licensing, insurance and office costs, connecting each to the client work it supports.
+
+**Q: How does budgeting connect to tax planning?**
+A: A line-by-line budget gives your CPA the inputs for a tax projection, and it helps you plan for estimated tax payments earlier. The right amount to set aside depends on your entity type, income and deductions, so we recommend reviewing it with your CPA. The IRS also publishes helpful basics online.
+
+**Q: How often should I rerun my budget?**
+A: Many businesses find a full rebuild once a year, plus a lighter check-in each quarter, works well when prices are moving. The quarterly pass is a chance to update changed quotes, redirect unspent funds and confirm that your tax planning still matches your year-to-date income.
+
+**Q: How can Abramson & Company help with budgeting in Westport?**
+A: Our CPA-led team supports small businesses in Westport, Fairfield County and the tri-state area. Our business management services bundle budgeting, revenue and expense analysis, and tax planning into one fixed monthly fee, and our secure online platform lets you and our team work from the same numbers in real time.
