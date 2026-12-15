@@ -46,7 +46,7 @@ The last step is where zero-based budgeting earns its name. Every dollar of expe
 
 Clean, current books make step one much easier. Accurate transaction classification is the raw material here, and it is a big part of what our [outsourced accounting](/what-we-do/outsourced-accounting) team provides.
 
-## A hypothetical example for a real estate agent
+## An example for a real estate agent
 
 Imagine an agent whose income arrives in bunches around busy selling seasons. Rebuilding from zero, the agent lists every expense: lead-generation portals, listing photography, staging, mailers, mileage, insurance and brokerage fees. Each line gets a purpose, such as "supports a signed listing" or "brings in buyer inquiries."
 
