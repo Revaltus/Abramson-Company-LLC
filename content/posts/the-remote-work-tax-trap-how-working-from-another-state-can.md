@@ -101,24 +101,6 @@ On the tax side, personalized tax strategies mean we look at the actual combinat
 
 For federal-level employer guidance, the [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is the right starting point for payroll tax basics, though it does not cover state rules.
 
-## Common Questions
-
-**Do I have to withhold taxes for another state if my employee works from home there?**
-
-Usually yes, if that state has an income tax. Withholding generally follows where the work is physically performed, and unemployment insurance registration applies even in states with no income tax. A few states have thresholds based on days worked, so check the specific state before you assume you are exempt.
-
-**What is the convenience of the employer rule?**
-
-It is a state rule that treats home workdays as in-state workdays when the employee works remotely for personal convenience rather than employer necessity. New York is the best known example. Connecticut applies a reciprocal version, so Westport employers and employees may be affected from either side of the state line.
-
-**Can one remote employee create tax nexus for my business?**
-
-Yes. An employee working in a state can give a business a physical presence there, which may require registration and income or franchise tax filings. Federal protection under Public Law 86-272 covers only solicitation of orders for tangible goods, so most real estate and service firms do not qualify.
-
-**What should I do when an employee moves out of Connecticut?**
-
-Get the new address and start date in writing, update the W-4 and state withholding the same week, and register for unemployment insurance in the new state if it is required. Then confirm that Connecticut withholding has stopped. Late fixes are possible but cost more than a quick update.
-
 If you have a team member outside Connecticut, or someone is about to move, [schedule a remote work tax review](/contact) and our Westport team will talk through your payroll states, registrations, and residency questions with you.
 
 <!-- block: faq-accordion -->
