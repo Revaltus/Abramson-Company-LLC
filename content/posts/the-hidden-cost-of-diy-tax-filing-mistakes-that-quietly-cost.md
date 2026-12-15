@@ -1,21 +1,21 @@
 ---
-title: "DIY tax filing mistakes that quietly cost small business owners"
+title: "DIY tax filing mistakes that quietly cost individual taxpayers"
 slug: the-hidden-cost-of-diy-tax-filing-mistakes-that-quietly-cost
 date: 2026-12-15
 content_type: blog
 author: "Ray Abramson, CPA"
-excerpt: "Tax software checks the answers you give it. For small business owners in real estate, professional services, and retail, the most helpful questions are the ones nobody prompts you to ask."
+excerpt: "Tax software checks the answers you give it. For individuals with rental property, freelance income, or stock options, the most helpful questions are the ones nobody prompts you to ask."
 image: westport-real-estate-owner-reviewing-tax-return.jpg
 image_alt: "Property owner reviewing tax documents and a laptop at a kitchen table"
-tags: ["DIY tax filing", "small business taxes", "Westport CPA", "tax planning"]
+tags: ["DIY tax filing", "individual taxes", "Westport CPA", "tax planning"]
 categories: [c-4aa1ee, c-81aba1]
-meta_title: "DIY Tax Filing Mistakes for Small Business Owners"
-meta_description: "Common DIY tax filing mistakes for small businesses in real estate, professional services, and retail, and when a Westport CPA team can help."
+meta_title: "DIY Tax Filing Mistakes for Individual Taxpayers"
+meta_description: "Common DIY tax filing mistakes for individuals with rental property, 1099 income, or stock options, and when a Westport CPA team can help."
 target_keyword: "DIY tax filing mistakes"
-secondary_keywords: ["common tax filing mistakes", "tax software vs CPA", "missed tax deductions and credits", "when to hire a CPA for taxes", "DIY tax filing mistakes for small business owners"]
+secondary_keywords: ["common tax filing mistakes", "tax software vs CPA", "missed tax deductions and credits", "when to hire a CPA for taxes", "DIY tax filing mistakes for individual taxpayers"]
 canonical_url: https://www.abramsonco.com/resources/the-hidden-cost-of-diy-tax-filing-mistakes-that-quietly-cost
 schema_markup: "FAQPage"
-answer_block: "Tax software only checks the numbers you enter, so the most common DIY tax filing mistakes come from questions it never asks. Real estate owners often face depreciation and repair-versus-improvement questions. Professional service providers face estimated payments and multi-state income. Retailers face sales tax, inventory, and payroll. A CPA team can help when your situation grows beyond a simple return."
+answer_block: "Tax software only checks the numbers you enter, so the most common DIY tax filing mistakes come from questions it never asks. Rental property owners often face depreciation and repair-versus-improvement questions. Freelancers and 1099 earners face estimated payments and multi-state income. Individuals with stock options face questions about the tax implications of a sale. A CPA team can help when your situation grows beyond a simple return."
 faq_block: [{"question":"Can I file my small business taxes with tax software?","answer":"Many owners do, especially when their situation is simple. Software is good at checking that the numbers you enter add up. It does not weigh judgment calls such as how to classify a purchase or how income is sourced across states. If your situation has grown, a conversation with a CPA team can help you decide what fits."},{"question":"What should real estate owners double-check on a DIY return?","answer":"Real estate owners often review depreciation setup, how projects are classified as repairs or improvements, passive loss carryforwards, and basis records for any sale. Software relies on what you enter for each of these. Our team can walk through them with you, and the IRS explains rental topics in Publication 527."},{"question":"What do professional service providers often overlook?","answer":"Professional service providers often have 1099 income without withholding, so estimated payment timing and business deductions such as home office and mileage deserve attention. Clients in other states can also add filing requirements. A year-round conversation with your CPA team helps you plan for these instead of reacting to them."},{"question":"What are common tax questions for retail businesses?","answer":"Retail owners often have questions about inventory valuation, cost of goods sold, sales tax across states, and payroll for seasonal and year-round staff. Software records the totals you provide. Our team can help you set up consistent processes so your records support your return, and the IRS offers guidance in Publication 535."},{"question":"When should I bring in a CPA instead of using software?","answer":"Consider it when you own several properties, sell or exchange property, earn mostly 1099 income, run a retail business with employees and inventory, file in more than one state, or receive a tax notice. Every situation is personal, so a CPA can confirm what applies to you."},{"question":"What does Abramson & Company offer small business owners?","answer":"We offer bookkeeping, payroll, tax, and advisory services led by CPAs, and they can be bundled for a fixed monthly fee. Clients share documents on our secure online platform and review them with a CPA in real time. Audit Protection covers IRS notice handling and state and federal representation."},{"question":"Do you work with clients outside Westport?","answer":"Yes. We serve Westport and Fairfield County, the tri-state area of Connecticut, New York, and New Jersey, and clients in California, especially the Bay Area. Our secure online platform makes it easy to collaborate no matter where you are, and several team members know each client well enough to step in for one another."}]
 ---
 
@@ -23,21 +23,21 @@ faq_block: [{"question":"Can I file my small business taxes with tax software?",
 
 Tax software is very good at one thing: confirming that the numbers you typed add up. It will catch a missing Social Security number, flag a mismatched 1099, and carry totals to the right form. What it cannot do is ask whether a major purchase belongs on the repairs line or the improvements line, or whether a deduction is available to your kind of business.
 
-That gap is where DIY tax filing mistakes can get costly. The software is doing its job. It checks the answers you give it, and the most helpful questions are the ones nobody prompts you to ask. Whether you run a professional practice, own rental property, or operate a retail shop, a few of those questions come up again and again.
+That gap is where DIY tax filing mistakes can get costly. The software is doing its job. It checks the answers you give it, and the most helpful questions are the ones nobody prompts you to ask. Whether you own rental property, earn freelance income, or receive stock options, a few of those questions come up again and again.
 
 ## Why software checks your inputs and not your situation
 
 Consumer tax programs work through an interview. You answer, they populate forms, and they flag anything that is internally inconsistent. That is useful for a simple return, and the [IRS filing page](https://www.irs.gov/filing) lists free and low-cost options that many people use happily.
 
-A business return is different because the important decisions happen before any form is filled out. How you classify a purchase, how you track your time, and how you handle income from several sources are judgment calls, not data-entry questions. The software accepts what you enter and moves on, so a return can look complete while a few planning opportunities go unnoticed.
+A return with rental, freelance, or investment income is different because the important decisions happen before any form is filled out. How you classify a purchase, how you track your time, and how you handle income from several sources are judgment calls, not data-entry questions. The software accepts what you enter and moves on, so a return can look complete while a few planning opportunities go unnoticed.
 
-## Real estate: depreciation, repairs, and passive losses
+## Rental property: depreciation, repairs, and passive losses
 
-For real estate professionals and property owners, the biggest questions are often ones the software does not raise on its own. Depreciation is a good example. Land and buildings are treated differently, and the software generally asks about depreciation only if you tell it you have a depreciable asset.
+For individuals who own rental property, the biggest questions are often ones the software does not raise on its own. Depreciation is a good example. Land and buildings are treated differently, and the software generally asks about depreciation only if you tell it you have a depreciable asset.
 
 ![House keys resting on closing documents for a rental property purchase](/content-assets/rental-property-closing-documents-keys.jpg)
 
-Here are the real estate questions worth a second look:
+Here are the rental property questions worth a second look:
 
 - **Depreciation:** Has it been set up for each property, and has the land and building split been documented?
 - **Repairs versus improvements:** Software offers one box for repairs and maintenance. Whether a project is a repair or a capital improvement is a decision, not an input.
@@ -47,25 +47,23 @@ Here are the real estate questions worth a second look:
 
 For vacation property, our post on [turning a second home into a tax win](/resources/how-to-turn-a-second-home-into-a-tax-win) explains how rental days and personal days change the picture. The IRS also explains [rental income and expenses](https://www.irs.gov/publications/p527) in Publication 527.
 
-## Professional service providers: income that arrives in lumps
+## Freelancers and 1099 earners: income that arrives in lumps
 
-Consultants, agents, and other professional service providers often receive 1099 income with no withholding. Software can print estimated payment vouchers, but they may not reflect a busy quarter or a slow one.
+Consultants, agents, and other independent earners often receive 1099 income with no withholding. Software can print estimated payment vouchers, but they may not reflect a busy quarter or a slow one.
 
 - **Estimated payments:** Timing matters, and Connecticut has its own schedule alongside the federal one.
-- **Business deductions:** Home office, mileage, and health insurance depend on how your work is set up.
+- **Deductions:** Home office, mileage, and health insurance depend on how your work is set up.
 - **Multiple states:** Clients or property in New York, New Jersey, or California can mean more than one state return.
 
 The IRS [Tax Withholding Estimator](https://www.irs.gov/individuals/tax-withholding-estimator) is a helpful starting point, and a projection built around your own work calendar can add clarity.
 
-## Retail: inventory, sales tax, and payroll
+## Stock options and life changes: planning beyond the form
 
-Retail owners juggle more moving parts than most. Software handles the totals, and a few other areas benefit from a closer look:
+Some of the biggest tax decisions for individuals come from events rather than paychecks. Software records the totals you provide, and a few areas benefit from a closer look:
 
-- **Inventory and cost of goods sold:** How you count and value stock shapes your results.
-- **Sales tax:** Rules and filing schedules vary by state, which matters if you sell across the tri-state area.
-- **Payroll:** Seasonal staff, W-2 and 1099 workers, and payroll tax filings all need consistent handling.
-
-The IRS offers a helpful overview of [business expenses](https://www.irs.gov/publications/p535) in Publication 535.
+- **Stock options:** The tax implications of a sale depend on the type of option and the timing, so it helps to run the numbers before you sell.
+- **Moving between states:** A move can mean part-year filings in more than one state.
+- **Projections:** One tax projection can show you where you stand before the year ends.
 
 ## What the software asks and what it may not
 
@@ -74,7 +72,7 @@ The IRS offers a helpful overview of [business expenses](https://www.irs.gov/pub
 | Buying a rental | Purchase price | Land and building split, closing costs in basis |
 | Major property project | Repairs amount | Repair or capital improvement guidance |
 | Contract or commission income | Total 1099 amount | Estimated payment planning, home office, mileage |
-| Retail inventory | Year-end total | Valuation method, cost of goods sold review |
+| Selling stock options | Sale proceeds | Options analysis, tax implications of the sale |
 | Multi-state activity | Home state | Additional state filings and sourcing |
 
 The IRS also maintains a page on [credits and deductions for individuals](https://www.irs.gov/credits-deductions-for-individuals). It describes what exists, and a conversation with a CPA can help connect it to your situation.
@@ -85,19 +83,19 @@ Software works well for many returns. You may want a second set of eyes when:
 
 - You own more than one rental, or you are selling or exchanging a property.
 - Your income is mostly 1099 with no withholding.
-- You operate a retail business with inventory, sales tax, or employees.
+- You hold stock options or other equity compensation.
 - You earn income or own property in more than one state.
 - You received an IRS or Connecticut Department of Revenue Services notice.
 
 Any one of these is a good reason to talk it through. Tax situations are personal, so your own CPA can confirm what applies to you.
 
-## How our team supports small business owners
+## How our team supports individual taxpayers
 
-Abramson & Company has served Westport and Fairfield County since 2005. Professional service providers, real estate professionals, and retail businesses are the niches we know best. Our [Tax Plus](/what-we-do/personal-income-tax) service covers personal tax preparation, deduction analysis, year-round support, and one tax projection.
+Abramson & Company has served Westport and Fairfield County since 2005. We know property owners, independent professionals, and individuals with more complex returns well. Our [Tax Plus](/what-we-do/personal-income-tax) service covers personal tax preparation, deduction analysis, year-round support, and one tax projection.
 
 You can share documents on our secure online platform and review them with a CPA in real time. Several team members know each client well enough to step in for one another, so your questions get answered. Audit Protection covers IRS notice handling and state and federal representation. If you prefer everything in one place, bookkeeping, payroll, tax, and advisory can be bundled for a fixed monthly fee.
 
-To see how we work with property owners, visit our [real estate accounting page](/specialties/real-estate).
+To see how we work with rental property owners, visit our [real estate accounting page](/specialties/real-estate).
 
 ## Talk it through before you file
 
