@@ -17,6 +17,9 @@ canonical_url: https://www.abramsonco.com/resources/zero-based-budgeting-in-an-i
 schema_markup: "FAQPage"
 answer_block: "Zero-based budgeting starts every period at zero and requires each expense to justify itself, which makes it better than carry-forward budgets when prices rise unevenly. For a Westport real estate professional, that means repricing insurance, marketing and repairs at current costs, funding taxes first, and assigning every dollar of income a job. Rerun it fully once a year and lightly each quarter."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Most real estate professionals we talk to in Westport can tell you what they spent on marketing last quarter. Fewer can tell you whether it was the right amount. Prices for photography, insurance, repairs and software keep creeping up, and a budget that starts with "last year plus a little" quietly bakes every one of those increases in, along with every habit that stopped paying off two years ago. Zero-based budgeting fixes that by starting every period at zero and making each expense justify itself.
 
 This post walks through how that works for agents, investors and property managers in Westport and Fairfield County, with real numbers and a few opinions.
