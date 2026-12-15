@@ -1,5 +1,5 @@
 ---
-title: "Safe Harbor 401(k) Deadlines for Small Business Owners: Professional Services, Real Estate, and Retail"
+title: "Safe Harbor 401(k) Deadlines for Small Business Owners"
 slug: safe-harbor-401-k-deadlines-why-the-smartest-plan-decisions
 date: 2026-12-15
 content_type: blog
