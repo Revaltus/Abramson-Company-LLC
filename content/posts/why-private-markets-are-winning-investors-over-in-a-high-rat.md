@@ -17,6 +17,9 @@ canonical_url: https://www.abramsonco.com/resources/why-private-markets-are-winn
 schema_markup: "FAQPage"
 answer_block: "Private markets investing can diversify a portfolio, but the investment's structure drives the tax result. Expect K-1s that may arrive after the April deadline, income that can be taxable before you receive cash, passive loss limits for real estate funds, and possible UBTI in retirement accounts. Model the tax, filing states, and cash needs before committing capital."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 A Westport broker closes a strong year, looks at a stock index that leans on a handful of mega-cap names, and gets a call about a private real estate fund targeting a return well above what a money market account pays. The pitch deck covers projected returns in detail. It rarely covers what next April looks like.
 
 That gap is where most of the trouble starts. Private markets investing can make sense, but the tax, liquidity, and reporting trade-offs are easier to handle before you wire money than after the first K-1 shows up.
