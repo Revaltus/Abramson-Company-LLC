@@ -20,7 +20,7 @@ faq_block: [{"question":"When should a small business start its year-end bookkee
 ---
 
 
-*By Abramson & Company, LLC, a CPA firm serving clients in Westport, Fairfield County, the tri-state area, and California*
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
 
 Year-end is a great time to give your books a little attention. A tidy December makes tax season smoother and gives you room to make decisions while the year is still open.
 
