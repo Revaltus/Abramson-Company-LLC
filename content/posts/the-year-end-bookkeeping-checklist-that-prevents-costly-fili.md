@@ -22,7 +22,7 @@ faq_block: [{"question":"When should a small business start its year-end bookkee
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Westport, Fairfield County, the tri-state area, and California*
 
-Year-end is a wonderful time to give your books a little attention. A tidy December makes tax season smoother and gives you room to make decisions while the year is still open.
+Year-end is a great time to give your books a little attention. A tidy December makes tax season smoother and gives you room to make decisions while the year is still open.
 
 This checklist is written for small business owners across Westport and Fairfield County. You are busy running your business, so we have kept it practical, with notes for the industries our team enjoys working with: real estate, professional services, retail, equine, and influencers.
 
