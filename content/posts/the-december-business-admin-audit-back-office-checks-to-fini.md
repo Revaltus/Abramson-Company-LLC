@@ -138,24 +138,6 @@ Scan paper files into a secure folder and label them by entity and year. Our onl
 
 If you want to extend this into a full-year system, our [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december) maps the deadlines that follow in January through April. Real estate owners can also see how we work with agents, investors, and property managers on our [real estate accounting page](/specialties/real-estate).
 
-## Common Questions
-
-**Do I need a W-9 from every vendor, or just the big ones?**
-
-Collect one from every vendor you expect to pay near or above the reporting threshold, and ideally every vendor, period. A W-9 takes two minutes to complete at the start of a job and several emails to chase in January. The [IRS small business resources](https://www.irs.gov/businesses/small-businesses-self-employed) explain which payments are reportable.
-
-**What happens if I misclassify a worker?**
-
-You can owe back payroll taxes, penalties, and interest, and the worker may file for unemployment benefits that trigger a state review. The cost depends on how many people and how many years are involved. Fixing a borderline arrangement in December is far cheaper than defending it after a claim.
-
-**Should I reconcile accounts monthly or only at year-end?**
-
-Monthly is better, because errors are easier to trace when they are 30 days old instead of 300. If you have skipped months, a December catch-up still helps, and it is the basis for accurate year-end financials and tax returns. Ask your CPA to review the books once the reconciliations are done.
-
-**Is this audit worth doing if I use a payroll provider?**
-
-Yes. A payroll provider processes what you give it. It does not know that an employee moved, that a contractor now works like staff, or that your bookkeeping and payroll reports disagree. The review catches those gaps before the provider files your W-2s.
-
 ## Get your year-end review on the calendar
 
 You do not have to run this audit alone. Abramson & Company has been a CPA-led firm in Westport since 2005. Our team offers bookkeeping, payroll, tax, and advisory services for a fixed monthly fee, and several of us know each client well enough to step in for one another. If you'd like a second set of eyes on your books before December 31, [book a year-end review with our Westport team](/contact) and we'll help you close the year with confidence.
