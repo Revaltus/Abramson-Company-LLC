@@ -1,5 +1,5 @@
 ---
-title: "The Year-End Bookkeeping Checklist for Westport Small Businesses"
+title: "The Year-End Bookkeeping Checklist for Small Businesses"
 slug: the-year-end-bookkeeping-checklist-that-prevents-costly-fili
 date: 2026-12-14
 content_type: blog
