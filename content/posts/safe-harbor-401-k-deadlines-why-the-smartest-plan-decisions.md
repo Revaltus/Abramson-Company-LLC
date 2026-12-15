@@ -64,7 +64,7 @@ Our [real estate accounting page](/specialties/real-estate) shares more about ho
 
 **Retail.** Think of a retail shop that adds seasonal and part-time team members for the holidays. Eligibility rules determine who participates and when, and that affects the cost of any employer contribution. Because Q4 is also the busiest payroll season, an early plan review helps keep it from becoming one more thing on a crowded to-do list.
 
-In every case, our [payroll](/what-we-do) and tax planning work hand in hand, since the final payroll run of the year is where many retirement decisions are carried out.
+In every case, our payroll and tax planning work hand in hand, since the final payroll run of the year is where many retirement decisions are carried out.
 
 ## If the planning window is closing
 
