@@ -17,6 +17,9 @@ canonical_url: https://www.abramsonco.com/resources/your-business-compliance-cal
 schema_markup: "BlogPosting"
 answer_block: "A business compliance calendar is one schedule of every federal, Connecticut, payroll, and local filing your business owes, with one named owner and an earlier internal buffer date for each. Build it in December, while year-end moves are still possible and before the January 31 W-2, 1099, and payroll deadlines arrive. For Westport real estate owners, include March 15 partnership returns, pass-through entity tax estimates, and Westport property tax installments."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Most real estate owners we meet in Westport are not careless with deadlines. They are busy. A landlord with six units across two LLCs, or an agent running a small team of 1099 contractors, is closing deals and fielding tenant calls, and nobody has written down that the partnership return is due March 15. Then it slips, and a penalty that was entirely preventable shows up in the mail.
 
 December is the cheapest month to fix that. Nothing is due yet, your books are nearly complete for the year, and you can still make year-end moves. This post walks through a business compliance calendar built for real estate owners, agents, and property managers in Westport and Fairfield County, with an owner and a buffer date attached to every line.
