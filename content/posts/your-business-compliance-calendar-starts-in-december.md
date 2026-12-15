@@ -1,65 +1,66 @@
 ---
-title: "Your Business Compliance Calendar Starts in December"
+title: "Your Small Business Compliance Calendar Starts in December"
 slug: your-business-compliance-calendar-starts-in-december
 date: 2026-12-14
 content_type: blog
 author: "Ray Abramson, CPA"
-excerpt: "December is the cheapest month to prevent missed filings. Here is a business compliance calendar for Westport real estate owners, with an owner and a buffer date for every deadline."
+excerpt: "December is a calm, helpful time to plan ahead. Here is a friendly small business compliance calendar for Westport and Fairfield County owners, with an owner and a reminder date for every deadline."
 image: westport-real-estate-owner-compliance-calendar.jpg
-image_alt: "Real estate owner marking tax and filing deadlines on a wall calendar at a desk"
-tags: ["compliance calendar", "real estate tax", "payroll deadlines", "year-end planning"]
+image_alt: "Small business owner marking tax and filing deadlines on a wall calendar at a desk"
+tags: ["compliance calendar", "small business", "payroll deadlines", "year-end planning"]
 categories: [c-4aa1ee]
-meta_title: "Business Compliance Calendar for Westport Real Estate"
-meta_description: "Build a business compliance calendar in December: federal, Connecticut, and payroll deadlines for Westport real estate owners, with owners and buffer dates assigned."
-target_keyword: "business compliance calendar"
-secondary_keywords: ["small business tax deadlines", "annual business filing deadlines", "tax compliance checklist for small business", "payroll tax deadlines", "business compliance calendar for Real Estate"]
+meta_title: "Small Business Compliance Calendar | Westport CT CPA"
+meta_description: "Build a small business compliance calendar in December. A Westport Connecticut CPA firm shares a friendly framework for federal, state, and payroll filings across your industry."
+target_keyword: "small business compliance calendar"
+secondary_keywords: ["small business tax deadlines", "annual business filing deadlines", "tax compliance checklist for small business", "payroll tax deadlines", "Westport Connecticut CPA", "Fairfield County CT accountant"]
 canonical_url: https://www.abramsonco.com/resources/your-business-compliance-calendar-starts-in-december
 schema_markup: "BlogPosting"
-answer_block: "A business compliance calendar is one schedule of every federal, Connecticut, payroll, and local filing your business owes, with one named owner and an earlier internal buffer date for each. Build it in December, while year-end moves are still possible and before the January 31 W-2, 1099, and payroll deadlines arrive. For Westport real estate owners, include March 15 partnership returns, pass-through entity tax estimates, and Westport property tax installments."
+answer_block: "A small business compliance calendar is one schedule of the federal, Connecticut, payroll, and local filings your business owes, with one named owner and an earlier reminder date for each. December is a good time to build it, while year-end planning is still possible and before January reporting begins. Real estate, professional service, retail, equine, influencer, and not-for-profit businesses each have their own mix of filings, so confirm yours with your CPA."
 ---
 
-*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+*By Abramson & Company, LLC, a CPA firm serving Westport, Fairfield County, the tri-state area, and clients in California*
 
-Most real estate owners we meet in Westport are not careless with deadlines. They are busy. A landlord with six units across two LLCs, or an agent running a small team of 1099 contractors, is closing deals and fielding tenant calls, and nobody has written down that the partnership return is due March 15. Then it slips, and a penalty that was entirely preventable shows up in the mail.
+Small business owners wear a lot of hats. Between serving customers, supporting your team, and running day-to-day operations, filing dates are easy to lose track of, and that is completely understandable. A simple calendar can lift a lot of that weight.
 
-December is the cheapest month to fix that. Nothing is due yet, your books are nearly complete for the year, and you can still make year-end moves. This post walks through a business compliance calendar built for real estate owners, agents, and property managers in Westport and Fairfield County, with an owner and a buffer date attached to every line.
+December is a wonderful time to build one. Nothing is due yet, your books are close to complete for the year, and there is still time for year-end planning. Here is a friendly framework for small businesses in Westport and Fairfield County, with an owner assigned to every deadline.
 
-## Why December beats January for compliance planning
+## Why December is a great time to plan
 
-In January, the calendar plans you. W-2s, 1099s, fourth-quarter payroll returns, and the final estimated payment all land within about two weeks of each other. If you build the calendar then, you are already behind on the first deadline.
+In January, several filings tend to arrive close together, including W-2s, 1099s, and fourth-quarter payroll reports. Starting your calendar in December gives you room to plan at a relaxed pace.
 
-In December, you can still act on the numbers. Equipment can be placed in service before December 31. A retirement plan can be adopted. A cost segregation study can be scoped for a property you closed on this year. And you have time to ask your property manager for the vendor tax IDs you will need for 1099s, which is the request that takes longest to fill.
+December is also a good moment to talk through year-end questions with your CPA, such as equipment purchases, retirement plan options, and entity choices. It is also a good time to gather the vendor information you will need for year-end reporting.
 
-The [SBA's guidance on staying legally compliant](https://www.sba.gov/business-guide/manage-your-business/stay-legally-compliant) makes a similar point in general terms: compliance is a recurring set of obligations at the federal, state, and local level, not a one-time setup. For a Connecticut real estate business, those three levels are the IRS, the Department of Revenue Services and Secretary of State, and your town.
+The [SBA's guidance on staying legally compliant](https://www.sba.gov/business-guide/manage-your-business/stay-legally-compliant) makes a similar point in general terms: compliance is a recurring set of obligations at the federal, state, and local level, not a one-time setup. For a Connecticut business, those three levels are the IRS, the Department of Revenue Services and Secretary of State, and your town.
 
-## The calendar for a Westport real estate owner
+## A sample calendar for Westport small businesses
 
-Here is a working version for a calendar-year business with rental properties held in LLCs taxed as partnerships, a small payroll, and a few contractors. Entity types and fiscal years change the details, so treat this as a starting draft, not a final answer.
+Here is a starting draft for a calendar-year business with a small payroll and a few contractors. Entity types, fiscal years, and yearly rule changes affect the details, so please confirm your own dates with your CPA.
 
-| Date | What is due | Suggested owner | Your buffer date |
-|---|---|---|---|
-| Jan 1 (one-month grace period) | Westport property tax installment, second half | Owner or bookkeeper | Dec 15 |
-| Jan 15 | Q4 federal and Connecticut estimated tax payments for individuals | Owner, with CPA projection | Jan 5 |
-| Jan 31 | W-2s and 1099-NEC filed; 1099-MISC rent statements to recipients; Form 941 and 940; Connecticut annual withholding reconciliation; Connecticut Q4 unemployment report | Payroll provider or bookkeeper | Jan 15 |
-| Mar 15 | Partnership and S corporation returns, or an extension | CPA, with year-end books from your bookkeeper | Books closed Feb 15 |
-| Mar 31 | Connecticut Secretary of State annual report for most entities; 1099-MISC e-filed with the IRS | Owner or office manager | Mar 15 |
-| Apr 15 | Individual returns, Q1 estimates, C corporation returns, or extensions | CPA and owner | Apr 1 |
-| Apr 30, Jul 31, Oct 31 | Form 941 and Connecticut quarterly unemployment reports | Payroll provider | 5 business days before |
-| Jun 15, Sep 15 | Q2 and Q3 estimated payments | Owner | 5 business days before |
-| Jul 1 | Westport property tax installment, first half | Owner or bookkeeper | Jun 15 |
-| Sep 15 and Oct 15 | Extended partnership and S corporation returns; extended individual returns | CPA | Aug 31 and Sep 30 |
-| Nov 1 | Business personal property declaration with the town, if you own taxable equipment or furnishings | Owner or property manager | Oct 15 |
-| Dec 31 | Year-end purchases, retirement contributions, entity elections | Owner and CPA | Dec 1 meeting |
+| When | What to plan for | Suggested owner |
+|---|---|---|
+| Early January | Property tax installments, if you own property | Owner or bookkeeper |
+| Mid-January and quarterly | Estimated tax payments | Owner, with CPA input |
+| Late January | W-2s, 1099s, payroll returns, and annual reconciliations | Payroll provider or bookkeeper |
+| Spring | Partnership, S corporation, and individual returns, or extensions; state annual reports | CPA and owner |
+| Quarterly | Payroll and unemployment reports | Payroll provider |
+| Summer | Property tax installments | Owner or bookkeeper |
+| Fall | Extended returns; business personal property declarations with the town | CPA and owner |
+| December | Year-end planning meeting | Owner and CPA |
 
-A few lines deserve a closer note for this industry.
+For each row, pick a reminder date that comes a little before the official date, so there is always breathing room.
 
-**Pass-through entity tax.** Connecticut's pass-through entity tax applies to most partnerships and S corporations and runs on its own estimated payment schedule, separate from your personal estimates. Missing it can cost you a federal deduction benefit as well as add interest, so it gets its own row on the calendars we build.
+## How the calendar fits your industry
 
-**Contractor 1099s.** If you pay a plumber, painter, or landscaper $600 or more during the year for your rental business, a 1099-NEC is probably due January 31. The reporting threshold has been changing for 2026 payments, so we confirm it each January rather than relying on memory.
+Every business has its own rhythm. Here are some items our team often helps clients think about, by specialty:
 
-**Short-term rentals.** If you rent a Westport property for stays under 30 days, Connecticut occupancy tax filings come with their own schedule. Those are easy to forget because they sit outside your income tax work.
+- **Real estate:** property tax installments, contractor reporting, depreciation planning, and any short-term rental filings.
+- **Professional service providers:** estimated taxes, payroll, contractor reporting, and license or continuing education renewals.
+- **Retail:** sales tax filings, inventory timing, seasonal payroll, and business personal property declarations.
+- **Equine businesses:** payroll for barn and stable staff, sales tax questions, and how each activity is treated for tax purposes.
+- **Influencers:** income from several brands and platforms, contractor forms, and regular estimated payments.
+- **Not-for-profit organizations:** annual information returns, state registrations, and payroll.
 
-**Licenses and continuing education.** Agents and brokers have state license renewal and education deadlines. They are not tax filings, but a lapse stops commissions just as effectively. Put them on the same calendar.
+Your CPA can tell you which of these apply to you.
 
 ## Assign one owner per deadline
 
@@ -72,37 +73,33 @@ For each row, write one name. Usually it breaks down like this:
 - **Your payroll provider:** deposits, quarterly returns, and W-2 and 1099 processing.
 - **Your CPA:** entity returns, extensions, projections, and the year-end planning meeting.
 
-The second part matters just as much: name a backup. At Abramson & Company, several team members know each client well enough to step in for one another, and that is the standard we recommend for your own office too. If your only person who knows the payroll login is on vacation the week of January 31, the calendar has a hole in it.
+It also helps to name a backup. At Abramson & Company, several team members know each client well enough to step in for one another, and a backup is a lovely idea for your own office too, so the calendar keeps moving when someone is out.
 
-Our [outsourced accounting](/what-we-do/outsourced-accounting) service bundles bookkeeping, payroll, tax, and audit protection for one fixed monthly fee, so the owner column often reads the same name on every line. Clients also use our secure online platform to see what has been filed and what is waiting on them, in real time.
+Our [outsourced accounting](/what-we-do/outsourced-accounting) service bundles bookkeeping, payroll, tax, and audit protection for one fixed monthly fee, which keeps your calendar simple. Clients also use our secure online platform to see what has been filed and what is waiting on them, in real time.
 
-## Build buffer dates before the penalties start
+## Add reminder dates for peace of mind
 
-The government's date is the last possible day. Your date should be earlier, and the gap should reflect how long the task takes and who you are waiting on.
+The official date is the last possible day. A reminder date a bit earlier gives everyone room to gather information and ask questions.
 
-Three examples with real numbers:
-
-- **A late partnership return.** The IRS charges more than $200 per partner, per month, for up to 12 months. A three-member LLC that files four months late faces over $2,400 in penalties before a dollar of tax is counted. A March 1 internal date for a complete set of books is cheap insurance against that.
-- **A late payroll deposit.** Penalties run from 2 percent for deposits one to five days late up to 10 percent after 15 days, and 15 percent if the IRS has already sent a notice. On a $9,000 quarterly deposit, that is $180 to $1,350 for a bookkeeping slip.
-- **A late information return.** Per-form penalties for W-2s and 1099s start around $60 and climb the later you file. Ten contractor forms filed late add up faster than most owners expect.
-
-A workable rule: set the buffer at 10 business days for anything that needs information from someone else, and 5 business days for anything you can do alone. Then decide your extension on March 1, not March 14. An extension is a perfectly good tool, but it extends the time to file, not the time to pay, so the tax estimate still needs to be right.
+- **Tasks that need information from others:** allow extra time for vendors, tenants, clients, or team members to respond.
+- **Tasks you handle yourself:** a shorter cushion is usually enough.
+- **Extensions:** they can be a helpful tool. Ask your CPA early in the year how an extension would work for your situation, so you can decide with confidence.
 
 ## A December checklist you can finish in an afternoon
 
-You do not need a software rollout. You need a list and a couple of hours.
+You do not need a big project. A simple list and a couple of quiet hours will do.
 
 ![Landlord reviewing rental property paperwork and filings at a desk](/content-assets/landlord-reviewing-rental-paperwork.jpg)
 
-1. **Pull last year's filings.** Every return, every notice, every state letter. This tells you which deadlines you actually have, not which ones a generic list says you have.
-2. **List every entity.** Each LLC, S corporation, or sole proprietorship has its own federal, Connecticut, and Secretary of State obligations. A Westport investor with three LLCs has three sets.
+1. **Pull last year's filings.** Every return, every notice, every state letter. This shows you which deadlines are specific to your business.
+2. **List every entity.** Each LLC, S corporation, or sole proprietorship has its own federal, Connecticut, and Secretary of State obligations. A business with three entities, for example, would have three sets.
 3. **List every person you pay.** Employees, contractors, and property managers. Confirm each contractor has a signed W-9 on file.
 4. **Mark property tax installments.** Check your Westport bills for the July 1 and January 1 dates and the grace period. Confirm with the town if anything on your bill looks different.
 5. **Write the owner and backup beside each line.**
 6. **Set the buffer dates** and put them on a shared calendar with reminders, not in someone's head.
 7. **Book your year-end planning call.** Ask for a tax projection for the current year, while moves are still possible.
 
-Agents and brokerages can run the same list with different inputs: agent 1099s, brokerage split reporting, and quarterly estimates that follow commission timing. Investors will add depreciation schedules and cost segregation. Our [real estate accounting](/specialties/real-estate) team builds calendars around those differences for clients across Westport and Fairfield County.
+Whatever your industry, the same list works with different inputs. Our [real estate accounting](/specialties/real-estate) team and our other specialty teams are happy to help you shape a calendar around your business across Westport and Fairfield County.
 
 ## Common Questions
 
@@ -122,4 +119,4 @@ Often, yes. An LLC taxed as a partnership files by March 15, a month before indi
 
 Penalties vary by filing. A partnership return costs more than $200 per partner per month, and late payroll deposits run from 2 to 15 percent of the amount due. If you have already missed one, call your CPA quickly, because penalty relief is sometimes available for a first-time miss with a clean history.
 
-If you would like a calendar built for your properties, entities, and payroll, [contact our Westport office](/contact). A CPA from our team will walk through your filings with you and set owners and buffer dates before the new year begins.
+If you would like a calendar built for your business, entities, and payroll, [contact our Westport office](/contact). A CPA from our team will walk through your filings with you and set owners and reminder dates before the new year begins.
