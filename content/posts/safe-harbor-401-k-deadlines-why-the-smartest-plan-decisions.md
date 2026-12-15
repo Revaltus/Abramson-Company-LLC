@@ -60,8 +60,6 @@ The scenarios below are hypothetical illustrations to help you picture the quest
 - Related entities, such as a brokerage plus a management company, may be treated as one employer for plan purposes.
 - Rental income is treated differently from wages, so it helps to review how your plan defines compensation.
 
-Our [real estate accounting page](/specialties/real-estate) shares more about how we support agents, investors, and property managers.
-
 **Retail.** Think of a retail shop that adds seasonal and part-time team members for the holidays. Eligibility rules determine who participates and when, and that affects the cost of any employer contribution. Because Q4 is also the busiest payroll season, an early plan review helps keep it from becoming one more thing on a crowded to-do list.
 
 In every case, our payroll and tax planning work hand in hand, since the final payroll run of the year is where many retirement decisions are carried out.
