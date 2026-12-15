@@ -97,28 +97,6 @@ Some employers use a training repayment agreement, where the employee agrees to 
 
 A thoughtful budget helps too. Our [business management services](/what-we-do/business-management-services) include budgeting, payroll analysis, and tax planning and projections, which can help you test a training plan against your cash flow before you commit. For the bigger picture on hiring and raises, our post on [how the labor market is finding a new balance](/resources/the-labor-market-is-finding-a-new-balance-5-moves-small-busi) covers the compensation side.
 
-## Common Questions
-
-**Is employee training tax deductible for a small business?**
-
-Often, yes. Training that maintains or improves skills for an employee's current job may be deductible as an ordinary business expense. Education that prepares an employee for a new role may fit better under a written Section 127 plan. Your CPA can help confirm how it applies to your situation.
-
-**Can I use Section 127 for independent contractors?**
-
-No. Section 127 applies to employees. Training for an independent contractor may be handled as a business expense, and worker classification matters. We recommend reviewing the arrangement with our team before paying for courses.
-
-**Does upskilling work for real estate, professional service, and retail businesses?**
-
-Yes, it can fit all three. A brokerage, a professional practice, and a retail store each have roles where a current team member can grow into more responsibility. The right approach depends on your goals, staffing, and budget.
-
-**How much should a small business set aside for upskilling?**
-
-There is no one-size-fits-all answer. Our team can use your budget, payroll, and staffing needs to build a plan that fits your cash flow.
-
-**Are there credits or grants for training?**
-
-Possibly. Federal training credits are limited, and state or local programs change often. We check what is currently available before including anything in your plans.
-
 ## Start with the numbers for your own office
 
 If you own a real estate, professional service, or retail business in Westport or Fairfield County and the hiring pool feels thin, our team can walk through your options with you in plain language. [Book an upskilling planning conversation](/contact) and we will look at your staffing needs, your budget, and the tax treatment together.
