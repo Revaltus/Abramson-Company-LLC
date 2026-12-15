@@ -16,6 +16,7 @@ secondary_keywords: ["common tax filing mistakes", "tax software vs CPA", "misse
 canonical_url: https://www.abramsonco.com/resources/the-hidden-cost-of-diy-tax-filing-mistakes-that-quietly-cost
 schema_markup: "FAQPage"
 answer_block: "Tax software only checks the numbers you enter, so the most common DIY tax filing mistakes come from questions it never asks. Real estate owners often face depreciation and repair-versus-improvement questions. Professional service providers face estimated payments and multi-state income. Retailers face sales tax, inventory, and payroll. A CPA team can help when your situation grows beyond a simple return."
+faq_block: [{"question":"Can I file my small business taxes with tax software?","answer":"Many owners do, especially when their situation is simple. Software is good at checking that the numbers you enter add up. It does not weigh judgment calls such as how to classify a purchase or how income is sourced across states. If your situation has grown, a conversation with a CPA team can help you decide what fits."},{"question":"What should real estate owners double-check on a DIY return?","answer":"Real estate owners often review depreciation setup, how projects are classified as repairs or improvements, passive loss carryforwards, and basis records for any sale. Software relies on what you enter for each of these. Our team can walk through them with you, and the IRS explains rental topics in Publication 527."},{"question":"What do professional service providers often overlook?","answer":"Professional service providers often have 1099 income without withholding, so estimated payment timing and business deductions such as home office and mileage deserve attention. Clients in other states can also add filing requirements. A year-round conversation with your CPA team helps you plan for these instead of reacting to them."},{"question":"What are common tax questions for retail businesses?","answer":"Retail owners often have questions about inventory valuation, cost of goods sold, sales tax across states, and payroll for seasonal and year-round staff. Software records the totals you provide. Our team can help you set up consistent processes so your records support your return, and the IRS offers guidance in Publication 535."},{"question":"When should I bring in a CPA instead of using software?","answer":"Consider it when you own several properties, sell or exchange property, earn mostly 1099 income, run a retail business with employees and inventory, file in more than one state, or receive a tax notice. Every situation is personal, so a CPA can confirm what applies to you."},{"question":"What does Abramson & Company offer small business owners?","answer":"We offer bookkeeping, payroll, tax, and advisory services led by CPAs, and they can be bundled for a fixed monthly fee. Clients share documents on our secure online platform and review them with a CPA in real time. Audit Protection covers IRS notice handling and state and federal representation."},{"question":"Do you work with clients outside Westport?","answer":"Yes. We serve Westport and Fairfield County, the tri-state area of Connecticut, New York, and New Jersey, and clients in California, especially the Bay Area. Our secure online platform makes it easy to collaborate no matter where you are, and several team members know each client well enough to step in for one another."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving Westport, Fairfield County, the tri-state area, and clients in California*
@@ -119,3 +120,27 @@ Hire one when you sell a property, buy a second rental, start earning mostly 109
 ## Talk it through before you file
 
 If you are weighing software against professional support this season, [reach out to our team](/contact) and bring last year's return. We will walk through your situation with you and share what support could look like.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I file my small business taxes with tax software?**
+A: Many owners do, especially when their situation is simple. Software is good at checking that the numbers you enter add up. It does not weigh judgment calls such as how to classify a purchase or how income is sourced across states. If your situation has grown, a conversation with a CPA team can help you decide what fits.
+
+**Q: What should real estate owners double-check on a DIY return?**
+A: Real estate owners often review depreciation setup, how projects are classified as repairs or improvements, passive loss carryforwards, and basis records for any sale. Software relies on what you enter for each of these. Our team can walk through them with you, and the IRS explains rental topics in Publication 527.
+
+**Q: What do professional service providers often overlook?**
+A: Professional service providers often have 1099 income without withholding, so estimated payment timing and business deductions such as home office and mileage deserve attention. Clients in other states can also add filing requirements. A year-round conversation with your CPA team helps you plan for these instead of reacting to them.
+
+**Q: What are common tax questions for retail businesses?**
+A: Retail owners often have questions about inventory valuation, cost of goods sold, sales tax across states, and payroll for seasonal and year-round staff. Software records the totals you provide. Our team can help you set up consistent processes so your records support your return, and the IRS offers guidance in Publication 535.
+
+**Q: When should I bring in a CPA instead of using software?**
+A: Consider it when you own several properties, sell or exchange property, earn mostly 1099 income, run a retail business with employees and inventory, file in more than one state, or receive a tax notice. Every situation is personal, so a CPA can confirm what applies to you.
+
+**Q: What does Abramson & Company offer small business owners?**
+A: We offer bookkeeping, payroll, tax, and advisory services led by CPAs, and they can be bundled for a fixed monthly fee. Clients share documents on our secure online platform and review them with a CPA in real time. Audit Protection covers IRS notice handling and state and federal representation.
+
+**Q: Do you work with clients outside Westport?**
+A: Yes. We serve Westport and Fairfield County, the tri-state area of Connecticut, New York, and New Jersey, and clients in California, especially the Bay Area. Our secure online platform makes it easy to collaborate no matter where you are, and several team members know each client well enough to step in for one another.
