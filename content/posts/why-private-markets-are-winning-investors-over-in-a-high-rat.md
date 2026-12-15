@@ -16,6 +16,7 @@ secondary_keywords: ["private markets investing for small business owners", "pri
 canonical_url: https://www.abramsonco.com/resources/why-private-markets-are-winning-investors-over-in-a-high-rat
 schema_markup: "FAQPage"
 answer_block: "Private markets investing can help small business owners diversify, but the investment's structure drives the tax result. Expect K-1s that may arrive late, income that can be taxable before you receive cash, passive loss rules for real estate funds, and possible UBTI in retirement accounts. Plan for the tax, filing states, and cash needs with your CPA before committing capital."
+faq_block: [{"question":"Are private equity gains taxed at capital gains rates?","answer":"Often, but not always. Gains from portfolio companies held long enough usually pass through as long-term capital gain. The same K-1 can also carry ordinary income, interest, and limited fee deductions. Your share depends on the fund's holdings, so reviewing the K-1 detail with your CPA is a helpful habit."},{"question":"Why can a K-1 arrive late, and what can I do?","answer":"Funds that invest in other partnerships often wait for those K-1s first, so yours may arrive after many investors expect it. Talk with your CPA about an extension, review the IRS guidance on estimated taxes, and send the K-1 to our team as soon as it arrives."},{"question":"Can I hold a private fund in my IRA?","answer":"Yes, through a self-directed IRA with a custodian that allows it. If the fund uses debt or operates a business, the IRA may owe tax on unrelated business taxable income and file Form 990-T. Fees and valuation requirements also matter, so compare the after-tax picture with your CPA."},{"question":"Why can a private credit fund create tax before I receive cash?","answer":"Partnerships generally report your share of income whether or not it is distributed. If a private credit fund reinvests the interest it earns, your K-1 can still show taxable interest income. Planning for estimated taxes in advance helps keep cash flow comfortable."},{"question":"How do passive loss rules affect real estate fund investors?","answer":"Depreciation in a real estate syndication can create a paper loss on your K-1, which is generally passive and may offset passive income rather than other income. Unused losses typically carry forward. The IRS explains the rules in Publication 925, and our team can help you apply them."},{"question":"How does private markets investing fit different small businesses?","answer":"It depends on your cash flow. Real estate professionals, professional service providers, retail owners, equine businesses, influencers, and not-for-profits each have different income patterns and tax questions. Our team reviews a possible commitment alongside your bookkeeping, payroll, tax, and advisory picture."},{"question":"Why does liquidity matter before I invest in a private fund?","answer":"Private funds often lock up money for years and may call capital in stages. Those calls can land near estimated tax payments or business expenses. Reviewing your cash flow first helps you commit an amount you are comfortable leaving invested for the full fund term."},{"question":"What should I ask a fund sponsor before committing capital?","answer":"Ask when K-1s are issued, how many states the K-1 will cover, how income is expected to be characterized, whether borrowing could create UBTI, how fees and carried interest are reported, what happens if you miss a capital call, and how you can exit. Then review the answers with your CPA."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
@@ -134,3 +135,30 @@ Yes, through a self-directed IRA, though it requires a custodian that allows it.
 ## Talk it through before you sign
 
 Private markets investing rewards the people who read the subscription documents with the tax return in mind. If you are weighing a private equity, private credit, or real estate fund, our CPA-led team can help you think through the tax effects, estimated payments, and filing needs before you commit. [Book a private investment tax review](/contact) and let's talk it through together.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Are private equity gains taxed at capital gains rates?**
+A: Often, but not always. Gains from portfolio companies held long enough usually pass through as long-term capital gain. The same K-1 can also carry ordinary income, interest, and limited fee deductions. Your share depends on the fund's holdings, so reviewing the K-1 detail with your CPA is a helpful habit.
+
+**Q: Why can a K-1 arrive late, and what can I do?**
+A: Funds that invest in other partnerships often wait for those K-1s first, so yours may arrive after many investors expect it. Talk with your CPA about an extension, review the IRS guidance on estimated taxes, and send the K-1 to our team as soon as it arrives.
+
+**Q: Can I hold a private fund in my IRA?**
+A: Yes, through a self-directed IRA with a custodian that allows it. If the fund uses debt or operates a business, the IRA may owe tax on unrelated business taxable income and file Form 990-T. Fees and valuation requirements also matter, so compare the after-tax picture with your CPA.
+
+**Q: Why can a private credit fund create tax before I receive cash?**
+A: Partnerships generally report your share of income whether or not it is distributed. If a private credit fund reinvests the interest it earns, your K-1 can still show taxable interest income. Planning for estimated taxes in advance helps keep cash flow comfortable.
+
+**Q: How do passive loss rules affect real estate fund investors?**
+A: Depreciation in a real estate syndication can create a paper loss on your K-1, which is generally passive and may offset passive income rather than other income. Unused losses typically carry forward. The IRS explains the rules in Publication 925, and our team can help you apply them.
+
+**Q: How does private markets investing fit different small businesses?**
+A: It depends on your cash flow. Real estate professionals, professional service providers, retail owners, equine businesses, influencers, and not-for-profits each have different income patterns and tax questions. Our team reviews a possible commitment alongside your bookkeeping, payroll, tax, and advisory picture.
+
+**Q: Why does liquidity matter before I invest in a private fund?**
+A: Private funds often lock up money for years and may call capital in stages. Those calls can land near estimated tax payments or business expenses. Reviewing your cash flow first helps you commit an amount you are comfortable leaving invested for the full fund term.
+
+**Q: What should I ask a fund sponsor before committing capital?**
+A: Ask when K-1s are issued, how many states the K-1 will cover, how income is expected to be characterized, whether borrowing could create UBTI, how fees and carried interest are reported, what happens if you miss a capital call, and how you can exit. Then review the answers with your CPA.
