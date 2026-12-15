@@ -17,6 +17,10 @@ canonical_url: https://www.abramsonco.com/resources/the-year-end-bookkeeping-che
 schema_markup: "FAQPage"
 answer_block: "A year-end bookkeeping checklist for real estate owners starts with reconciling every bank, card, loan, and deposit account through December 31. Then sort repairs from improvements, collect W-9s for 1099 vendors, settle receivables and payables, file closing statements and improvement records, and tie payroll to your filings. Doing this in early December makes filing faster and leaves time for tax planning."
 ---
+
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Most of the tax-season stress we see in Westport real estate comes from books that were never cleaned up in December. The return itself is rarely the hard part. The hard part is a January spent hunting for a missing closing statement, a bank account that is off by $1,100, or a contractor who was paid $6,400 and never sent a W-9.
 
 This checklist is written for the people we work with every day: agents with commission income landing in three different weeks, landlords with a few units in Fairfield County, and investors juggling a mortgage, a line of credit, and a contractor on speed dial. Work through it in the first three weeks of December and filing gets faster, cheaper, and a lot quieter.
