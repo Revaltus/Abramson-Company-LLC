@@ -1,5 +1,5 @@
 ---
-title: "Small Business Owners: Growing Your Current Team Can Cost Less Than Hiring Into a Labor Shortage"
+title: "Small Business Owners: Is Growing Your Current Team a Smart Alternative to Hiring in a Labor Shortage?"
 slug: stop-competing-for-scarce-talent-why-upskilling-your-current
 date: 2026-12-15
 content_type: blog
@@ -18,7 +18,7 @@ schema_markup: "BlogPosting"
 answer_block: "Training a current employee can be a thoughtful alternative to recruiting in a labor shortage. Section 127 lets an employer provide educational assistance to employees tax-free up to an annual IRS limit, and job-related training is generally deductible as a business expense. Real estate, professional service, and retail businesses can all use these tools. Confirm the details for your situation with a CPA."
 ---
 
-*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+*By Abramson & Company, LLC, a CPA firm serving clients in Westport, Fairfield County, the tri-state area, and the Bay Area*
 
 Imagine a small business that posts an open role and waits months for the right applicant. Meanwhile, a dedicated team member who already knows the clients, the systems, and the way things get done is ready for a new challenge.
 
