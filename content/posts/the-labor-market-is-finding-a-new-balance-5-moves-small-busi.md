@@ -20,7 +20,7 @@ faq_block: [{"question":"Should I give raises now or wait until the labor market
 ---
 
 
-*By Abramson & Company, LLC, a CPA firm serving clients in Westport, Fairfield County, the tri-state area, and California*
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
 
 The hiring frenzy of 2022 and early 2023 has eased, wage growth has slowed from its peak, and the question for many small business owners has shifted from "can I find anyone?" to "what should I pay, and what will it really cost?" Whether you run a real estate company, a professional services practice, or a retail shop, each hire is a payroll decision, a tax decision, and a cash flow decision at the same time. A steadier market gives you room to plan with care.
 
@@ -30,9 +30,9 @@ Below are the areas worth thinking through for a small business in Westport, Fai
 
 A more balanced market lets you price a role thoughtfully, choose how to structure it, and line up credits and benefits before the first day. Each type of business feels it a little differently:
 
-- **[Real estate](/specialties/real-estate):** property management and maintenance roles may stay competitive, while agents and referral-based staff follow the transaction cycle.
-- **[Professional services](/specialties/professional-service-providers/):** hiring often follows client workload, so timing a new role to your pipeline matters.
-- **[Retail](/specialties/retail/):** staffing tends to move with seasons and foot traffic, which makes flexible hours and seasonal hires part of the plan.
+- [**Real estate**](/specialties/real-estate)**:** property management and maintenance roles may stay competitive, while agents and referral-based staff follow the transaction cycle.
+- [**Professional services**](/specialties/professional-service-providers/)**:** hiring often follows client workload, so timing a new role to your pipeline matters.
+- [**Retail**](/specialties/retail/)**:** staffing tends to move with seasons and foot traffic, which makes flexible hours and seasonal hires part of the plan.
 
 Because of this, one blanket answer to "should I hire, raise, or hold?" rarely fits. Each role deserves its own review.
 
