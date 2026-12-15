@@ -101,7 +101,7 @@ A shared online platform helps here, because the numbers your CPA sees are the s
 
 ## Start from zero with someone who knows the numbers
 
-If you'd like a partner for a fresh start, our team would be glad to sit down with you. Abramson & Company has served Westport and Fairfield County since 2005, with CPA-led support for real estate professionals, retail businesses and professional service providers who want costs, cash flow and taxes planned in one place. [Book a budget rebuild conversation](/contact), or read more about how we work with [real estate clients](/specialties/real-estate).
+If you'd like a partner for a fresh start, our team would be glad to sit down with you. Abramson & Company has served Westport and Fairfield County since 2005, with CPA-led support for real estate professionals, retail businesses and professional service providers who want costs, cash flow and taxes planned in one place. [Book a budget rebuild conversation](/contact).
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
