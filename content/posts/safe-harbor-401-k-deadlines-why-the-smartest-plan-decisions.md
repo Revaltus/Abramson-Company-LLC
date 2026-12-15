@@ -16,6 +16,7 @@ secondary_keywords: ["safe harbor 401(k) notice requirements", "401(k) year-end 
 canonical_url: https://www.abramsonco.com/resources/safe-harbor-401-k-deadlines-why-the-smartest-plan-decisions
 schema_markup: "FAQPage"
 answer_block: "Safe harbor 401(k) decisions generally need to be made before the plan year ends, and match-based plans need an employee notice before the plan year begins. Reviewing your plan in the fall gives small businesses the most planning options. Your plan documents and the IRS set the exact dates, and our team can help you confirm them."
+faq_block: [{"question":"Can I still adopt a safe harbor plan late in the year?","answer":"In many cases, yes. Current rules may allow certain safe harbor choices to be adopted later in the plan year or even afterward, though the requirements and costs differ. Because plan documents and the law both matter, our team can help you confirm which options apply to your business."},{"question":"Do I need to send a safe harbor notice to employees?","answer":"It depends on the design. Match-based safe harbor plans generally require a notice to employees before the plan year begins, while nonelective designs often have lighter notice requirements. Employees also need a fair chance to make deferral elections, so check your plan document and the IRS guidance."},{"question":"What are the deadlines for a solo 401(k) with no employees?","answer":"Employee deferrals generally need to be made within the plan year, and for an S-corp owner they run through payroll. Employer contributions are generally tied to the business tax return due date, including extensions. Rules for new plans can change, so please confirm current details."},{"question":"Does a safe harbor plan cover independent contractors, such as real estate agents?","answer":"Independent contractors are generally not part of the employer's plan, but how a worker is classified matters. If the working relationship looks more like employment, or some team members are paid on W-2, coverage may change. Our team can help you review classification as part of plan design."},{"question":"How can a 401(k) plan work for professional service providers?","answer":"Professional practices such as consulting, design, or legal firms often have a small team and owners who want to save meaningfully. Safe harbor designs can be one option to consider. Our team can review payroll, bonus timing, and staff eligibility alongside your tax planning."},{"question":"What should retail businesses with seasonal staff consider?","answer":"Seasonal and part-time team members may or may not be eligible, depending on your plan's eligibility rules. Eligibility can affect the cost of employer contributions, so it helps to review plan terms before the busy season. Our payroll and tax teams can help you plan ahead."},{"question":"Can related businesses affect my 401(k) plan?","answer":"Yes. Owners with several related companies, such as a brokerage and a property management business, may find that the IRS treats them as a single employer for plan purposes. That can affect who must be covered. Our team can help you map out your entities and ownership."},{"question":"What should I bring to a year-end 401(k) planning meeting?","answer":"Bring your plan document, last year's testing results, a year-to-date payroll report, a list of related businesses and owners, a projection of year-end revenue, and hire dates and hours for part-time or seasonal team members. You can share these through our secure online platform before we meet."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Westport, Fairfield County, the tri-state area, and California. This article is general information, not tax or legal advice.*
@@ -108,3 +109,30 @@ Typically not, because independent contractors are generally excluded from the e
 If you own a professional practice, a real estate business, or a retail shop in Westport, Fairfield County, or the wider tri-state area, we would be glad to help. A short conversation with our CPA-led team can help you understand your options and what to sign before year-end.
 
 [Schedule a year-end 401(k) review](/contact)
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Can I still adopt a safe harbor plan late in the year?**
+A: In many cases, yes. Current rules may allow certain safe harbor choices to be adopted later in the plan year or even afterward, though the requirements and costs differ. Because plan documents and the law both matter, our team can help you confirm which options apply to your business.
+
+**Q: Do I need to send a safe harbor notice to employees?**
+A: It depends on the design. Match-based safe harbor plans generally require a notice to employees before the plan year begins, while nonelective designs often have lighter notice requirements. Employees also need a fair chance to make deferral elections, so check your plan document and the IRS guidance.
+
+**Q: What are the deadlines for a solo 401(k) with no employees?**
+A: Employee deferrals generally need to be made within the plan year, and for an S-corp owner they run through payroll. Employer contributions are generally tied to the business tax return due date, including extensions. Rules for new plans can change, so please confirm current details.
+
+**Q: Does a safe harbor plan cover independent contractors, such as real estate agents?**
+A: Independent contractors are generally not part of the employer's plan, but how a worker is classified matters. If the working relationship looks more like employment, or some team members are paid on W-2, coverage may change. Our team can help you review classification as part of plan design.
+
+**Q: How can a 401(k) plan work for professional service providers?**
+A: Professional practices such as consulting, design, or legal firms often have a small team and owners who want to save meaningfully. Safe harbor designs can be one option to consider. Our team can review payroll, bonus timing, and staff eligibility alongside your tax planning.
+
+**Q: What should retail businesses with seasonal staff consider?**
+A: Seasonal and part-time team members may or may not be eligible, depending on your plan's eligibility rules. Eligibility can affect the cost of employer contributions, so it helps to review plan terms before the busy season. Our payroll and tax teams can help you plan ahead.
+
+**Q: Can related businesses affect my 401(k) plan?**
+A: Yes. Owners with several related companies, such as a brokerage and a property management business, may find that the IRS treats them as a single employer for plan purposes. That can affect who must be covered. Our team can help you map out your entities and ownership.
+
+**Q: What should I bring to a year-end 401(k) planning meeting?**
+A: Bring your plan document, last year's testing results, a year-to-date payroll report, a list of related businesses and owners, a projection of year-end revenue, and hire dates and hours for part-time or seasonal team members. You can share these through our secure online platform before we meet.
