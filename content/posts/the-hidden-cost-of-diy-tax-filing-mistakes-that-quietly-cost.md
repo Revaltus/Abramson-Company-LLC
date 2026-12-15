@@ -17,6 +17,9 @@ canonical_url: https://www.abramsonco.com/resources/the-hidden-cost-of-diy-tax-f
 schema_markup: "FAQPage"
 answer_block: "Tax software only validates the numbers you enter, so the costliest DIY tax filing mistakes are the questions it never asks. For real estate owners, that usually means missed depreciation, repairs versus improvements, passive loss limits, basis errors at sale, and incorrect estimated payments. A CPA is worth hiring when you sell a property, own multiple rentals, or earn 1099 commissions."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Tax software is very good at one thing: confirming that the numbers you typed add up. It will catch a missing Social Security number, flag a mismatched 1099, and run the math on Schedule E without a single arithmetic error. What it will not do is ask whether the $38,000 you spent on a roof belongs on the repairs line, or whether you ever claimed depreciation on the Saugatuck cottage you have rented out since 2016.
 
 That gap is where DIY tax filing mistakes get expensive. The software is not wrong. It just only checks the answers you give it, and the costliest errors are questions you did not know to ask. For real estate owners and agents in Westport, those questions come up constantly.
