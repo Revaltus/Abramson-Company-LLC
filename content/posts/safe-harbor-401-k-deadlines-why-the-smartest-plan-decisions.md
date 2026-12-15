@@ -86,24 +86,6 @@ Our Business Foundation Services include retirement plan analysis, and our Busin
 
 For a broader seasonal checklist, our posts on the [year-end bookkeeping checklist](/resources/the-year-end-bookkeeping-checklist-that-prevents-costly-fili) and your [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december) cover the neighboring deadlines.
 
-## Common Questions
-
-**Can I still adopt a safe harbor plan after December 1?**
-
-Yes, in many cases. A plan that misses the 30-day-before-year-end window can still adopt a safe harbor nonelective contribution of at least 4% of pay, as long as the amendment is adopted by the end of the following plan year. It costs about one percentage point more of payroll than the 3% option, so earlier is cheaper.
-
-**Do I need to send a safe harbor notice if I use the 3% nonelective contribution?**
-
-Generally no, since the SECURE Act removed the annual notice requirement for nonelective safe harbor plans. Match-based safe harbor plans still need the notice 30–90 days before the plan year begins. Employees must also still have a reasonable chance to make deferral elections, so check your plan document.
-
-**What are the deadlines for a solo 401(k) with no employees?**
-
-Employee deferrals generally must be made by December 31 for the year, and for an S-corp owner they run through payroll. Employer contributions can usually be made up to the business's tax return due date, including extensions. Recent law changes allow some first-year plans more flexibility, so confirm before relying on it.
-
-**Does a safe harbor plan cover my 1099 real estate agents?**
-
-Typically not, because independent contractors are generally excluded from the employer's plan. But classification matters. If agents are treated as W-2 employees, or if the working relationship looks like employment, they may need to be included in coverage and in any nonelective contribution.
-
 ## Let's look at your plan together
 
 If you own a professional practice, a real estate business, or a retail shop in Westport, Fairfield County, or the wider tri-state area, we would be glad to help. A short conversation with our CPA-led team can help you understand your options and what to sign before year-end.
