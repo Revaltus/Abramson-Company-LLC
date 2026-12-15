@@ -1,114 +1,89 @@
 ---
-title: "Safe Harbor 401(k) Deadlines: Why the Smartest Plan Decisions Get Made in November"
+title: "Safe Harbor 401(k) Deadlines: A Year-End Planning Guide for Small Businesses"
 slug: safe-harbor-401-k-deadlines-why-the-smartest-plan-decisions
 date: 2026-12-15
 content_type: blog
 author: "Ray Abramson, CPA"
-excerpt: "Safe harbor elections, nonelective contributions, and testing fixes have windows that close before year-end. Here is the calendar, with a worked example for Westport real estate owners."
+excerpt: "Safe harbor elections and employer contributions have timing windows that can close before year-end. Here is a friendly guide for small businesses, including professional service providers, real estate, and retail."
 image: business-owner-reviewing-retirement-plan-with-cpa.jpg
 image_alt: "A small business owner and an accountant reviewing retirement plan documents together at a desk"
-tags: ["401(k) planning", "year-end tax planning", "real estate", "business owners"]
+tags: ["401(k) planning", "year-end tax planning", "small business", "professional services", "real estate", "retail"]
 categories: [c-81aba1]
-meta_title: "Safe Harbor 401(k) Deadlines: Westport Owner's Guide"
-meta_description: "Safe harbor 401(k) deadlines close before year-end. See the notice dates, 3% and 4% nonelective options, and testing fixes for Westport real estate owners."
+meta_title: "Safe Harbor 401(k) Deadlines: Small Business Guide"
+meta_description: "Safe harbor 401(k) deadlines can close before year-end. A Westport CPA guide for small businesses in professional services, real estate, and retail."
 target_keyword: "safe harbor 401(k) deadlines"
-secondary_keywords: ["safe harbor 401(k) notice requirements", "401(k) year-end planning for business owners", "avoid 401(k) nondiscrimination testing failure", "solo and small business 401(k) contribution deadlines", "safe harbor 401(k) deadlines for Real Estate"]
+secondary_keywords: ["safe harbor 401(k) notice requirements", "401(k) year-end planning for business owners", "avoid 401(k) nondiscrimination testing failure", "solo and small business 401(k) contribution deadlines", "safe harbor 401(k) deadlines for Real Estate", "401(k) planning for professional service providers", "401(k) planning for retail businesses"]
 canonical_url: https://www.abramsonco.com/resources/safe-harbor-401-k-deadlines-why-the-smartest-plan-decisions
 schema_markup: "FAQPage"
-answer_block: "For a calendar-year plan, the safe harbor decision generally has to be made by about December 1 to adopt a 3% nonelective contribution, and match-based plans need a notice 30–90 days before the plan year starts. After December 1, a retroactive 4% nonelective option remains until the end of the following plan year, but it costs more. Waiting until the tax return is prepared leaves only repair options."
+answer_block: "Safe harbor 401(k) decisions generally need to be made before the plan year ends, and match-based plans need an employee notice before the plan year begins. Reviewing your plan in the fall gives small businesses the most planning options. Your plan documents and the IRS set the exact dates, and our team can help you confirm them."
 ---
 
-*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+*By Abramson & Company, LLC, a CPA firm serving clients in Westport, Fairfield County, the tri-state area, and California. This article is general information, not tax or legal advice.*
 
-Most real estate owners in Westport think about their 401(k) in March, when the tax return is on the table and the commission income for the year is already booked. By then, the best options are gone. The safe harbor election, the nonelective contribution that lets your plan skip testing, and the notice that makes a match-based safe harbor valid all have windows that close in the fall, some as early as December 1 for a calendar-year plan.
+Year-end is a busy season for small business owners, and retirement plan decisions often get squeezed in between everything else. The good news is that a little planning in the fall opens up more choices. The safe harbor election, the employer contribution that can simplify annual testing, and the employee notice for match-based plans all have timing windows that can close before the year does.
 
-If you own a property management company, a small brokerage, or a real estate investment business with a handful of employees, November is the month the decisions still matter. This post walks through the dates, a worked example, and the real estate wrinkles that change the answer.
+Whether you run a professional practice, a real estate business, or a retail shop, our team is here to help you sort out what applies to you and when.
 
-## Why November is the real deadline for a calendar-year plan
+## Why fall is a smart time to review your 401(k)
 
-A 401(k) with employees has to pass nondiscrimination testing, called ADP and ACP testing, every year. The tests compare what highly compensated employees (anyone who owns more than 5% of the business, plus higher earners) defer and receive against what everyone else gets. If the owner contributes far more, as a percentage of pay, than the staff do, the plan fails.
+A 401(k) with employees generally has to pass annual nondiscrimination testing, often called ADP and ACP testing. The tests compare what owners and higher earners contribute with what the rest of the team contributes. When the results are uneven, a plan may need corrections, such as refunds or additional employer contributions.
 
-A failed test has consequences. The owner's excess contributions get refunded and taxed. Or the company has to make corrective contributions on behalf of the staff, often at a cost nobody budgeted for.
+A safe harbor design is built to simplify that testing in exchange for a required employer contribution. Because the commitment, and sometimes a notice to employees, has to happen within the plan year, fall is when you have the most choices. Planning ahead lets you choose the design that fits your business, rather than reacting to test results later.
 
-A safe harbor design skips most of that testing in exchange for a guaranteed employer contribution. The catch is timing. The guarantee has to be locked in, and in some cases communicated to employees, while there is still time left in the plan year. Wait until the return is being prepared and you are choosing from the repair options, not the planning options.
+The [IRS 401(k) plan overview](https://www.irs.gov/retirement-plans/plan-sponsor/401k-plan-overview) covers the basics of how these plans work. Below is a general look at the calendar.
 
-The [IRS 401(k) plan overview](https://www.irs.gov/retirement-plans/plan-sponsor/401k-plan-overview) covers the basics of how these plans work. What follows is the calendar side, which is where owners get caught.
+## The calendar at a glance
 
-## The dates that matter, in order
+The table below is a general framework for a calendar-year plan. Exact dates depend on your plan document, your business structure, and current law, so please confirm them with your plan documents, the IRS, and your advisors.
 
-The table below assumes a calendar-year plan and a business that files on the same calendar year. Your plan document can be stricter than the law, so treat these as the general framework and confirm against your own documents.
-
-| Date | What closes or happens | Why it matters |
+| Timing | What happens | Why it matters |
 |---|---|---|
-| Early October to early December of the prior year | Window for the safe harbor notice (30–90 days before the plan year starts) | Required for match-based safe harbor plans so employees know the match is coming |
-| About December 1 | Last day to amend an existing plan to a 3% safe harbor nonelective contribution for the current year | Miss it, and the only route left is the higher 4% retroactive option |
-| December 31 | Last day for most new plan adoptions and for employee deferrals through payroll | Deferrals come out of wages, so the final payroll run is the real cutoff |
-| March 15 | Refund of excess contributions from a failed ADP/ACP test, without a 10% employer excise tax | Applies to plans without automatic enrollment; the clock starts when the plan year ends |
-| Business tax return due date, including extensions | Deadline to make employer contributions and still deduct them for that year | S-corps and partnerships are March 15 (September 15 extended); sole proprietors April 15 (October 15 extended) |
-| December 31 of the following year | Last day to fund a safe harbor nonelective contribution, make corrective contributions, or adopt the retroactive 4% option | This is the outer limit for repairs, and it is expensive |
+| Before the plan year begins | Safe harbor notice for match-based plans | Employees learn about the match ahead of time |
+| Late in the plan year | Window to consider a nonelective safe harbor contribution | Earlier decisions generally mean more choices |
+| Final payroll run of the year | Employee deferrals from wages | Deferrals run through payroll, so the last payroll is the practical cutoff |
+| After year-end | Testing results and any corrections | Correction options have their own timelines |
+| Business tax return due date, including extensions | Employer contributions and the related deduction | Timing varies by business type |
 
-Two of those rows come from the SECURE Act. Before it, a safe harbor election generally had to be in place before the plan year began. Now a plan can switch to a 3% nonelective safe harbor as late as 30 days before year-end, and can still adopt it after that, up to the end of the following plan year, if the contribution is at least 4% of pay. The rules on mid-year and retroactive adoption have been updated more than once, so have your CPA confirm the current version before you sign anything.
+Safe harbor rules have been updated several times, including by the SECURE Act, so it helps to have a CPA confirm the current version before you sign any plan amendment.
 
-## What a 3% contribution costs a Westport property management company
+## What this can look like in your industry
 
-Here is a scenario we see often. A Westport property management company has an owner paid $250,000 in W-2 wages through an S-corp, and six employees (a leasing coordinator, an office manager, and four maintenance and building staff) with combined pay of $360,000.
+The scenarios below are hypothetical illustrations to help you picture the questions that come up. They are not descriptions of any real client, and every plan is different.
 
-The owner wants to defer $20,000, which is 8% of pay. The staff, on average, defer 2%. Under the ADP test, the owner's allowable rate with a 2% staff average is roughly 4%. The owner is at double that.
+**Professional service providers.** Imagine a small consulting, design, or legal practice where the owners want to save as much as they can through the plan. Safe harbor may be one way to keep that goal workable alongside the rest of the team's participation. Year-end bonuses also matter, since deferrals generally have to run through payroll, so it helps to plan those conversations early.
 
-Without safe harbor, the plan fails. About $10,000 of the owner's deferral gets refunded and shows up as taxable income. Alternatively, the company funds corrective contributions for the six employees. Neither outcome is what the owner had in mind in January.
+**Real estate.** Picture a property management company or small brokerage where closings tend to cluster late in the year. A few questions often come up:
 
-Now run the same plan as a 3% safe harbor nonelective plan:
+- Deferrals for an S-corp owner generally run through payroll, not distributions.
+- Licensed agents are often independent contractors, and how they are classified can affect plan coverage.
+- Related entities, such as a brokerage plus a management company, may be treated as one employer for plan purposes.
+- Rental income alone is generally not the kind of compensation a 401(k) is based on.
 
-- Total eligible pay is $610,000, so the contribution is $18,300.
-- The six employees receive $10,800 across their accounts.
-- The owner receives $7,500, which is deductible to the company and goes into the owner's own account.
-- The full $20,000 deferral stays in place, and the testing problem goes away.
+Our [real estate accounting page](/specialties/real-estate) shares more about how we support agents, investors, and property managers.
 
-The company spent $10,800 on staff retirement benefits it wasn't previously making, all deductible. Whether that math works depends on your margins and how much your staff values the benefit. But it is a number you can weigh in November. In April, you would simply be handed a refund or a bill.
+**Retail.** Think of a retail shop that adds seasonal and part-time team members for the holidays. Eligibility rules determine who participates and when, and that affects the cost of any employer contribution. Because Q4 is also the busiest payroll season, an early plan review helps keep it from becoming one more thing on a crowded to-do list.
 
-The safe harbor plan also generally exempts you from the top-heavy rules, which otherwise can require a minimum contribution when owners hold most of the plan's assets. In an owner-heavy plan, that is a real second benefit.
+In every case, our [payroll](/what-we-do) and tax planning work hand in hand, since the final payroll run of the year is where many retirement decisions are carried out.
 
-## Real estate wrinkles that change the answer
+## If the planning window is closing
 
-The example above is clean. Real estate businesses rarely are, and these are the issues that tend to come up.
+There is good news here: you generally still have options. Current rules may allow certain safe harbor choices to be adopted later than they once could, and there are established ways to correct testing results after the year ends. Each path has its own requirements and tradeoffs.
 
-![A property manager walking the exterior of a residential building with a clipboard](/content-assets/property-manager-walking-apartment-building.jpg)
-
-**Commission income lands late.** Many brokerages and investor-operators see a pile of closings in November and December, particularly ahead of year-end 1031 exchange deadlines. That is exactly when owners decide they want to put more into the plan. But deferrals for an S-corp owner have to run through payroll before December 31. You cannot defer from distributions. If you plan to pay yourself a year-end bonus and defer part of it, payroll has to be set up and processed in time. This is one reason our [payroll](/what-we-do) and tax planning work together, because the final payroll run of the year is where the retirement decision actually gets executed.
-
-**Agents are usually not your employees.** Licensed agents at a brokerage typically work as independent contractors on a 1099. They generally are not counted in the employer's plan the way W-2 staff are. But if the facts of the relationship look more like employment, or if you pay some agents on W-2, the plan's coverage and testing change. Get the classification right before you design the plan around it.
-
-**Related companies can count as one employer.** Many owners run a brokerage, a property management company, and a few rental or holding LLCs. Under the controlled group and affiliated service group rules, the employees of those related businesses can be treated as employees of a single employer. A safe harbor contribution promised to your management company's staff may need to extend to employees you thought belonged to another entity.
-
-**Rental income is not earned income.** An investor whose only income is rent from a few Fairfield County properties generally cannot contribute to a 401(k) based on that rent. A plan needs compensation, either W-2 wages or net self-employment earnings from an active business. If your real estate income is passive, a solo 401(k) may not be available, and your options look different.
-
-**Seasonal and part-time staff.** Property managers who hire seasonal groundskeepers or part-time leasing help need to know who is eligible and when. Eligibility rules directly affect the cost of a nonelective contribution, because it goes to every eligible employee, whether or not they defer.
-
-If you want the broader picture of how we work with agents, investors, and property managers, our [real estate accounting page](/specialties/real-estate) lays it out.
-
-## Switching safe harbor on now versus fixing a failed test later
-
-If you pass the December 1 window, you still have options. They just cost more.
-
-The retroactive route is the 4% nonelective contribution, adopted by an amendment no later than the end of the following plan year. In our example, that moves the cost from $18,300 to roughly $24,400. You gain certainty, but you pay 1 percentage point more of total payroll for it.
-
-The other route is to run the test and fix the result. That means refunding excess deferrals to the owner by March 15 to avoid the 10% excise tax, or making qualified nonelective contributions to the non-owner staff by the end of the following plan year. Both work, but in both cases the cost is decided by the test result, not by you.
-
-A third option is to do nothing and hope. We do not recommend it. Uncorrected failures put plan qualification at risk, and the correction programs are far more expensive than a December amendment.
+Our team can walk you through which options may fit your business and coordinate with your plan's recordkeeper or third-party administrator. The IRS also explains plan correction on its [retirement plan resources](https://www.irs.gov/retirement-plans) page.
 
 ## What to bring to a November planning meeting
 
-A good planning conversation takes about an hour if the information is organized. Bring:
+A planning conversation goes smoothly when the basics are on hand. It helps to bring:
 
 - Your current plan document and last year's testing results
-- A year-to-date payroll report, including the owner's wages
-- A list of every related entity and who owns it
-- A projection of year-end commissions or closings
-- Names, hire dates, and hours for part-time and seasonal staff
+- A year-to-date payroll report, including owner wages
+- A list of related businesses and who owns them
+- A projection of year-end revenue, billings, sales, or closings
+- Hire dates and hours for part-time and seasonal team members
 
-Our Business Foundation Services include retirement plan analysis, and our Business Management Services include tax planning and projections, so the plan design and the tax picture get looked at together. We work with your plan's recordkeeper or third-party administrator, who handles the plan documents and testing, rather than replacing them. You can share the documents through our secure online platform, and that gets the numbers in front of a CPA before the December windows close.
+Our Business Foundation Services include retirement plan analysis, and our Business Management Services include tax planning and projections, so the plan design and the tax picture get looked at together. We work alongside your plan's recordkeeper or third-party administrator, who handles the plan documents and testing. You can share documents through our secure online platform, so the numbers are in front of a CPA while you still have time to act.
 
-For a broader seasonal checklist, our posts on the [year-end bookkeeping checklist](/resources/the-year-end-bookkeeping-checklist-that-prevents-costly-fili) and your [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december) cover the neighboring deadlines. The IRS also keeps a central page of [retirement plan resources](https://www.irs.gov/retirement-plans) for plan sponsors.
+For a broader seasonal checklist, our posts on the [year-end bookkeeping checklist](/resources/the-year-end-bookkeeping-checklist-that-prevents-costly-fili) and your [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december) cover the neighboring deadlines.
 
 ## Common Questions
 
@@ -128,6 +103,8 @@ Employee deferrals generally must be made by December 31 for the year, and for a
 
 Typically not, because independent contractors are generally excluded from the employer's plan. But classification matters. If agents are treated as W-2 employees, or if the working relationship looks like employment, they may need to be included in coverage and in any nonelective contribution.
 
-## Talk to us in November, not March
+## Let's look at your plan together
 
-If you own a real estate business in Westport or elsewhere in Fairfield County and you are not sure whether your plan is on track for year-end, [contact our team](/contact) before December 1. A short meeting with a CPA can tell you whether safe harbor makes sense, what it would cost, and what has to be signed before the window closes.
+If you own a professional practice, a real estate business, or a retail shop in Westport, Fairfield County, or the wider tri-state area, we would be glad to help. A short conversation with our CPA-led team can help you understand your options and what to sign before year-end.
+
+[Schedule a year-end 401(k) review](/contact)
