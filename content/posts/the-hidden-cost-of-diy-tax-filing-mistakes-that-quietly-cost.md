@@ -99,24 +99,6 @@ You can share documents on our secure online platform and review them with a CPA
 
 To see how we work with property owners, visit our [real estate accounting page](/specialties/real-estate).
 
-## Common Questions
-
-**Can I file a rental property return with tax software?**
-
-Yes, the software can produce a rental return, and a single-property owner with no sale and no passive loss limits might do fine. The risk is in what it cannot judge: depreciation setup, repair versus improvement, and material participation. If you have never had a professional check those three items, a one-time review is worth the cost.
-
-**How do I know if I missed depreciation on a rental?**
-
-Open the last three returns and look at Schedule E, line 18. If it is blank or zero for a property you have rented all year, depreciation was not claimed. Whether it is recoverable depends on how long ago it started. Many owners can file Form 3115 to claim all the missed amount in one year, but it needs to be done correctly.
-
-**What is the penalty for getting estimated payments wrong?**
-
-The IRS charges an underpayment penalty calculated by quarter, at an interest rate that adjusts periodically. You avoid it by paying 100 percent of last year's tax, or 110 percent if your adjusted gross income was over $150,000. A big closing in a single quarter can still create a penalty if the payment is not timed to match.
-
-**When should a Westport real estate owner hire a CPA for taxes?**
-
-Hire one when you sell a property, buy a second rental, start earning mostly 1099 commission income, or file in more than one state. Those are the years when errors cost the most and the software has the least to say.
-
 ## Talk it through before you file
 
 If you are weighing software against professional support this season, [reach out to our team](/contact) and bring last year's return. We will walk through your situation with you and share what support could look like.
