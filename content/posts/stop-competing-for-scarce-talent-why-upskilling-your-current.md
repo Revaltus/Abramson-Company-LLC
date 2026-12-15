@@ -17,6 +17,9 @@ canonical_url: https://www.abramsonco.com/resources/stop-competing-for-scarce-ta
 schema_markup: "BlogPosting"
 answer_block: "Upskilling a current employee often costs a fraction of recruiting. In a realistic Westport brokerage example, hiring a transaction coordinator costs about $27,425 in one-time expenses versus about $8,000 to train an existing employee. Section 127 lets a business pay up to $5,250 per employee per year for education tax-free to the employee, and job-related training is generally deductible as well."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 A Westport property management office posts a leasing coordinator job in March and has four applicants by June. Two want fully remote work, one wants 30 percent more than the budget allows, and one never answers the follow-up email. Meanwhile, the person who has handled your tenant ledger for three years sits two desks away, quietly wondering what comes next.
 
 That person is often your cheapest, fastest hire. Upskilling employees during a labor shortage costs less than most owners assume, and the tax code helps more than most owners realize. Here is how the math works for real estate offices in Westport and across Fairfield County.
