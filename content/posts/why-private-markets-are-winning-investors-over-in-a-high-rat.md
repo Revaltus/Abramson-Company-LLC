@@ -84,9 +84,6 @@ Every industry has its own rhythm, and a private investment fits differently int
 
 - **Professional service providers:** Practice income can be uneven, so it helps to put capital calls and estimated taxes on one shared calendar.
 - **Retail:** Seasonal cash flow makes the timing of any commitment especially important.
-- **Equine:** Horse businesses have their own mix of income and expenses, and a fund K-1 adds another layer our team can review alongside it.
-- **Influencers:** Brand deal and platform income can vary month to month, so planning estimated taxes alongside a commitment is a good habit.
-- **Not-for-profit organizations:** UBTI and investment policy questions are worth reviewing before a board approves a private fund.
 
 Our bookkeeping, payroll, outsourced accounting, tax, and advisory services are bundled for a fixed monthly fee, so your investment questions are answered with the full picture of your business in view.
 
