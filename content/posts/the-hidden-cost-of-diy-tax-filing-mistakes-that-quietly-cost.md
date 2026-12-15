@@ -95,8 +95,6 @@ Abramson & Company has served Westport and Fairfield County since 2005. We know 
 
 You can share documents on our secure online platform and review them with a CPA in real time. Several team members know each client well enough to step in for one another, so your questions get answered. Audit Protection covers IRS notice handling and state and federal representation. If you prefer everything in one place, bookkeeping, payroll, tax, and advisory can be bundled for a fixed monthly fee.
 
-To see how we work with rental property owners, visit our [real estate accounting page](/specialties/real-estate).
-
 ## Talk it through before you file
 
 If you are weighing software against professional support this season, [reach out to our team](/contact) and bring last year's return. We will walk through your situation with you and share what support could look like.
