@@ -23,17 +23,15 @@ faq_block: [{"question":"Are private equity gains taxed at capital gains rates?"
 
 Imagine a Westport small business owner who has had a strong year, is looking at a stock index that leans on a handful of mega-cap names, and hears about a private fund aiming for a higher return than a money market account. The pitch deck covers projected returns in detail. It often says less about what next tax season looks like.
 
-That gap is a great place for a little planning. Private markets investing can make sense, and the tax, liquidity, and reporting trade-offs are easier to plan for before you invest than after the first K-1 arrives. This article is general information, not advice for your specific situation.
+That gap is a great place for a little planning. Private markets investing can make sense, and the tax, liquidity, and reporting trade-offs are easier to plan for before you invest than after the first K-1 arrives. This is general information, not tax advice for your specific situation.
 
 ## Why private markets are getting the attention
 
-Three things are pushing investors toward private equity, private credit, and closely held businesses.
+Two things are pushing investors toward private equity, private credit, and closely held businesses.
 
 **Rates have stayed high.** The Federal Reserve held its policy rate well above where it sat for most of the last decade, and you can follow its current stance on the [Federal Reserve's monetary policy page](https://www.federalreserve.gov/monetarypolicy.htm). Higher rates make private credit attractive because lenders can earn meaningful yield on senior loans. They also squeeze borrowers, which is why investors look closely at who is writing the loans.
 
 **Public indexes feel concentrated.** When a few large companies drive a big share of an index's return, a plain index fund can feel less diversified than it looks. Private holdings are one way investors try to spread risk differently.
-
-**Volatility is uncomfortable.** Private investments are not priced every day. That smooths the statement, though it does not make the risk disappear. It just hides the daily swings.
 
 None of this makes private markets better than public ones. It makes them different, and the differences show up mostly in the paperwork and the cash flow. If you want the portfolio-level view first, our post on [why a balanced investment portfolio takes more than set-it-and-forget-it](/resources/strategically-balancing-your-investment-portfolio-why-set-it) is a good companion.
 
@@ -100,41 +98,16 @@ Consider a hypothetical. A Westport business owner commits to a private equity f
 
 Some practical rules help.
 
-- Commit only an amount you could leave untouched for the full fund term, plus a cushion.
-- Keep enough cash on hand to cover expected capital calls and estimated tax payments.
+- Think about whether an amount could stay invested for the full fund term, with a cushion.
+- Consider keeping cash available for expected capital calls and estimated tax payments.
 - Ask whether the fund can call more than your commitment, and whether distributions can be recalled.
 - Know the secondary market options and the discount you might take to exit early.
 
 If you own a business, include it in this math. Your company may already be a large illiquid holding, and a private fund can add to that concentration.
 
-## Questions to ask before committing capital
-
-Bring these to the sponsor, and then to your CPA.
-
-1. When will K-1s be issued, and has the fund been late in prior years?
-2. How many states will the K-1 cover?
-3. What share of income is expected to be ordinary versus capital gain?
-4. Does the fund use borrowing, and could it create UBTI for an IRA or nonprofit investor?
-5. What are the management fees and carried interest terms, and how are they reported?
-6. What happens if you miss a capital call?
-7. How and when can you exit?
-
-Clear answers will help you and your CPA plan with confidence.
-
-## Common Questions
-
-**Are private equity gains taxed at capital gains rates?**
-Often, but not always. Gains from the sale of portfolio companies held more than a year usually pass through as long-term capital gain. The same K-1 can also carry ordinary income, interest, and fee deductions that are limited. Your share depends on the fund's mix of holdings, so read the K-1 detail, not just the summary.
-
-**Why is my K-1 so late, and what do I do?**
-Funds that invest in other partnerships have to wait for those K-1s first, so yours can arrive between March and well into the fall. File an extension on your personal return, pay at least the safe harbor amount through estimates, and send the K-1 to your CPA as soon as it arrives.
-
-**Can I hold a private fund in my IRA?**
-Yes, through a self-directed IRA, though it requires a custodian that allows it. If the fund uses debt or operates a business, the IRA may owe tax on UBTI and file Form 990-T. Fees and valuation requirements also add to the cost, so compare the after-tax result against holding it outside the account.
-
 ## Talk it through before you sign
 
-Private markets investing rewards the people who read the subscription documents with the tax return in mind. If you are weighing a private equity, private credit, or real estate fund, our CPA-led team can help you think through the tax effects, estimated payments, and filing needs before you commit. [Book a private investment tax review](/contact) and let's talk it through together.
+Private markets investing works best when the subscription documents and the tax return are considered together. If you are weighing a private equity, private credit, or real estate fund, our CPA-led team can help you think through the tax effects, estimated payments, and filing needs before you commit. [Book a private investment tax review](/contact) and let's talk it through together.
 
 <!-- block: faq-accordion -->
 ## Frequently Asked Questions
