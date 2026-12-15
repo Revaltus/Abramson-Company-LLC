@@ -1966,6 +1966,1281 @@ Every story above started with one phone call and a specific problem: a file tha
 
 ## Resources
 
+### Remote work tax implications for Westport real estate firms: how a home office in another state creates surprise liabilities
+URL: /resources/the-remote-work-tax-trap-how-working-from-another-state-can
+
+A Westport brokerage hires a transaction coordinator who happens to live in Brooklyn. Eighteen months later she moves to Austin, still working the same laptop-and-phone schedule. Nobody calls the accountant, because nothing about the job changed. But two state tax systems have now touched that paycheck, and a third has a claim on the brokerage's payroll registration. This is how remote work tax implications show up for real estate firms: quietly, and usually in a letter from a state agency you have never dealt with.
+
+The good news is that these problems are easy to see coming once someone looks. Here is what to check, with Westport real estate owners in mind.
+
+## Why one employee in another state changes your payroll
+
+Payroll tax follows where the work is physically done, not where your office lease sits. When an employee works from a home office in another state, that state can expect three things from you:
+
+- **Income tax withholding** from the employee's wages, if the state has an income tax.
+- **Unemployment insurance registration**, which applies even in states with no income tax, like Texas, Florida, and Tennessee.
+- **Possible extra payroll items**, such as California's State Disability Insurance contributions or local taxes in places like New York City.
+
+Multi-state payroll tax is where small firms slip, because the first remote hire feels like a one-off. One employee in one state does not seem like a compliance project. But the registration rules often apply from the first day of work, not the fifth employee.
+
+A firm with eight W-2 employees can easily end up with people in Connecticut, New York, and Florida, with only one state registration on file. Each missing registration is a separate exposure, and states do compare notes. Employees who file a nonresident return, or who list an out-of-state address on a W-4, often trigger the first inquiry.
+
+## How the convenience of the employer rule hits Westport paychecks
+
+This is the rule that surprises people most, and Fairfield County sits right in the middle of it.
+
+New York applies what is called the convenience of the employer test. If you live in Connecticut but work for a New York employer and work from home by your own choice, New York can treat those home days as New York workdays and tax the wages. You may then owe New York tax on income you earned while sitting in Westport. Connecticut generally gives a credit for tax paid to another state, but the credit does not always erase the difference, and the paperwork gets heavier on both sides.
+
+Connecticut answers with its own version, applied on a reciprocal basis. If a nonresident works remotely for a Connecticut employer and lives in a state that taxes Connecticut residents under a convenience rule, Connecticut may treat those home days as Connecticut-source income. Pennsylvania, Delaware, Nebraska, and Arkansas have similar rules, and New Jersey has adopted a reciprocal approach. These rules change, so confirm the current version before you act on one.
+
+Here is what that means in practice for a real estate owner:
+
+- Your Brooklyn-based employee may owe Connecticut tax on wages for days worked at home, depending on how the rules interact.
+- Your own W-2 income, if you also draw salary from a New York entity, may be taxed in New York even on days you work from your Westport kitchen table.
+- Withholding that is wrong at the start becomes an underpayment problem for the employee, and a withholding penalty problem for you.
+
+The [AICPA & CIMA state and local tax resources](https://www.aicpa-cima.com/resources/landing/state-and-local-taxes) are a useful place to see how widely these rules vary from state to state.
+
+## How remote employee tax nexus reaches the brokerage itself
+
+Payroll is only half of it. An employee working in a state can also create tax nexus for the business: a connection that lets the state require your company to register, file, and sometimes pay income or franchise tax.
+
+Federal law (Public Law 86-272) protects some out-of-state sellers from income tax nexus, but only when they solicit orders for tangible goods. It does not cover services. A real estate brokerage, a property management company, or a title-adjacent service business is selling services, so that shield generally does not apply.
+
+For a Westport firm, the practical risks look like this:
+
+- A remote leasing coordinator in New Jersey may give the firm a physical presence there.
+- A salaried agent working from Florida may require the firm to register to do business in that state.
+- Property you own through an LLC in another state has its own filing requirements, separate from where your staff lives.
+
+None of this means you should avoid hiring talented people wherever they live. It means the cost of hiring them includes registration fees, extra filings, and a clear paper trail, and it is better to know that number before the offer letter goes out.
+
+## Three Westport real estate scenarios
+
+Here is how the rules can play out for firms like the ones we work with in Westport and across Fairfield County. These are general illustrations, not advice for your specific facts.
+
+| Scenario | What can happen | First step |
+|---|---|---|
+| Transaction coordinator moves from Westport to Austin, TX | Texas has no income tax, but the firm may need Texas unemployment registration. Connecticut withholding should stop on the move date. | Update the W-4 and state registrations the week she moves |
+| Property manager lives in Hoboken, NJ and works from home for a Westport firm | New Jersey withholding applies, and Connecticut may claim the home days under its reciprocal rule. | Check withholding in both states before the next payroll |
+| Bookkeeper works from the Bay Area | California withholding, SDI, and employment tax registration apply, and the firm may owe a California filing. | Register with the state before the first paycheck |
+
+The first scenario is the most common. An employee relocates, HR changes the mailing address, and the payroll system keeps withholding for the old state. That mistake can run for a full year before anyone sees it.
+
+## A review you can do this month
+
+You do not need a consultant for the first pass. You need a list and an hour.
+
+1. **List every W-2 employee and the state where they physically work.** Not the state on the offer letter, the state where the laptop is.
+2. **Compare that list with your state payroll registrations.** Every state with a worker needs unemployment registration, and most need withholding registration too.
+3. **Check the days.** Hybrid schedules matter. An employee who works two days a week from a second home in Vermont creates a different answer than one who is fully remote.
+4. **Look at your own situation.** If you split time between Westport and a second home, residency rules (including Connecticut's 183-day test combined with a permanent place of abode) can make you a resident of two states.
+5. **Ask what the employment agreement says.** Whether remote work is required by the employer or chosen by the employee affects how the convenience rules apply.
+
+If you also manage a calendar of filings, fold these state deadlines into it. Our post on a [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december) walks through a simple structure for that.
+
+## What clean multi-state compliance looks like
+
+The goal is not a heavier process. It is a single place where payroll, tax, and bookkeeping agree with each other.
+
+At Abramson & Company, CPA-led payroll, bookkeeping, and tax work sit under one roof, so a new state registration does not get lost between departments. Our [outsourced accounting](/what-we-do/outsourced-accounting) service bundles those pieces for one fixed monthly fee, which means you are not billed by the hour for asking whether a new hire in Florida needs anything. The secure online platform lets you and your team see the same payroll and filing records in real time, so an address change on Monday does not turn into a withholding error by Friday.
+
+The team is also built so that more than one person knows your business. If your usual contact is out when a state notice arrives, someone else already knows your payroll setup and can step in. For firms with a Westport office and a few remote staff, that continuity matters more than most owners expect.
+
+On the tax side, personalized tax strategies mean we look at the actual combination of states involved: what you owe, what credits apply, and how your own residency fits in. That applies to real estate professionals across the tri-state area, and to clients with ties to the Bay Area. See how this fits into our work for [real estate professionals](/specialties/real-estate) in Westport and Fairfield County.
+
+For federal-level employer guidance, the [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is the right starting point for payroll tax basics, though it does not cover state rules.
+
+## Common Questions
+
+**Do I have to withhold taxes for another state if my employee works from home there?**
+
+Usually yes, if that state has an income tax. Withholding generally follows where the work is physically performed, and unemployment insurance registration applies even in states with no income tax. A few states have thresholds based on days worked, so check the specific state before you assume you are exempt.
+
+**What is the convenience of the employer rule?**
+
+It is a state rule that treats home workdays as in-state workdays when the employee works remotely for personal convenience rather than employer necessity. New York is the best known example. Connecticut applies a reciprocal version, so Westport employers and employees may be affected from either side of the state line.
+
+**Can one remote employee create tax nexus for my business?**
+
+Yes. An employee working in a state can give a business a physical presence there, which may require registration and income or franchise tax filings. Federal protection under Public Law 86-272 covers only solicitation of orders for tangible goods, so most real estate and service firms do not qualify.
+
+**What should I do when an employee moves out of Connecticut?**
+
+Get the new address and start date in writing, update the W-4 and state withholding the same week, and register for unemployment insurance in the new state if it is required. Then confirm that Connecticut withholding has stopped. Late fixes are possible but cost more than a quick update.
+
+If you have hired someone outside Connecticut, or an employee is about to move, a short conversation now is cheaper than a notice later. [Contact our Westport team](/contact) and we will review your payroll states, registrations, and residency questions together.
+
+---
+
+
+### DIY tax filing mistakes that quietly cost Westport real estate owners
+URL: /resources/the-hidden-cost-of-diy-tax-filing-mistakes-that-quietly-cost
+
+Tax software is very good at one thing: confirming that the numbers you typed add up. It will catch a missing Social Security number, flag a mismatched 1099, and run the math on Schedule E without a single arithmetic error. What it will not do is ask whether the $38,000 you spent on a roof belongs on the repairs line, or whether you ever claimed depreciation on the Saugatuck cottage you have rented out since 2016.
+
+That gap is where DIY tax filing mistakes get expensive. The software is not wrong. It just only checks the answers you give it, and the costliest errors are questions you did not know to ask. For real estate owners and agents in Westport, those questions come up constantly.
+
+## Why software checks your inputs and not your situation
+
+Consumer tax programs work through an interview. You answer, they populate forms, and they flag anything that is internally inconsistent. That is useful for a W-2 and a savings account. The [IRS filing page](https://www.irs.gov/filing) lists free and low-cost options, and for a simple return they are a sensible choice.
+
+A real estate return is different because the important decisions happen before any form is filled out. How you split a purchase price between land and building, whether a repair is a repair, how many hours you logged on your rentals: none of that is a data-entry question. The software accepts whatever you enter and moves on. You get a clean confirmation screen and a return that may be wrong in ways nobody will notice until a sale, a notice, or an audit.
+
+## Depreciation is the deduction software never asks about
+
+Say you bought a two-family in Westport for $600,000 and the town assessor puts 25 percent of the value on the land. Land is not depreciable, so your building basis is about $450,000. Residential rental property depreciates over 27.5 years, which works out to roughly $16,364 a year in deductions.
+
+Some owners skip it because the software only asks about depreciation if you tell it you have a depreciable asset, and nobody explains that you do. Eight years later, you have left about $131,000 in deductions unclaimed. Here is the part that stings: when you sell, the IRS treats that depreciation as "allowed or allowable," meaning it reduces your basis whether you claimed it or not. The recapture on that amount can be taxed at up to 25 percent federally. That is around $32,700 in tax on deductions you never received.
+
+This is often fixable. A change in accounting method, filed on Form 3115, can let you catch up on missed depreciation in a single year instead of losing it. But somebody has to notice the problem first, and software will not.
+
+## The repair versus improvement line
+
+Back to that roof. Replacing a few storm-damaged shingles is a repair and is deductible this year. Replacing the whole roof is an improvement that gets capitalized and depreciated over 27.5 years. A new boiler, a kitchen remodel, and a finished basement all sit on the improvement side too.
+
+Software has a single box labeled "repairs and maintenance." Put $38,000 in it and the program will happily deduct all of it. That is aggressive, and it is the kind of entry that draws attention in an examination. The opposite mistake costs just as much: owners who capitalize a $1,800 appliance replacement and spread the deduction over years when the IRS's de minimis safe harbor of $2,500 per item or invoice would have allowed it immediately.
+
+Getting this right takes a written policy, consistent treatment, and an election made on the return. Those are decisions, not inputs.
+
+## Passive losses and the 750-hour question
+
+Rental losses are generally passive. There is a $25,000 allowance for owners who actively participate, but it phases out between $100,000 and $150,000 of modified adjusted gross income and disappears above that. In Fairfield County, a two-income household clears $150,000 easily. The rental loss is not lost. It is suspended and carried forward on Form 8582, year after year, until you have passive income or sell the property.
+
+DIY filers run into two problems here. First, they switch software or skip a year, and the carryforward vanishes from the file. Second, they check the box saying they qualify as a real estate professional, because the software asks "did you materially participate?" and takes your word for it.
+
+Real estate professional status requires more than 750 hours in real property trades or businesses during the year, and more than half of your total working time. It also requires a contemporaneous time log if challenged. A full-time W-2 job elsewhere makes the claim very hard to support. Claiming it without that record is one of the more common ways a rental return gets reversed on exam.
+
+## Basis errors that surface at sale
+
+When you sell, gain equals the sale price minus adjusted basis. Adjusted basis starts with what you paid, adds closing costs and capital improvements, and subtracts depreciation. DIY filers tend to remember the purchase price and forget the rest.
+
+That memory lapse works in both directions. A owner who forgets $60,000 in improvements overstates the gain and overpays. One who forgets depreciation understates the gain and underpays. Software will take whatever basis you type.
+
+Some of the biggest mistakes happen before you ever open the software. A 1031 exchange requires you to identify replacement property within 45 days and close within 180 days, and the paperwork goes on Form 8824. Miss a deadline and the deferral is gone. No program can fix a missed deadline after the fact. For a longer look at vacation property, our post on [turning a second home into a tax win](/resources/how-to-turn-a-second-home-into-a-tax-win) covers the 14-day rule and how rental days and personal days change the picture.
+
+## Estimated payments when your income arrives in lumps
+
+Real estate agents and landlords rarely have withholding. A commission check for $42,000 lands in June, and nobody takes taxes out. Software will print payment vouchers based on last year's liability, which is fine in a steady year and wrong in a big one.
+
+The safe harbor rule is to pay 100 percent of last year's tax, or 110 percent if your adjusted gross income was over $150,000, across four installments due in April, June, September, and January. Fall short and you owe an underpayment penalty even if you pay the whole balance by the filing deadline. Connecticut has its own estimated payment schedule on top of that.
+
+The IRS [Tax Withholding Estimator](https://www.irs.gov/individuals/tax-withholding-estimator) is a decent starting point if you also have W-2 income. For 1099 and rental income, a projection built on your actual closings and expected sales is more reliable than a formula based on last year.
+
+## What the software asks and what it misses
+
+| Situation | What the software asks | What it does not ask |
+|---|---|---|
+| Buying a rental | Purchase price | Land versus building split, closing costs added to basis |
+| New roof or boiler | Repairs amount | Is this a repair or a capital improvement? |
+| Rental loss | Do you actively participate? | Is your income over $150,000? Are you carrying forward old losses? |
+| Selling a property | Sale price and cost | Missed depreciation, 1031 deadlines, state sourcing |
+| Commission income | Total 1099-NEC amount | Home office, mileage, health insurance, estimated payment shortfall |
+
+The IRS also maintains a page on [credits and deductions for individuals](https://www.irs.gov/credits-deductions-for-individuals). It is worth reading, though it describes what exists rather than which ones apply to your property and income.
+
+## When to hire a CPA for taxes
+
+Software is fine until one of these shows up:
+
+- You own more than one rental, or you own one and have never claimed depreciation.
+- You sold a property this year, or you are planning a 1031 exchange.
+- Your household income is above $150,000 and you have rental losses.
+- Your income is mostly 1099 commissions with no withholding.
+- You own property or earn income in New York, New Jersey, or California, which means multiple state returns.
+- You received an IRS or Connecticut Department of Revenue Services notice.
+
+One item on that list is usually enough. The cost of a mistake on a real estate return runs into the tens of thousands, while the fee for getting it right is a fraction of that.
+
+## What working with a CPA firm looks like
+
+Abramson & Company has served Westport and Fairfield County since 2005, and real estate owners and agents are one of our core niches. Our [Tax Plus](/what-we-do/personal-income-tax) service covers personal tax preparation, deduction analysis, year-round support, and one tax projection, so you know your number before the fourth installment is due instead of after.
+
+You upload closing statements, invoices, and your depreciation schedule to our secure online platform, and a CPA reviews them with you in real time. Several team members know each client's file well enough to step in for one another, so your question does not wait for one person's return from vacation. Audit Protection is available too, which covers IRS notice handling and state and federal representation. For owners who want everything handled together, bookkeeping, payroll, tax, and advisory can be bundled for a fixed monthly fee.
+
+If you want a sense of how we work with property owners, our [real estate accounting page](/specialties/real-estate) is a good place to start.
+
+## Common Questions
+
+**Can I file a rental property return with tax software?**
+
+Yes, the software can produce a rental return, and a single-property owner with no sale and no passive loss limits might do fine. The risk is in what it cannot judge: depreciation setup, repair versus improvement, and material participation. If you have never had a professional check those three items, a one-time review is worth the cost.
+
+**How do I know if I missed depreciation on a rental?**
+
+Open the last three returns and look at Schedule E, line 18. If it is blank or zero for a property you have rented all year, depreciation was not claimed. Whether it is recoverable depends on how long ago it started. Many owners can file Form 3115 to claim all the missed amount in one year, but it needs to be done correctly.
+
+**What is the penalty for getting estimated payments wrong?**
+
+The IRS charges an underpayment penalty calculated by quarter, at an interest rate that adjusts periodically. You avoid it by paying 100 percent of last year's tax, or 110 percent if your adjusted gross income was over $150,000. A big closing in a single quarter can still create a penalty if the payment is not timed to match.
+
+**When should a Westport real estate owner hire a CPA for taxes?**
+
+Hire one when you sell a property, buy a second rental, start earning mostly 1099 commission income, or file in more than one state. Those are the years when errors cost the most and the software has the least to say.
+
+## Talk it through before you file
+
+If you are weighing software against a professional this season, [reach out to our team](/contact) and bring last year's return. We will tell you honestly whether it needs more than software, and if it does, what that looks like.
+
+---
+
+
+### The December Business Admin Audit for Westport Real Estate Owners
+URL: /resources/the-december-business-admin-audit-back-office-checks-to-fini
+
+Most Westport landlords, agents, and property managers spend December asking one question: what can I still deduct? It's a fair question, but the bills that hurt in February rarely come from a missed deduction. They come from a landscaper paid $3,800 with no W-9 on file, a leasing assistant treated as a contractor who works like an employee, or a mortgage account nobody has reconciled since August.
+
+This post is a one-month audit for those back-office gaps. It is written for real estate owners, but the same steps apply to any small business closing its books on December 31. Work through it in order, and you will walk into January with clean records and no scramble.
+
+## Why the admin gaps cost more than the missed deductions
+
+A missed deduction costs you the tax on that deduction. A missing W-9 can cost you a penalty, a backup withholding headache, and a week of chasing vendors in January.
+
+Picture a Westport owner with four rental units held in two LLCs, plus a small side business doing referral work. During the year they paid 11 vendors more than $600 each: a roofer, a plumber, a snow plowing crew, a property photographer, and so on. Only six have a W-9 on file. Two of the LLC bank accounts have never been matched to the books. One part-time handyman works set hours on the owner's schedule and has been paid by Venmo.
+
+None of that shows up as a tax-planning problem in December. All of it shows up as a filing problem on January 31. That is why this audit starts with paperwork, not strategy.
+
+## Week one: collect W-9s and get 1099s ready
+
+Start with a vendor list pulled from your accounting system, not from memory. Sort it by total paid for the year and flag everyone over the reporting threshold.
+
+The long-standing 1099-NEC threshold is $600 per vendor. Legislation raised it to $2,000 for payments made after December 31, 2025, so confirm which number applies to the year you are closing. Either way, collect a W-9 from every vendor now, even the small ones. Vendors are easy to reach in December and hard to reach in late January.
+
+For real estate owners, a few categories trip people up:
+
+- **Repair and maintenance vendors.** Plumbers, electricians, HVAC techs, painters, and landscapers working for an LLC or a sole proprietor generally get a 1099-NEC. Payments made by credit card are reported by the card processor instead, so those vendors usually do not need one from you.
+- **Agents and referral partners.** Commissions paid to licensed agents who are not on your payroll are reportable.
+- **Attorneys and property managers.** Legal fees are reportable even when the firm is incorporated. Management fees to an individual or an LLC taxed as a sole proprietor or partnership are reportable too.
+- **Rent you pay.** If your business rents office or storage space from an individual landlord, that is a 1099 item as well.
+
+If a vendor refuses to provide a W-9, you may be required to withhold 24 percent of future payments as backup withholding. Better to settle it before the year closes. Our secure online platform lets vendors upload a W-9 directly, so the form lands in your file instead of in someone's text messages.
+
+For a broader bookkeeping sweep that sits alongside this step, see our [year-end bookkeeping checklist for small businesses](/resources/the-year-end-bookkeeping-checklist-that-prevents-costly-fili).
+
+## Week two: check how every worker is classified
+
+Misclassification is the expensive one. It is also the one owners rarely notice, because the arrangement started casually and never got revisited.
+
+The IRS looks at three groups of facts: behavioral control (who directs how the work is done), financial control (who supplies tools and takes the financial risk), and the overall relationship. The [IRS guidance on employment taxes for small businesses](https://www.irs.gov/businesses/small-businesses-self-employed/employment-taxes) walks through each.
+
+Here is how that plays out for a real estate business:
+
+- A licensed real estate agent paid only by commission under a written contract generally falls into a statutory nonemployee category under the Internal Revenue Code. That is usually a clean 1099 situation.
+- A leasing assistant who works your open houses on a fixed weekly schedule, uses your systems, and takes direction from you looks like an employee.
+- A handyman who services only your properties, works the hours you set, and uses your tools is a gray area worth documenting or fixing.
+- A bookkeeper or stager who serves several clients, sets their own rates, and carries their own insurance is much more likely to be a true contractor.
+
+Connecticut applies its own, stricter ABC test for unemployment insurance purposes, so passing the federal test does not settle the question here. If a worker is borderline, December is the time to either move them onto payroll for January or write down why contractor status holds up. Waiting for a state unemployment claim to raise the issue is the worst way to find out.
+
+## Week three: review payroll and withholding before the last pay run
+
+Stale payroll setups cause most W-2 corrections. The fix takes an hour or two, but it has to happen before your final payroll of the year, because that run determines what goes on every W-2.
+
+Check these items:
+
+1. **Active employee list.** Remove anyone who left in 2025 and confirm no one is still being paid by accident.
+2. **Names, addresses, and Social Security numbers.** A mismatch between the name on file and the one the Social Security Administration has is a common cause of rejected W-2s.
+3. **Withholding forms.** Ask anyone who had a major life change this year, such as a marriage, a new child, or a second job, whether their W-4 still fits.
+4. **Connecticut deductions.** Confirm state income tax withholding and Connecticut Paid Leave contributions are set up correctly and match what was remitted.
+5. **Owner pay.** If you own an S corporation, check that your wages are reasonable for the work you do and that health insurance premiums paid for you are reported on your W-2.
+6. **Bonuses and year-end gifts.** Anything meant to count as 2025 wages needs to go through the last payroll date, not a check written on December 30 and forgotten.
+
+Then reconcile your payroll reports to the four quarterly Form 941 filings and to the payroll expense in your books. If those three numbers do not agree, find out why now. W-2s and 1099-NECs are both due January 31, so December is your only quiet window.
+
+## Weeks three and four: reconcile every account, property by property
+
+A bank reconciliation is a simple check: does the balance in your books match the balance the bank reports? For a real estate owner, the useful version goes further than that.
+
+Reconcile each of these through December 31:
+
+- Every operating bank account, one per LLC or property if you keep them separate
+- Every credit card, including the one that has quietly become your default for supplies
+- Mortgage and loan accounts, checking that principal, interest, and escrow are split correctly
+- Security deposit balances, which are liabilities you owe tenants, not income
+- Owner loans and contributions, so personal money moving in and out of an LLC is recorded as such
+
+Commingling is the pattern we see most often. An owner pays a tenant's repair from a personal card, then reimburses themselves in two lumps. If those entries are never tied back to the right property, your Schedule E numbers drift, and so does your basis. If you are unsure which transactions belong to which entity, flag them now and sort them before the year closes.
+
+## Repairs, improvements, and fixed assets
+
+December is also when you decide what gets expensed and what gets depreciated. The difference between a repair and an improvement is a documentation question as much as a tax one.
+
+An $1,800 water heater replacement in one unit and an $18,000 roof across the building are treated very differently. The IRS offers a de minimis safe harbor that lets many businesses expense items up to $2,500 per invoice or item, but you need a written policy in place and you elect it on your return. Larger purchases generally get capitalized and depreciated.
+
+Walk through the year's invoices for anything over a few thousand dollars and confirm:
+
+- Each one has an invoice, a proof of payment, and a note on which property it belongs to
+- Each improvement has a placed-in-service date. A roof finished on January 3 starts depreciating in the next tax year, not this one.
+- Every asset on your depreciation schedule still exists. Items that were sold, scrapped, or replaced should come off.
+
+Photos of finished work, signed contractor proposals, and permits belong in the same folder. If an examiner later asks why you treated a kitchen renovation as a repair, that folder is your answer. Our Audit Protection service exists for exactly that day, but good records mean you rarely need it.
+
+## Check entity filings and your registered agent
+
+This is the quietest item on the list and the one most likely to be forgotten. Single-property LLCs are popular in Fairfield County, which means a lot of small entities each carrying their own annual filing.
+
+Confirm for each entity:
+
+- The Connecticut annual report is current, and you know the due date
+- Your registered agent is still active at the address on file, so legal notices and tax mail reach you
+- Your operating agreement matches how the entity actually runs, including who owns what share
+- Each entity has its own EIN and its own bank account
+
+If you bought a new property in 2025 and have not yet decided whether it belongs in an existing LLC or a new one, that is an entity question worth settling before year-end. Our Business Foundation Services include entity type analysis for exactly that decision.
+
+## Decide what to keep, and for how long
+
+Retention rules are simple enough to post on a wall. For most business records, keep them for at least three years from the date you file the return. Keep employment tax records for at least four years. Keep records tied to a property, such as closing statements, improvement invoices, and depreciation schedules, until the limitation period expires for the year you sell it. That means decades for a long-held rental.
+
+Scan paper files into a secure folder, label them by entity and year, and shred what has passed its window. Our online platform keeps documents in one place that you and your CPA can both see in real time, so nothing depends on one person's laptop.
+
+## A four-week schedule you can follow
+
+| Week | Focus | Done when |
+|---|---|---|
+| December 1–7 | Vendor list, W-9s, 1099 readiness | Every reportable vendor has a W-9 on file |
+| December 8–14 | Worker classification | Each worker is documented as employee or contractor |
+| December 15–21 | Payroll and withholding review | Employee data is clean before the last pay run |
+| December 22–31 | Reconciliations, fixed assets, entity filings, records | All accounts tie out and files are labeled |
+
+If you want to extend this into a full-year system, our [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december) maps the deadlines that follow in January through April. Real estate owners can also see how we work with agents, investors, and property managers on our [real estate accounting page](/specialties/real-estate).
+
+## Common Questions
+
+**Do I need a W-9 from every vendor, or just the big ones?**
+
+Collect one from every vendor you expect to pay near or above the reporting threshold, and ideally every vendor, period. A W-9 takes two minutes to complete at the start of a job and several emails to chase in January. The [IRS small business resources](https://www.irs.gov/businesses/small-businesses-self-employed) explain which payments are reportable.
+
+**What happens if I misclassify a worker?**
+
+You can owe back payroll taxes, penalties, and interest, and the worker may file for unemployment benefits that trigger a state review. The cost depends on how many people and how many years are involved. Fixing a borderline arrangement in December is far cheaper than defending it after a claim.
+
+**Should I reconcile accounts monthly or only at year-end?**
+
+Monthly is better, because errors are easier to trace when they are 30 days old instead of 300. If you have skipped months, a December catch-up still helps, and it is the basis for accurate year-end financials and tax returns. Ask your CPA to review the books once the reconciliations are done.
+
+**Is this audit worth doing if I use a payroll provider?**
+
+Yes. A payroll provider processes what you give it. It does not know that an employee moved, that a contractor now works like staff, or that your bookkeeping and payroll reports disagree. The review catches those gaps before the provider files your W-2s.
+
+## Get your year-end review on the calendar
+
+You do not have to run this audit alone. Abramson & Company has been a CPA-led firm in Westport since 2005, and our team handles bookkeeping, payroll, tax, and advisory work for a fixed monthly fee. That means one group of people already knows your vendors, your properties, and your payroll when the audit starts. If you would like a second set of eyes on your books before December 31, [reach out to our Westport team](/contact) and we will help you close the year with fewer surprises.
+
+---
+
+
+### The Year-End Bookkeeping Checklist That Lowers Your Real Estate Tax Prep Bill
+URL: /resources/the-year-end-bookkeeping-checklist-that-actually-lowers-your
+
+Most real estate owners and agents in Westport are surprised by their tax prep bill for the same reason: the return itself is not what takes the time. The time goes to figuring out what a $4,800 deposit in March was, which property a plumbing invoice belongs to, and why the bank balance in the books is $11,000 off from the statement. A CPA bills for that detective work at the same hourly rate as everything else. Every question your books answer on their own is an hour nobody has to charge for.
+
+This checklist covers the cleanup steps you can do yourself before your return gets handed off. It is written for Westport landlords, investors, agents, and property managers, so the examples are the ones that actually show up in your files.
+
+## Why messy books raise your tax prep bill
+
+A clean set of books lets a CPA start with preparation: confirming income, applying deductions, and planning around what you owe. A messy set forces them to rebuild the year first. That means matching transactions to statements, asking you questions by email, waiting for answers, and then redoing entries once the answers arrive.
+
+Here is an illustration, not a quote. Say an investor owns three rental properties in Fairfield County and one of them was refinanced mid-year. If the books arrive reconciled, with each property tracked separately, the return might take a few hours. If they arrive with one blended checking account, 300 uncategorized transactions, and a refinance that was booked as income, the same return can take several times that. The tax answer is the same. The path to it is what you paid for.
+
+The [IRS recordkeeping guidance for small businesses](https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping) says your records need to support the income and deductions on your return. That is also the standard we work to, and it is the standard your cleanup should aim for.
+
+## Reconcile every account to the statement
+
+Start here, because every other step depends on it. Reconcile each bank account, credit card, and loan account to the December 31 statement, and make sure the ending balance in your books matches the ending balance on the statement to the penny.
+
+For real estate clients, the accounts people forget are the ones that sit off to the side:
+
+- A separate security deposit account for tenants
+- The HELOC or line of credit used for a down payment or renovation
+- A credit card used mostly for supplies at the hardware store
+- A second checking account for an LLC that holds one property
+
+If a reconciliation will not tie out, write down the difference and the date range where it started. Handing your CPA a note that says "off by $212.40 since August" saves far more time than handing over a surprise.
+
+## Separate income and expenses by property
+
+The return for a rental owner is built property by property, usually on Schedule E or inside a separate entity return. If your books lump everything into one "rental income" line, someone has to split it later, and that someone bills hourly.
+
+Set up a class, tag, or sub-account for each property address, then make sure every deposit and bill carries one. A 14 Compo Road mortgage payment and a 22 Riverside Avenue mortgage payment should never sit in the same bucket. Do the same for each LLC if you hold properties in separate entities, and check that personal spending has not drifted into any of them.
+
+Agents and brokers have a version of this. Track commission income by closing, not just by deposit, so the amount on your brokerage's 1099 can be matched to individual transactions.
+
+## Sort repairs from improvements
+
+This is the category where real estate owners most often leave money on the table or create a problem. A repair, such as fixing a leaking pipe or repainting a unit between tenants, is generally deducted in the year you pay for it. An improvement, such as a new roof or a kitchen gut renovation, generally has to be capitalized and depreciated over years.
+
+The line between them is not always obvious, and our CPAs make the final call. But you can make the first pass. Go through every invoice over $2,500 from a contractor and mark it as a repair or an improvement based on what was done. Add a one-line note describing the work. A note that reads "replaced rotted subfloor under tenant bathroom" does more than a vendor name and an amount ever could.
+
+Small purchases are easier. Businesses can often deduct items up to $2,500 per invoice or item under the de minimis safe harbor, provided the election is made on the return. That is a good question to raise when you send your books over.
+
+## Treat security deposits as what they are
+
+A tenant's security deposit is generally a liability, not income, until you keep some of it. Yet it is common to see deposits recorded as rent in the month they arrive, which inflates income and then creates a confusing hole when the deposit is returned in a later year.
+
+Before year-end, build a simple tenant ledger. List each tenant, the deposit amount, the date received, and where the money is held. Note any deposits applied to unpaid rent or damage during the year, since those portions are income when applied. Property managers handling funds for owners should also confirm that owner funds, tenant funds, and operating money are each tracked on their own. Commingled accounts are one of the slowest things to unwind.
+
+## Gather 1099 information before January
+
+If you paid a contractor, handyman, landscaper, or leasing agent enough during the year, you may owe them a 1099-NEC by the end of January. The dollar threshold changes, so we confirm the current figure each year. What does not change is the paperwork: you need a name, address, and tax ID for each person, ideally on a W-9.
+
+Chasing a snow removal contractor for a W-9 on January 28 is a bad time to find out you never collected one. Make a list now of everyone you paid directly, check each against a W-9 on file, and request the missing ones in December while the relationship is fresh. If you use our payroll service, we handle W-2 and 1099 processing, so this step is mostly a matter of making sure the list is complete.
+
+## Empty the uncategorized bucket
+
+Open your books and filter for "uncategorized" or "ask my accountant." Every transaction in there is a question your CPA will have to ask you later, usually by email, usually in the busiest weeks of the year.
+
+You do not need to be perfect. Take your best guess on each item and flag the ones you are unsure about. A first pass from someone who knows what the money was for is much faster to review than a blank category. Typical real estate items that land in this bucket include:
+
+- Zelle or Venmo payments from tenants with no memo
+- Owner transfers in and out of the business account
+- Large Home Depot or Lowe's charges that mix repairs and personal items
+- Closing-day wires and escrow disbursements
+
+Owner contributions and draws are the most common error. They are not income and they are not expenses, and miscoding them can distort your taxable profit in either direction.
+
+## Pull together the paper you will need
+
+Bookkeeping is only half of the file. The other half is the documents that back it up. A short list covers most real estate clients:
+
+- Form 1098 mortgage interest statements for each property
+- Closing statements for any purchase, sale, or refinance during the year
+- Property tax bills and proof of payment
+- Insurance premium invoices
+- A mileage log, for agents and owners who drive between properties and showings
+- Year-end statements from your brokerage, if you are an agent
+
+Upload these to one place. Our clients use our secure online platform, where we can see the same folder in real time, so there is no back-and-forth of attachments and no lost emails. If something is missing, we can flag it the day we notice, not three weeks into the process. The [IRS forms and publications page](https://www.irs.gov/forms-pubs) is also useful for tracking down a form number if you are not sure what you are looking at.
+
+## What the cleanup can save
+
+Here is a rough, illustrative comparison of CPA time on a return for an investor with three rentals. Actual time depends on the return, so treat this as a sense of scale and not a price list.
+
+| Cleanup step | If you skip it | If you do it first |
+|---|---|---|
+| Reconcile all accounts | Several hours rebuilding balances | Under an hour confirming them |
+| Tag income and expenses by property | Hours allocating line by line | A quick spot check |
+| Sort repairs from improvements | Back-and-forth over invoices | One review pass |
+| Tenant deposit ledger | Rework of rent income | Ready to use |
+| W-9s and 1099 list | January scramble | Filed on time |
+
+None of these are advanced accounting tasks. They are tasks that someone with firsthand knowledge of your properties can do faster than anyone else.
+
+## When monthly bookkeeping beats a December scramble
+
+If reading this list made you tired, that is useful information. A year-end cleanup is a catch-up exercise, and it is the most expensive way to get the books right. Doing the same work each month takes a fraction of the time because the details are fresh.
+
+That is why we bundle bookkeeping, payroll, tax, and advisory into [outsourced accounting](/what-we-do/outsourced-accounting) for one fixed monthly fee. Reconciliations happen every month, quarterly KPI reviews catch problems early, and the tax return is mostly done by the time January arrives. You also get personalized tax planning during the year, not only after it ends. Our [real estate accounting](/specialties/real-estate) clients usually notice the difference first in the quiet: fewer questions, fewer surprises, and a final bill they expected.
+
+If you run a general small business and want the broader version of this checklist, we also have [a year-end bookkeeping checklist for small businesses](/resources/the-year-end-bookkeeping-checklist-that-prevents-costly-fili).
+
+## Common Questions
+
+**How early should I start my year-end bookkeeping cleanup?**
+
+Start in early December, when you still remember what transactions were for. Aim to finish reconciliations within the first two weeks of January, once December statements arrive. That leaves time to gather W-9s and answer questions before the January 31 deadline for 1099-NEC forms.
+
+**Will cleaning up my books really reduce my CPA's fee?**
+
+It usually does, because preparation fees reflect time spent. Reconciled accounts, property-level tagging, and an empty uncategorized bucket remove the slowest parts of the work. The return itself takes about the same effort either way. What shrinks is the time spent reconstructing the year.
+
+**What if I cannot reconcile an account?**
+
+Send it anyway, with a note about where the difference begins. A CPA can often find a duplicate entry or a missing transfer in minutes when they know the date range. Hiding a problem costs more than flagging it, and it is far better to catch it before filing than after an IRS notice.
+
+## Get your books ready before the rush
+
+If you own or manage property in Westport or anywhere in Fairfield County, we can look at your books before the new year and tell you what to fix first. [Contact us](/contact) to talk through where you stand, and we will give you a straight answer on what a cleanup would take and what it could save.
+
+---
+
+
+### Safe Harbor 401(k) Deadlines: Why the Smartest Plan Decisions Get Made in November
+URL: /resources/safe-harbor-401-k-deadlines-why-the-smartest-plan-decisions
+
+Most real estate owners in Westport think about their 401(k) in March, when the tax return is on the table and the commission income for the year is already booked. By then, the best options are gone. The safe harbor election, the nonelective contribution that lets your plan skip testing, and the notice that makes a match-based safe harbor valid all have windows that close in the fall, some as early as December 1 for a calendar-year plan.
+
+If you own a property management company, a small brokerage, or a real estate investment business with a handful of employees, November is the month the decisions still matter. This post walks through the dates, a worked example, and the real estate wrinkles that change the answer.
+
+## Why November is the real deadline for a calendar-year plan
+
+A 401(k) with employees has to pass nondiscrimination testing, called ADP and ACP testing, every year. The tests compare what highly compensated employees (anyone who owns more than 5% of the business, plus higher earners) defer and receive against what everyone else gets. If the owner contributes far more, as a percentage of pay, than the staff do, the plan fails.
+
+A failed test has consequences. The owner's excess contributions get refunded and taxed. Or the company has to make corrective contributions on behalf of the staff, often at a cost nobody budgeted for.
+
+A safe harbor design skips most of that testing in exchange for a guaranteed employer contribution. The catch is timing. The guarantee has to be locked in, and in some cases communicated to employees, while there is still time left in the plan year. Wait until the return is being prepared and you are choosing from the repair options, not the planning options.
+
+The [IRS 401(k) plan overview](https://www.irs.gov/retirement-plans/plan-sponsor/401k-plan-overview) covers the basics of how these plans work. What follows is the calendar side, which is where owners get caught.
+
+## The dates that matter, in order
+
+The table below assumes a calendar-year plan and a business that files on the same calendar year. Your plan document can be stricter than the law, so treat these as the general framework and confirm against your own documents.
+
+| Date | What closes or happens | Why it matters |
+|---|---|---|
+| Early October to early December of the prior year | Window for the safe harbor notice (30–90 days before the plan year starts) | Required for match-based safe harbor plans so employees know the match is coming |
+| About December 1 | Last day to amend an existing plan to a 3% safe harbor nonelective contribution for the current year | Miss it, and the only route left is the higher 4% retroactive option |
+| December 31 | Last day for most new plan adoptions and for employee deferrals through payroll | Deferrals come out of wages, so the final payroll run is the real cutoff |
+| March 15 | Refund of excess contributions from a failed ADP/ACP test, without a 10% employer excise tax | Applies to plans without automatic enrollment; the clock starts when the plan year ends |
+| Business tax return due date, including extensions | Deadline to make employer contributions and still deduct them for that year | S-corps and partnerships are March 15 (September 15 extended); sole proprietors April 15 (October 15 extended) |
+| December 31 of the following year | Last day to fund a safe harbor nonelective contribution, make corrective contributions, or adopt the retroactive 4% option | This is the outer limit for repairs, and it is expensive |
+
+Two of those rows come from the SECURE Act. Before it, a safe harbor election generally had to be in place before the plan year began. Now a plan can switch to a 3% nonelective safe harbor as late as 30 days before year-end, and can still adopt it after that, up to the end of the following plan year, if the contribution is at least 4% of pay. The rules on mid-year and retroactive adoption have been updated more than once, so have your CPA confirm the current version before you sign anything.
+
+## What a 3% contribution costs a Westport property management company
+
+Here is a scenario we see often. A Westport property management company has an owner paid $250,000 in W-2 wages through an S-corp, and six employees (a leasing coordinator, an office manager, and four maintenance and building staff) with combined pay of $360,000.
+
+The owner wants to defer $20,000, which is 8% of pay. The staff, on average, defer 2%. Under the ADP test, the owner's allowable rate with a 2% staff average is roughly 4%. The owner is at double that.
+
+Without safe harbor, the plan fails. About $10,000 of the owner's deferral gets refunded and shows up as taxable income. Alternatively, the company funds corrective contributions for the six employees. Neither outcome is what the owner had in mind in January.
+
+Now run the same plan as a 3% safe harbor nonelective plan:
+
+- Total eligible pay is $610,000, so the contribution is $18,300.
+- The six employees receive $10,800 across their accounts.
+- The owner receives $7,500, which is deductible to the company and goes into the owner's own account.
+- The full $20,000 deferral stays in place, and the testing problem goes away.
+
+The company spent $10,800 on staff retirement benefits it wasn't previously making, all deductible. Whether that math works depends on your margins and how much your staff values the benefit. But it is a number you can weigh in November. In April, you would simply be handed a refund or a bill.
+
+The safe harbor plan also generally exempts you from the top-heavy rules, which otherwise can require a minimum contribution when owners hold most of the plan's assets. In an owner-heavy plan, that is a real second benefit.
+
+## Real estate wrinkles that change the answer
+
+The example above is clean. Real estate businesses rarely are, and these are the issues that tend to come up.
+
+**Commission income lands late.** Many brokerages and investor-operators see a pile of closings in November and December, particularly ahead of year-end 1031 exchange deadlines. That is exactly when owners decide they want to put more into the plan. But deferrals for an S-corp owner have to run through payroll before December 31. You cannot defer from distributions. If you plan to pay yourself a year-end bonus and defer part of it, payroll has to be set up and processed in time. This is one reason our [payroll](/what-we-do) and tax planning work together, because the final payroll run of the year is where the retirement decision actually gets executed.
+
+**Agents are usually not your employees.** Licensed agents at a brokerage typically work as independent contractors on a 1099. They generally are not counted in the employer's plan the way W-2 staff are. But if the facts of the relationship look more like employment, or if you pay some agents on W-2, the plan's coverage and testing change. Get the classification right before you design the plan around it.
+
+**Related companies can count as one employer.** Many owners run a brokerage, a property management company, and a few rental or holding LLCs. Under the controlled group and affiliated service group rules, the employees of those related businesses can be treated as employees of a single employer. A safe harbor contribution promised to your management company's staff may need to extend to employees you thought belonged to another entity.
+
+**Rental income is not earned income.** An investor whose only income is rent from a few Fairfield County properties generally cannot contribute to a 401(k) based on that rent. A plan needs compensation, either W-2 wages or net self-employment earnings from an active business. If your real estate income is passive, a solo 401(k) may not be available, and your options look different.
+
+**Seasonal and part-time staff.** Property managers who hire seasonal groundskeepers or part-time leasing help need to know who is eligible and when. Eligibility rules directly affect the cost of a nonelective contribution, because it goes to every eligible employee, whether or not they defer.
+
+If you want the broader picture of how we work with agents, investors, and property managers, our [real estate accounting page](/specialties/real-estate) lays it out.
+
+## Switching safe harbor on now versus fixing a failed test later
+
+If you pass the December 1 window, you still have options. They just cost more.
+
+The retroactive route is the 4% nonelective contribution, adopted by an amendment no later than the end of the following plan year. In our example, that moves the cost from $18,300 to roughly $24,400. You gain certainty, but you pay 1 percentage point more of total payroll for it.
+
+The other route is to run the test and fix the result. That means refunding excess deferrals to the owner by March 15 to avoid the 10% excise tax, or making qualified nonelective contributions to the non-owner staff by the end of the following plan year. Both work, but in both cases the cost is decided by the test result, not by you.
+
+A third option is to do nothing and hope. We do not recommend it. Uncorrected failures put plan qualification at risk, and the correction programs are far more expensive than a December amendment.
+
+## What to bring to a November planning meeting
+
+A good planning conversation takes about an hour if the information is organized. Bring:
+
+- Your current plan document and last year's testing results
+- A year-to-date payroll report, including the owner's wages
+- A list of every related entity and who owns it
+- A projection of year-end commissions or closings
+- Names, hire dates, and hours for part-time and seasonal staff
+
+Our Business Foundation Services include retirement plan analysis, and our Business Management Services include tax planning and projections, so the plan design and the tax picture get looked at together. We work with your plan's recordkeeper or third-party administrator, who handles the plan documents and testing, rather than replacing them. You can share the documents through our secure online platform, and that gets the numbers in front of a CPA before the December windows close.
+
+For a broader seasonal checklist, our posts on the [year-end bookkeeping checklist](/resources/the-year-end-bookkeeping-checklist-that-prevents-costly-fili) and your [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december) cover the neighboring deadlines. The IRS also keeps a central page of [retirement plan resources](https://www.irs.gov/retirement-plans) for plan sponsors.
+
+## Common Questions
+
+**Can I still adopt a safe harbor plan after December 1?**
+
+Yes, in many cases. A plan that misses the 30-day-before-year-end window can still adopt a safe harbor nonelective contribution of at least 4% of pay, as long as the amendment is adopted by the end of the following plan year. It costs about one percentage point more of payroll than the 3% option, so earlier is cheaper.
+
+**Do I need to send a safe harbor notice if I use the 3% nonelective contribution?**
+
+Generally no, since the SECURE Act removed the annual notice requirement for nonelective safe harbor plans. Match-based safe harbor plans still need the notice 30–90 days before the plan year begins. Employees must also still have a reasonable chance to make deferral elections, so check your plan document.
+
+**What are the deadlines for a solo 401(k) with no employees?**
+
+Employee deferrals generally must be made by December 31 for the year, and for an S-corp owner they run through payroll. Employer contributions can usually be made up to the business's tax return due date, including extensions. Recent law changes allow some first-year plans more flexibility, so confirm before relying on it.
+
+**Does a safe harbor plan cover my 1099 real estate agents?**
+
+Typically not, because independent contractors are generally excluded from the employer's plan. But classification matters. If agents are treated as W-2 employees, or if the working relationship looks like employment, they may need to be included in coverage and in any nonelective contribution.
+
+## Talk to us in November, not March
+
+If you own a real estate business in Westport or elsewhere in Fairfield County and you are not sure whether your plan is on track for year-end, [contact our team](/contact) before December 1. A short meeting with a CPA can tell you whether safe harbor makes sense, what it would cost, and what has to be signed before the window closes.
+
+---
+
+
+### Upskilling Your Westport Real Estate Team Costs Less Than Hiring Into a Labor Shortage
+URL: /resources/stop-competing-for-scarce-talent-why-upskilling-your-current
+
+A Westport property management office posts a leasing coordinator job in March and has four applicants by June. Two want fully remote work, one wants 30 percent more than the budget allows, and one never answers the follow-up email. Meanwhile, the person who has handled your tenant ledger for three years sits two desks away, quietly wondering what comes next.
+
+That person is often your cheapest, fastest hire. Upskilling employees during a labor shortage costs less than most owners assume, and the tax code helps more than most owners realize. Here is how the math works for real estate offices in Westport and across Fairfield County.
+
+## What an empty seat costs a real estate office
+
+The salary you save during a vacancy is real. It is also smaller than the costs that pile up around it.
+
+Estimates of replacement cost vary. Some HR research puts it anywhere from half of a year's pay to two times that. We prefer to build the number from your own invoices and payroll records, because then you can see where the money goes. A vacant transaction coordinator seat in a brokerage, for example, means closings that slip, agents who start chasing their own paperwork, and a manager who spends Friday nights reconciling escrow deposits.
+
+The competition for candidates is also tougher than a Westport address suggests. Your job posting sits next to offers from Stamford, Norwalk, and New York City firms, and some of those can pay more or offer more remote days than a small local office can.
+
+## Hiring a transaction coordinator vs. training one
+
+Here is a realistic comparison for a Westport brokerage with 12 agents. The office needs a transaction coordinator at a market salary of $65,000. The alternative is to move a current administrative employee, paid $52,000, into the role with a certification course, and raise that person to $62,000.
+
+The figures below are illustrative, but each line comes from a real cost category we see in client books.
+
+| One-time cost | Hire from outside | Train from within |
+|---|---|---|
+| Recruiter fee (20% of $65,000) | $13,000 | $0 |
+| Advertising and interview time | $1,500 | $0 |
+| Temp coverage during an 8-week vacancy | $4,800 | $0 |
+| Ramp-up (3 months at half productivity) | $8,125 | $0 |
+| Course and certification | $0 | $3,500 |
+| Paid study time (60 hours at $25) | $0 | $1,500 |
+| Partial backfill of the admin duties | $0 | $3,000 |
+| **Total one-time cost** | **$27,425** | **$8,000** |
+
+The outside hire costs about 42 percent of salary before the first productive day. The internal move costs about $8,000, and the ongoing salary is $3,000 a year lower. The person you promote also already knows your agents, your closing calendar, and which title company answers the phone.
+
+Upskilling is not free of risk. The employee may not finish the course or may not enjoy the new work, and a newly trained person can leave. We cover how to protect against that below. But the downside is capped at a few thousand dollars, while a failed outside hire can cost you the full $27,425 and another vacancy.
+
+## Section 127: up to $5,250 per employee, tax-free
+
+The most useful provision for this strategy is employer-provided educational assistance under Section 127 of the Internal Revenue Code. A business can pay up to $5,250 per employee per year for education, and the employee owes no income tax on it. The business generally deducts the cost, and neither side pays payroll tax on that amount.
+
+In the example above, the $3,500 course fits entirely under the cap. If the same $3,500 were handled as a raise, the employee would pay income tax on it and you would owe the employer share of payroll tax, which is 7.65 percent or about $268.
+
+The rules are specific, and they trip people up:
+
+- **You need a written plan.** A short document describing who is eligible and what is covered will do, but it has to exist before you reimburse anyone.
+- **It cannot favor owners or highly paid staff.** An owner who holds more than 5 percent of the business cannot receive benefits under the plan.
+- **It covers tuition, fees, books, and supplies.** It does not cover meals, lodging, or travel.
+- **Employees only.** This matters a great deal in real estate, as the next section explains.
+- **The cap is annual.** Anything above $5,250 in a calendar year is taxable wages unless it qualifies under another rule.
+
+Congress has changed the Section 127 rules around student loan repayment in recent years, so we confirm the current year's treatment before building a plan. The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is a good place to see how the agency frames employer obligations.
+
+## The 1099 agent problem
+
+Most brokerages in Fairfield County pay their agents as independent contractors. Section 127 does not apply to independent contractors, so you cannot put a 1099 agent's continuing education under that plan.
+
+There is still a way to handle it. A brokerage that pays for agent training, such as a negotiation workshop or a staging seminar, can often deduct it as a business expense. But classification matters. If you control how and when an agent works to the point that the person looks like an employee, the IRS may treat the relationship as employment, and that is a larger problem than the training receipt. Talk with us before you start paying for a 1099 agent's courses.
+
+Your office staff are different. Coordinators, leasing assistants, property managers, and bookkeepers are usually W-2 employees, and they are exactly the people most worth growing.
+
+## Training costs you can deduct without Section 127
+
+Section 127 is not the only route. Training that maintains or improves skills the employee already uses in their current job is generally deductible as an ordinary business expense. It is also typically not taxable to the employee as a working condition fringe benefit, and it has no $5,250 cap.
+
+Examples for a real estate business:
+
+- A property manager attends a fair housing and landlord-tenant law course.
+- A maintenance technician earns EPA 608 refrigerant certification for work already being done.
+- An office manager learns the property management software you already pay for.
+- A bookkeeper takes a course on rental property accounting and depreciation.
+
+The line to watch is training that qualifies someone for a new trade or business. A leasing assistant studying for a state real estate license is preparing for a new role, so the employee-side tax treatment is not automatic. That is the case where Section 127 is the cleaner tool.
+
+For each course, we help you decide which bucket it belongs in and document the reason. That record is what you need if a payroll tax question ever comes up.
+
+## Credits and grants: what exists and what to verify
+
+This is the part of the topic where owners hear the most exaggeration, so here is a plain version.
+
+The federal Work Opportunity Tax Credit rewards hiring from certain targeted groups. It is a recruiting credit, not a training credit. Training-specific federal credits are narrow, and most are tied to apprenticeship programs or particular industries, so a typical real estate office will not qualify for one.
+
+Workforce funding at the state and local level is more promising. The Connecticut Department of Labor and local workforce boards have offered subsidized training and wage-reimbursement programs. Eligibility, funding, and deadlines shift often. We check what is open before you commit, and we never include a credit in your projections until we have confirmed that it applies. The SBA's [guide to hiring and managing employees](https://www.sba.gov/business-guide/manage-your-business/hire-manage-employees) is a useful starting point for understanding employer obligations while you explore options.
+
+Count the Section 127 exclusion and the ordinary deduction as your reliable savings. Treat a credit as a bonus.
+
+## Where upskilling fits in a Westport real estate office
+
+The best candidates for internal growth tend to share one trait: they already handle part of the work in the role you need to fill. Some pairings that work well:
+
+- **Leasing assistant to licensed salesperson.** You gain an agent who already knows your listings and your landlords. The pre-licensing coursework fits comfortably under the Section 127 cap.
+- **Administrative assistant to transaction coordinator.** This is the example in the table above.
+- **Bookkeeper to property accountant.** Add training on trust account reconciliation, CAM charges, and depreciation schedules. If you want a sense of how this plays out in the books, see how our CPA team works with [real estate clients](/specialties/real-estate).
+- **Maintenance technician to maintenance supervisor.** Pair a certification with a modest raise, and you may avoid hiring a property operations manager.
+
+A planned raise should come with the training. If you ask someone to learn a $65,000 skill set and leave their pay at $52,000, expect them to apply that learning at another firm. Put the new salary in writing before the course begins.
+
+## Protecting the investment in your team
+
+A training repayment agreement is the standard safeguard. The employee agrees to repay some or all of the tuition if they leave within a set period, often 12 to 24 months, with the repayment amount declining over time. Enforceability varies by state, so have an attorney draft it rather than copying a template.
+
+A sound budget helps too. Many small firms set aside 1 to 2 percent of payroll for development. On a $400,000 payroll, that is $4,000 to $8,000 a year. Our [business management services](/what-we-do/business-management-services) include budgeting, payroll analysis, and tax planning and projections. Together they let you test a training plan against your cash flow before you spend the first dollar. For the bigger picture on hiring and raises, our post on [how the labor market is finding a new balance](/resources/the-labor-market-is-finding-a-new-balance-5-moves-small-busi) covers the compensation side.
+
+## Common Questions
+
+**Is employee training tax deductible for a small real estate business?**
+
+Generally yes. Training that maintains or improves skills for an employee's current job is deductible as an ordinary business expense. Education that qualifies an employee for a new role, such as pre-licensing courses, is usually handled under a written Section 127 plan, which covers up to $5,250 per employee per year tax-free to the employee.
+
+**Can I use Section 127 for my 1099 agents?**
+
+No. Section 127 applies only to employees. Payments for an independent agent's training are usually treated as a business expense or as contractor compensation, and the classification of the agent matters. Review it with a CPA before you pay for courses, especially if the agent works under your direction on set hours.
+
+**How much should a small business budget for upskilling?**
+
+A workable starting point is 1 to 2 percent of payroll. For a $400,000 payroll, that is $4,000 to $8,000 per year, enough to put one or two employees through a certification under the $5,250 Section 127 cap. Adjust the amount after you compare it to your actual turnover and vacancy costs.
+
+## Start with the numbers for your own office
+
+If you run a real estate business in Westport and the hiring pool feels thin, we can model your own version of the table above: the actual cost of a vacancy, the training you might fund, and the tax treatment of each dollar. [Contact our team](/contact) and we will walk through it with you, in plain language and with your real payroll figures in front of us.
+
+---
+
+
+### Zero-Based Budgeting for Westport Real Estate Pros When Prices Keep Rising
+URL: /resources/zero-based-budgeting-in-an-inflationary-economy
+
+Most real estate professionals we talk to in Westport can tell you what they spent on marketing last quarter. Fewer can tell you whether it was the right amount. Prices for photography, insurance, repairs and software keep creeping up, and a budget that starts with "last year plus a little" quietly bakes every one of those increases in, along with every habit that stopped paying off two years ago. Zero-based budgeting fixes that by starting every period at zero and making each expense justify itself.
+
+This post walks through how that works for agents, investors and property managers in Westport and Fairfield County, with real numbers and a few opinions.
+
+## Why last month's budget fails when prices keep rising
+
+A carry-forward budget takes the prior period, adds a percentage, and calls it a plan. That works when costs move slowly and evenly. They don't. Right now your insurance renewal might jump 14 percent while your MLS dues stay flat and your contractor's hourly rate climbs 8 percent. A single across-the-board bump of 4 percent is wrong on every line.
+
+The bigger problem is what carry-forward budgets protect. If you spent $2,400 a month on a lead-generation portal last year, it sits in this year's budget by default. Nobody asked whether it produced a closing. Under inflation, that default is expensive, because each wasted dollar buys less than it did and the money has other places to be.
+
+The Federal Reserve [sets monetary policy](https://www.federalreserve.gov/monetarypolicy.htm) with a long-run inflation goal of 2 percent. Your own cost base doesn't track that number. It tracks the price of what you buy, and a real estate business buys a very particular basket: photography, staging, signage, insurance, repairs, mileage, and a lot of professional fees. Your budget should be built from that basket, not from a national average.
+
+## How zero-based budgeting works in a real estate business
+
+The method has four steps. None of them is complicated, but all of them take an honest afternoon.
+
+1. **List every expense from scratch.** Pull twelve months of bank and card activity. Do not start from last year's budget file.
+2. **Attach a purpose to each line.** "Facebook ads" is not a purpose. "Ads that generated two buyer inquiries per listing" is.
+3. **Price it at today's cost.** Get current quotes for insurance, photography and repairs. Use the renewal notice, not the old invoice.
+4. **Fund in order of priority.** Taxes, debt service and required costs first. Growth spending second. Everything else only if money remains.
+
+The last step is where zero-based budgeting earns its name. Every dollar of expected income gets assigned a job, so income minus assignments equals zero. Nothing floats around unassigned and drifts into spending that nobody chose.
+
+If you already work with a bookkeeper, most of step one is done. Clean transaction classification is the raw material here, and it is the reason our [outsourced accounting](/what-we-do/outsourced-accounting) clients can run this exercise in a single meeting rather than a month of digging.
+
+## A worked example for a Westport agent
+
+Take an agent who closes about 22 transactions a year and nets roughly $20,000 a month after brokerage splits, though closings bunch up in spring and early summer. Here is how the monthly overhead looks under each approach. The figures are illustrative, not a benchmark.
+
+| Expense | Carry-forward budget | Zero-based rebuild | What changed |
+|---|---|---|---|
+| Lead-generation portals and dues | $1,800 | $1,100 | Dropped one portal that produced one closing in 12 months |
+| Listing photography, staging, mailers | $2,400 | $2,900 | Vendor rates rose, but spending now tied to signed listings |
+| Auto and mileage | $650 | $820 | Fuel and maintenance repriced at current costs |
+| Insurance (E&O, health, auto) | $1,150 | $1,350 | Used actual renewal quotes |
+| Brokerage and desk fees | $900 | $900 | No change |
+| **Total** | **$6,900** | **$7,070** | |
+
+The total barely moved. That is the point. The mix changed. Money shifted away from a channel that wasn't working and toward spending that sits closest to a signed listing. A carry-forward budget would have added 4 percent to everything and landed near $7,176, while leaving the unproductive portal untouched.
+
+One more thing worth doing here: review recurring charges line by line. Software subscriptions are the usual culprit, and we wrote about how to [take back control of subscription creep](/resources/take-back-control-of-subscription-creep) for exactly this kind of cleanup.
+
+## Rebuilding a rental property budget from zero
+
+Investors and small landlords feel inflation differently. Their costs are lumpy: a boiler replacement, a roof, a property tax bill, an insurance renewal. A carry-forward budget smooths those into a vague "repairs" line, and then a $9,000 surprise lands in February.
+
+A zero-based approach treats each property as its own small business. For a two-family rental in Westport, start with the fixed items at current prices: property taxes, insurance, debt service, and any utilities you cover. Then build a repair and capital reserve from the age of the systems, not from last year's invoices. A 20-year-old roof and a 12-year-old furnace deserve a line that grows every month until they are replaced.
+
+Then test the rent side. If expenses rose 9 percent and rent is flat, you have a decision to make before renewal season, not after. Zero-based budgeting does not tell you to raise rent. It makes sure you are choosing, with the numbers in front of you.
+
+## Fund taxes first, because they are the line inflation hurts most
+
+Most agents and investors are paying estimated taxes, and the due dates are April 15, June 15, September 15 and January 15. Because commissions arrive unevenly, the cash for those payments often arrives long before or long after the deadline.
+
+In a zero-based budget, taxes are the first line funded, not the last. When a $20,000 commission check lands, a set-aside of roughly 25 to 35 percent (the right number depends on your bracket, entity type and deductions) goes into a separate account before anything else is assigned. A projection from your CPA replaces the guess.
+
+The same rebuild is a good moment to check that every legitimate expense is being captured. Mileage, home office costs, marketing, continuing education and professional fees all have rules, and the IRS explains the basics on its [credits and deductions page](https://www.irs.gov/credits-deductions). If you are not sure whether something qualifies, ask before you buy. A deduction you can't document is not really a deduction.
+
+This is where budgeting and tax planning stop being separate subjects. A line-by-line budget gives us the inputs for a real projection, and our [business management services](/what-we-do/business-management-services) bundle budgeting, revenue and expense analysis, and tax planning into one fixed monthly fee so the two stay in sync.
+
+## Build a cash flow cushion that matches your closing calendar
+
+Inflation makes thin cash flow riskier. If your costs rise 8 percent and a closing slips by three weeks, a tight month can turn into a credit card balance.
+
+A practical target for commission-based professionals is three to six months of fixed overhead in a separate account. For the agent above, with about $7,070 in monthly overhead plus personal draws, that means a cushion in the range of $30,000 to $50,000, depending on how much of the household is funded from the business. It is a big number. Build it by assigning a fixed amount to "reserve" in the zero-based budget, the same way you would assign an amount to insurance.
+
+Other cash flow management tips that work well in this setting:
+
+- Time large discretionary purchases for the months after major closings, not before.
+- Ask vendors about annual pricing for things you already know you'll keep, and compare it to monthly pricing at today's rates.
+- Keep a short list of "fund if cash allows" items, such as a new camera or a conference, so they are decisions rather than impulse buys.
+
+## How often to rerun the budget
+
+Annual is too slow. When prices move this much, we suggest a full rebuild once a year and a lighter reset every quarter. The quarterly pass takes about an hour: update any line where a quote changed, move any money that was unspent, and check that the tax set-aside matches your year-to-date income.
+
+A shared online platform helps here, because the numbers your CPA sees are the same numbers you see, updated in real time. It also means several people at the firm know your situation well enough to step in if one of us is out, so a question about a budget line never waits.
+
+## Common Questions
+
+**Is zero-based budgeting the same as spending every dollar?**
+
+No. Zero-based means every dollar of income has an assigned job, and savings, tax set-asides and cash reserves count as jobs. A budget that assigns $3,000 to a reserve account and $0 to nothing is still zero-based. What it rules out is money drifting into unplanned spending.
+
+**How long does the first zero-based budget take for a small real estate business?**
+
+Expect three to five hours if your books are current: roughly one hour to pull twelve months of transactions, two to categorize and justify each line, and one to get current quotes. If your books are behind, cleaning them up first adds time, which is the strongest argument for keeping them current all year.
+
+**Does zero-based budgeting work for a small business with irregular income?**
+
+Yes, and it works better than carry-forward budgets. Build the budget around your lowest realistic month of income, fund fixed costs and taxes first, and treat anything above that as a surplus to assign when it arrives. Agents with seasonal closings often use a six-month rolling average to set the baseline.
+
+## Start from zero with someone who knows the numbers
+
+If your budget still begins with last year's file, we would be glad to sit down with you and rebuild it. Abramson & Company has served Westport and Fairfield County since 2005, with CPA-led support for real estate professionals who want costs, cash flow and taxes planned in one place. [Contact us](/contact) to talk through your numbers, or read more about how we work with [real estate clients](/specialties/real-estate).
+
+---
+
+
+### Hiring, raises, and tax planning for Westport real estate businesses as the labor market settles
+URL: /resources/the-labor-market-is-finding-a-new-balance-5-moves-small-busi
+
+Most Westport real estate owners we talk to are in the same spot right now. The hiring frenzy of 2022 and early 2023 has eased, wage growth has slowed from its peak, and the question has shifted from "can I find anyone?" to "what should I pay, and what will it really cost me?" A leasing coordinator, a maintenance tech, a bookkeeper, a transaction manager: each one is a payroll decision, a tax decision, and a cash flow decision at the same time. When a cooling market gives you room to plan, the owners who sit down with the numbers first tend to come out ahead of the ones who react to the next resignation.
+
+This post walks through the moves that matter most for a Westport landlord, brokerage, property manager, or investor with a small team. Check current Bureau of Labor Statistics releases before you set a budget, because the data changes monthly. The framework below holds up either way.
+
+## What a cooling labor market changes for Westport real estate owners
+
+When candidates were scarce, you paid whatever closed the offer and figured out the tax treatment later. A more balanced market flips the order. You have time to price a role properly, choose how to structure it, and line up credits and benefits before the first day.
+
+Real estate businesses feel this unevenly. Property management and maintenance roles in Fairfield County have been tight for years, while administrative and bookkeeping roles tend to fill faster. Agents and referral-based staff follow the transaction cycle, not the hiring cycle. So one blanket answer to "should I hire, raise, or hold?" rarely works. Each role needs its own math.
+
+## Build the payroll budget before the offer letter
+
+The salary on the offer letter is never the cost of the hire. Employer payroll taxes, unemployment insurance, workers' compensation, and benefits all sit on top. Here is an illustrative example for a $55,000 property coordinator at a small Westport management company. The figures are estimates, and your actual rates will differ.
+
+| Cost item | Illustrative annual amount |
+|---|---|
+| Base wages | $55,000 |
+| Employer Social Security and Medicare (7.65%) | $4,208 |
+| Federal unemployment (FUTA, after state credit) | $42 |
+| Connecticut unemployment (varies by experience rating) | $900 |
+| Workers' compensation | $400 |
+| Health insurance contribution | $3,600 |
+| 3% retirement match | $1,650 |
+| **Total** | **about $65,800** |
+
+That is roughly 20% above the wage. If you budget $55,000 and the real number is $65,800, the gap shows up in your operating account around the second quarter.
+
+The same math applies to raises. A 4% raise on that $55,000 salary is $2,200, but with employer payroll tax it costs about $2,370 a year. Compare that to what a vacancy costs you: two months of an empty coordinator seat, a missed lease renewal, and a few weeks of training a replacement. For a role you want to keep, the raise is usually the cheaper line.
+
+Our [business management services](/what-we-do/business-management-services) include budgeting and payroll analysis for exactly this exercise. We build the fully loaded number with you before you commit to it.
+
+## Decide between employee and 1099 before the first paycheck
+
+Real estate has an unusual classification landscape. Licensed agents are often treated as independent contractors under a specific federal rule: if substantially all of their pay is tied to sales output rather than hours worked, and a written contract says they are not treated as employees for tax purposes, they can qualify as statutory nonemployees. That is a narrow safe harbor, and it applies to agents, not to the person answering your phones.
+
+Where owners get into trouble is the gray area. The part-time showing assistant paid by the hour, the handyman who works only for you on your schedule, the "consultant" who is really your office manager. In a market with more available workers, it is tempting to keep these people on 1099s because it is simpler. It is also the pattern that draws attention in a state unemployment audit.
+
+If a role looks like an employee, treat it like one. The extra payroll tax is a known, budgetable cost. A reclassification bill with back taxes and penalties is not. The IRS publishes guidance for employers on its [Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed), and it is a good starting point before you decide.
+
+## Check hiring credits before the start date
+
+The Work Opportunity Tax Credit (WOTC) can reduce your federal tax bill when you hire people from certain targeted groups, including some veterans, people receiving SNAP benefits, and long-term unemployment recipients. Credit amounts vary by group, and the program has been subject to periodic congressional extension, so confirm its current status for the year you are hiring.
+
+The key point is timing. You generally must submit Form 8850 to your state workforce agency within 28 days of the employee's start date. Miss the window, and the credit is gone, even if the hire qualified. In a tight market, owners had no room to screen. In a balanced one, you can add a short screening questionnaire to your onboarding paperwork and let your bookkeeper or payroll provider file the form.
+
+Not every hire will qualify, and for a single coordinator the credit may be modest. For a property management company adding three or four maintenance and leasing positions in a year, it can add up to a number worth the paperwork.
+
+## Use benefits to hold onto people without permanent raises
+
+Wage increases are permanent. Benefits can be sized to your cash flow and, in several cases, come with their own tax advantages. Three options come up most often with our real estate clients:
+
+- **A small-business retirement plan.** A SIMPLE IRA or a safe harbor 401(k) lets you offer a match that competes with larger firms. Federal law also provides a startup credit that can offset part of the setup cost for small employers.
+- **Health reimbursement or premium contributions.** A fixed monthly contribution is predictable and deductible, and it is easier to budget than a rising salary scale.
+- **Performance bonuses tied to occupancy or closings.** A bonus keyed to lease renewals or closed transactions follows your revenue instead of committing you to fixed costs when income dips.
+
+Which one fits depends on your owner's compensation plan, the number of employees, and how much you want to defer in a given year. Our [business foundation services](/what-we-do/business-foundation-services) include retirement plan analysis, so you can compare plan types against your actual payroll before signing anything with a provider.
+
+## Forecast cash flow against rates, vacancies, and seasonality
+
+The labor decision only makes sense next to the revenue side. Westport real estate income is seasonal: listing activity typically picks up in spring, rental turnover clusters around summer and the school calendar, and interest rate moves can pause closings with little warning. A new hire adds a fixed cost to a variable income stream.
+
+A simple three-scenario forecast helps. Model a base case, a case with 10% lower revenue, and a case with a two-month vacancy gap on your largest property. Then ask whether the new payroll cost still works in the weak case. If it does, hire. If it only works in the base case, consider part-time help, a contractor for a defined project, or a bonus structure until revenue firms up.
+
+This is also where a quarterly KPI review earns its keep. Payroll as a percentage of revenue, revenue per employee, and cash on hand in weeks of expenses tell you more than a year-end profit number. If your [real estate accounting](/specialties/real-estate) is current monthly, you can run these checks in minutes instead of scrambling to reconstruct them in March.
+
+## Fit tax planning into the same conversation
+
+Wages, employer taxes, retirement contributions, and credits all reduce taxable income in different ways, and they interact with your own return. A wage increase for a key employee, a new retirement plan, and a property purchase in the same year can push you into a very different tax picture than any one of them alone. We run a tax projection with these decisions in mind, so you know before December whether adding a hire in Q4 or waiting until January saves money.
+
+Owners who bundle bookkeeping, payroll, and tax with one CPA-led team have a practical advantage here. The same people who process your payroll also see your tax projection, so nobody is guessing at a number that lives in another firm's system. Our secure online platform lets you and your team see updates in real time, and a fixed monthly fee means planning calls do not come with a meter running.
+
+## Common Questions
+
+**Should I give raises now or wait until the labor market settles further?**
+
+Give raises where the replacement cost exceeds the raise. For a $55,000 employee, a 4% increase costs about $2,370 with employer taxes, while a vacancy plus training can easily run several times that. For roles that are easy to fill, hold steady and use a one-time bonus instead.
+
+**Can a small real estate company claim the Work Opportunity Tax Credit?**
+
+Yes, if the new hire belongs to a targeted group and you file Form 8850 within 28 days of their start date. Credit amounts vary by group, and the program's extension status can change, so confirm it for the year of hire before you count on it in your budget.
+
+**Are real estate agents employees or independent contractors?**
+
+Licensed agents are often statutory nonemployees if their pay is tied to sales output and a written contract says so. Office staff, hourly assistants, and maintenance workers generally do not fit that rule and are usually employees. When the facts are mixed, document the analysis before you hire.
+
+**How much should I budget for a new hire beyond salary?**
+
+Plan on roughly 15% to 25% above base wages once you include employer payroll taxes, unemployment insurance, workers' compensation, and benefits. Your actual number depends on the benefits you offer and your Connecticut unemployment rate. A fully loaded budget prevents mid-year cash surprises.
+
+## Talk through your hiring numbers with a CPA
+
+If you are weighing a hire, a raise, or a new benefit for your Westport real estate business, we are glad to run the numbers with you before you commit. [Contact Abramson & Company](/contact) and we will walk through your payroll, tax picture, and cash flow in one conversation.
+
+---
+
+
+### Private markets investing: the tax trade-offs Westport investors should weigh first
+URL: /resources/why-private-markets-are-winning-investors-over-in-a-high-rat
+
+A Westport broker closes a strong year, looks at a stock index that leans on a handful of mega-cap names, and gets a call about a private real estate fund targeting a return well above what a money market account pays. The pitch deck covers projected returns in detail. It rarely covers what next April looks like.
+
+That gap is where most of the trouble starts. Private markets investing can make sense, but the tax, liquidity, and reporting trade-offs are easier to handle before you wire money than after the first K-1 shows up.
+
+## Why private markets are getting the attention
+
+Three things are pushing investors toward private equity, private credit, and closely held businesses.
+
+**Rates have stayed high.** The Federal Reserve held its policy rate well above where it sat for most of the last decade, and you can follow its current stance on the [Federal Reserve's monetary policy page](https://www.federalreserve.gov/monetarypolicy.htm). Higher rates make private credit attractive because lenders can earn meaningful yield on senior loans. They also squeeze borrowers, which is why investors look closely at who is writing the loans.
+
+**Public indexes feel concentrated.** When a few large companies drive a big share of an index's return, a plain index fund can feel less diversified than it looks. Private holdings are one way investors try to spread risk differently.
+
+**Volatility is uncomfortable.** Private investments are not priced every day. That smooths the statement, though it does not make the risk disappear. It just hides the daily swings.
+
+None of this makes private markets better than public ones. It makes them different, and the differences show up mostly in the paperwork and the cash flow. If you want the portfolio-level view first, our post on [why a balanced investment portfolio takes more than set-it-and-forget-it](/resources/strategically-balancing-your-investment-portfolio-why-set-it) is a good companion.
+
+## How each private investment is taxed
+
+The label on the fund tells you little about the tax result. The structure underneath tells you a lot.
+
+| Investment | What you typically receive | Common tax character | What to watch |
+|---|---|---|---|
+| Private equity fund | Schedule K-1 | Mix of long-term gains, ordinary income, and fees | Late K-1s, multi-state filing, gains realized years after capital goes in |
+| Private credit fund | K-1 or 1099 | Mostly interest, taxed as ordinary income | Income taxed even if reinvested, plus the 3.8% net investment income tax for higher earners |
+| Private real estate fund or syndication | Schedule K-1 | Rental income offset by depreciation, gain on sale | Passive loss limits, state filings where the property sits, depreciation recapture |
+| Closely held business interest | K-1 or W-2 plus distributions | Depends on entity type and your role | Basis tracking, owner compensation, buy-sell terms |
+
+A private credit fund is the clearest example of the trap. Suppose it allocates you $18,000 of interest income and distributes nothing because it reinvests. The tax is still due. At a combined federal rate that can reach 40.8% on investment income for high earners, that is roughly $7,300 federal, before Connecticut tax, on money you have not received.
+
+## The paperwork arrives late and the tax bill does not
+
+Most funds are partnerships, and partnerships report your share of income on a Schedule K-1. The [IRS partnership resources](https://www.irs.gov/businesses/partnerships) explain the filing rules, but the practical issue is timing. A calendar-year partnership return is due March 15, and extensions push that to September 15. Funds that invest through other funds often send K-1s late in that window, sometimes later.
+
+That has three consequences for your own return.
+
+1. **You will probably extend.** If a K-1 is missing, filing an extension on your personal return is usually safer than filing and amending. It extends the time to file, not the time to pay.
+2. **Your estimated payments need a plan.** The safe harbor is generally 100% of last year's tax, or 110% if your adjusted gross income was over $150,000. Hitting it protects you from underpayment penalties even if a K-1 produces a surprise.
+3. **Your preparer needs the documents early.** Capital call notices, distribution notices, and fund statements all matter for tracking basis. We keep these in a secure online platform so everything lives in one place during the year, not in a scramble in September.
+
+Our [personal tax planning work](/what-we-do/tax-plus) includes a tax projection, and a new private commitment is exactly when to run one.
+
+## What this means for Westport real estate investors
+
+Real estate professionals in Fairfield County often get these pitches first, because they already understand property. The tax rules, though, are not the ones you are used to from your own deals.
+
+**Passive loss limits apply.** If you invest as a limited partner in a syndicated apartment deal, depreciation may produce a paper loss on your K-1. That loss is generally passive, which means it offsets passive income, not your commission income. Unused losses carry forward and are released when you sell or the deal ends. Real estate professional status can change this, but it requires more than 750 hours a year and more than half of your working time in real estate trades or businesses. A part-time agent with a day job elsewhere usually will not qualify.
+
+**Your sponsor's promote may have a holding period.** If you sponsor deals and earn carried interest, Section 1061 generally requires a holding period of more than three years for long-term capital gain treatment on that profits interest. Plan exit timing with that clock in mind.
+
+**A 1031 exchange will not help you.** Like-kind exchange treatment applies to real property you hold directly. It does not apply to selling a partnership interest in a fund. If you are selling a rental in Westport and want to move money into a private fund, the gain is taxable, and the proceeds need a different plan.
+
+**State filings multiply.** A fund that owns warehouses in New Jersey, apartments in New York, and a development in California can generate nonresident filing obligations in each. That is a real cost for a Connecticut resident, both in preparation fees and in potential tax. Ask the sponsor which states the K-1 will cover before you commit.
+
+**Retirement accounts can create their own tax.** If you hold a private real estate fund inside a self-directed IRA and the fund uses borrowing, part of the income can be unrelated business taxable income, or UBTI. UBTI over $1,000 in a year requires a Form 990-T and can be taxed inside the IRA. The same issue matters for the not-for-profit boards and endowments we work with.
+
+Our [real estate accounting team](/specialties/real-estate) works with agents, investors, and property managers on exactly these questions, so you are not weighing a fund in isolation from the rest of your real estate income.
+
+## Illiquidity is a cash flow question
+
+Liquidity gets described as a feature of the investment. It is better treated as a feature of your own balance sheet.
+
+Consider a hypothetical example. A Westport investor commits $250,000 to a private equity fund with a ten-year life. The fund calls capital in pieces, perhaps $50,000 at a time over the first three years. At the same time, the investor's commission income is lumpy, a tax estimate is due on the 15th of April, June, September, and January, and a kitchen renovation is on the calendar. If a capital call lands in the same month as an estimated payment, cash gets tight quickly.
+
+Some practical rules help.
+
+- Commit only an amount you could leave untouched for the full fund term, plus a cushion.
+- Keep enough in cash to cover at least two capital calls and one estimated tax payment.
+- Ask whether the fund can call more than your commitment, and whether distributions can be recalled.
+- Know the secondary market options and the discount you might take to exit early.
+
+If you own a closely held business, include it in this math. Your company is already your largest illiquid holding, and a private fund adds to that concentration instead of diversifying it.
+
+## Questions to ask before committing capital
+
+Bring these to the sponsor, and then to your CPA.
+
+1. When will K-1s be issued, and has the fund been late in prior years?
+2. How many states will the K-1 cover?
+3. What share of income is expected to be ordinary versus capital gain?
+4. Does the fund use borrowing, and could it create UBTI for an IRA or nonprofit investor?
+5. What are the management fees and carried interest terms, and how are they reported?
+6. What happens if you miss a capital call?
+7. How and when can you exit?
+
+A good sponsor answers these without hesitation. A vague answer on K-1 timing is itself information.
+
+## Common Questions
+
+**Are private equity gains taxed at capital gains rates?**
+Often, but not always. Gains from the sale of portfolio companies held more than a year usually pass through as long-term capital gain. The same K-1 can also carry ordinary income, interest, and fee deductions that are limited. Your share depends on the fund's mix of holdings, so read the K-1 detail, not just the summary.
+
+**Why is my K-1 so late, and what do I do?**
+Funds that invest in other partnerships have to wait for those K-1s first, so yours can arrive between March and well into the fall. File an extension on your personal return, pay at least the safe harbor amount through estimates, and send the K-1 to your CPA as soon as it arrives.
+
+**Can I hold a private fund in my IRA?**
+Yes, through a self-directed IRA, though it requires a custodian that allows it. If the fund uses debt or operates a business, the IRA may owe tax on UBTI and file Form 990-T. Fees and valuation requirements also add to the cost, so compare the after-tax result against holding it outside the account.
+
+## Talk it through before you sign
+
+Private markets investing rewards the people who read the subscription documents with the tax return in mind. If you are weighing a private equity, private credit, or real estate fund, our CPA-led team can model the tax effects, set your estimated payments, and flag the filing burden before you commit. [Contact Abramson & Company](/contact) and let's walk through the numbers together.
+
+---
+
+
+### The Year-End Bookkeeping Checklist for Westport Real Estate Owners
+URL: /resources/the-year-end-bookkeeping-checklist-that-prevents-costly-fili
+
+Most of the tax-season stress we see in Westport real estate comes from books that were never cleaned up in December. The return itself is rarely the hard part. The hard part is a January spent hunting for a missing closing statement, a bank account that is off by $1,100, or a contractor who was paid $6,400 and never sent a W-9.
+
+This checklist is written for the people we work with every day: agents with commission income landing in three different weeks, landlords with a few units in Fairfield County, and investors juggling a mortgage, a line of credit, and a contractor on speed dial. Work through it in the first three weeks of December and filing gets faster, cheaper, and a lot quieter.
+
+## Why December is the cheapest month to fix your books
+
+A clean-up in December costs less than the same clean-up in February, for a simple reason: everything is still fresh. You remember what the $2,300 payment to the roofer was for. The tenant who paid half of November's rent is still in the building. The commission from that late-year closing is still easy to trace.
+
+By mid-February, everyone is busy, memories have faded, and the bank is slower to produce copies of statements. Your accountant is also deep in returns. Problems that would have taken twenty minutes in December take a week of back and forth.
+
+There is a planning reason too. If your books are accurate by mid-December, there is still time to act on what they show. You can pay a contractor invoice before December 31, make a retirement contribution, or time an equipment purchase. Once the calendar flips, you can only report what already happened.
+
+## Reconcile every account, including the ones people forget
+
+Bank reconciliation before tax season is the single most useful thing on this list. Reconciling means matching each transaction in your accounting records to your actual bank or card statement, line by line, and explaining any difference.
+
+Most real estate owners reconcile the main checking account and stop there. Check all of these through December 31:
+
+- Operating and rental income accounts
+- Security deposit accounts, which hold money that is not your income
+- Business credit cards, including the one used for hardware store runs and staging supplies
+- Mortgage and line of credit balances, compared against the lender's year-end statement
+- Payment apps like Zelle or Venmo, if tenants or vendors ever use them
+
+Here is a typical example. A landlord with a four-unit building near the Saugatuck section of Westport deposits rent into one account and pays repairs from another. Neither is reconciled. In April, the return shows rental income $3,800 lower than what the tenants say they paid, because two deposits were coded as owner transfers. Fixing that after the fact means rebuilding the year from statements. Catching it in December takes one afternoon.
+
+Agents have their own version of this. Commission checks often arrive after a closing, sometimes net of brokerage fees, and the deposit rarely matches the number in your head. Match every deposit to a closing and to your brokerage's year-end statement so your income agrees with the 1099 you will receive.
+
+## Sort repairs from improvements before the return does it for you
+
+Categorizing transactions is where real estate books go wrong most often, and the stakes are high because the tax treatment differs. A repair is generally deducted in the year you pay for it. An improvement is capitalized and recovered through depreciation over years.
+
+A $1,800 water heater swap and a $42,000 kitchen renovation obviously land in different places. The trouble is in the middle: a $6,500 deck repair that is really a partial rebuild, or a run of invoices from one contractor that blend maintenance with upgrades.
+
+In December, scan every property-related expense over a few hundred dollars and ask three questions:
+
+1. Did this restore something to working order, or make the property better or different?
+2. Is it coded to the right property? Mixed-up properties make depreciation and sale calculations unreliable.
+3. Is it personal? Charges for your own home do not belong in rental books, and they are surprisingly common on shared credit cards.
+
+For most small owners without audited financial statements, there is also a de minimis safe harbor election that allows certain items up to $2,500 per invoice or item to be expensed. Whether to use it is a decision for your return, and a good reason to have a CPA look at the year before it closes.
+
+## Chase down 1099 and W-9 paperwork while contractors still answer
+
+If you pay plumbers, landscapers, cleaners, painters, or a property manager who is not incorporated, you may owe them a Form 1099-NEC by January 31. To file it you need their legal name, address, and taxpayer ID, which comes from a Form W-9.
+
+The reporting threshold has been $600 per vendor and is scheduled to change for payments made starting in 2026, so confirm the figure for the year you are filing. Either way, the practical advice is the same: collect a W-9 before you pay a new vendor for the first time. Asking a contractor for a W-9 in January, eight months after the job, rarely goes well.
+
+Pull a vendor report from your books now. Sort by total paid, then check each name against your W-9 file. Anyone missing goes on a short call list. If a vendor will not provide the form, tell us. There are backup withholding rules, and it is better to know in December than in March.
+
+## Settle receivables, payables, and the December closing question
+
+Open your list of what you are owed and what you owe. For a landlord, that is late rent, unreturned deposits, and invoices from vendors you have not paid yet. For an agent, it is commissions on deals that closed but have not been paid out.
+
+Two questions matter here:
+
+- **Which accounting method are you on?** Most small landlords and agents use the cash method, which counts income when it is received and expenses when they are paid. That means a December 28 repair invoice paid on January 3 belongs in next year's numbers, and you may choose to pay it before the 31st.
+- **Are any receivables truly uncollectible?** A tenant who left owing $3,200 and is not responding should be reviewed, not left on the books indefinitely.
+
+Also confirm that closings near the end of the year are recorded in the right period. A commission wired on January 2 for a December 30 closing is a classic mix-up. We would rather sort it out with you in December than amend a return.
+
+## Document your assets, loans, and property records
+
+This section is dull and it saves the most money over time. For each property, gather and file the following:
+
+- The closing statement from the purchase, which sets your starting cost basis
+- A dated list of improvements with invoices
+- The year-end mortgage statement and Form 1098
+- Property tax bills and proof of payment
+- Insurance premium statements
+
+The IRS explains how long to keep this kind of record in its [recordkeeping guidance for small businesses](https://www.irs.gov/businesses/small-businesses-self-employed/recordkeeping). The short version is that property records should stay with you until the period of limitations expires for the year you sell the property, which can be decades after you bought it. Scan them and store them somewhere other than your email inbox.
+
+If you bought or sold anything this year, send the settlement statements now. A missing closing statement is one of the most common reasons a real estate return sits unfinished in February.
+
+## Confirm payroll records before the January deadlines
+
+If you have an assistant, a transaction coordinator, or maintenance staff on payroll, December is when you tie it all together. Your payroll register for the year should agree with your quarterly payroll tax filings and with the wages recorded in your books. Any gap needs an explanation before W-2s go out, since they are due to employees and the Social Security Administration by January 31.
+
+While you are at it, look at worker classification. Someone who works your hours, uses your tools, and takes your direction is probably an employee, whatever the paperwork says. That one is better settled now than after a state audit.
+
+## The whole checklist on one page
+
+| Task | Aim to finish | What goes wrong if you skip it |
+|---|---|---|
+| Reconcile all bank, card, loan, and deposit accounts | Mid-December | Income and expenses misstated, hours of rework |
+| Review repairs vs. improvements by property | Mid-December | Wrong deductions, depreciation errors |
+| Collect missing W-9s and run the vendor report | Before Dec. 31 | Late or incorrect 1099 filings |
+| Review receivables and payables | Before Dec. 31 | Income or expenses land in the wrong year |
+| File closing statements, improvement records, 1098s | Before Dec. 31 | Basis and gain calculations stall |
+| Tie payroll register to payroll tax filings | Early January | W-2 corrections |
+| Make Q4 estimated payment | Jan. 15 | Underpayment penalties |
+
+The [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) lists current filing dates if you want to double-check any of these. For the full-year picture, our post on the [small business compliance calendar](/resources/your-business-compliance-calendar-starts-in-december) shows how December connects to the months that follow.
+
+## Where a CPA-led team makes the checklist lighter
+
+None of this requires an accounting degree. It requires time and consistency, and those are exactly what a busy agent or landlord runs short of in December.
+
+Our [outsourced accounting](/what-we-do/outsourced-accounting) service bundles bookkeeping, payroll, tax, and audit protection for one fixed monthly fee, so a year-end review is part of the arrangement rather than a surprise invoice. Reconciliations happen monthly, which means December is a review, not a rescue. Our secure online platform lets you upload a closing statement or a W-9 and see it reflected in your books while you are still talking with us. Several members of our team know each client well enough to step in, so your file does not stall because one person is out.
+
+Because a CPA leads the work, the cleanup connects to your tax strategy. When the books are current in mid-December, we can run numbers on what is coming, from the Q4 estimate to a purchase you are weighing, and give you a clear read while there is still time to act. If you want to see how we work with local owners, our [real estate specialty page](/specialties/real-estate) covers agents, investors, and property managers.
+
+## Common Questions
+
+**When should I start a year-end bookkeeping checklist?**
+
+Start in the first week of December. That leaves time to request missing statements, collect W-9s, and make decisions like paying a vendor before December 31. If your books have not been reconciled since summer, begin even earlier, since catching up takes longer than the checklist itself.
+
+**Do I still need bookkeeping if my brokerage sends me a 1099?**
+
+Yes. A 1099 reports your gross commissions, but not the marketing, MLS dues, mileage, client gifts, and licensing costs that reduce your taxable income. Without tracked expenses, you pay tax on income you never actually kept. Matching deposits to the 1099 also catches reporting errors before the IRS does.
+
+**How long should I keep real estate records?**
+
+Keep income and expense records for at least three years after filing, per IRS recordkeeping guidance. Property records like closing statements and improvement invoices should stay until the limitations period ends for the year you sell the property, which may be many years after purchase.
+
+**What if my books are far behind?**
+
+Begin with a bank reconciliation for each account, starting with the oldest unreconciled month. Most backlogs are fixable in stages, and the sooner they are caught up, the more tax planning is still available to you. A CPA can usually tell within a short conversation how large the job is.
+
+## Start the new year with books you trust
+
+If your year-end list feels longer than your December calendar, that is a good time to call. Tell us where things stand, and we will help you decide what to tackle first. [Contact Abramson & Company](/contact) to talk with our Westport team about a year-end cleanup, a tax projection, or a monthly arrangement that keeps your books current all year.
+
+---
+
+
+### Your Business Compliance Calendar Starts in December
+URL: /resources/your-business-compliance-calendar-starts-in-december
+
+Most real estate owners we meet in Westport are not careless with deadlines. They are busy. A landlord with six units across two LLCs, or an agent running a small team of 1099 contractors, is closing deals and fielding tenant calls, and nobody has written down that the partnership return is due March 15. Then it slips, and a penalty that was entirely preventable shows up in the mail.
+
+December is the cheapest month to fix that. Nothing is due yet, your books are nearly complete for the year, and you can still make year-end moves. This post walks through a business compliance calendar built for real estate owners, agents, and property managers in Westport and Fairfield County, with an owner and a buffer date attached to every line.
+
+## Why December beats January for compliance planning
+
+In January, the calendar plans you. W-2s, 1099s, fourth-quarter payroll returns, and the final estimated payment all land within about two weeks of each other. If you build the calendar then, you are already behind on the first deadline.
+
+In December, you can still act on the numbers. Equipment can be placed in service before December 31. A retirement plan can be adopted. A cost segregation study can be scoped for a property you closed on this year. And you have time to ask your property manager for the vendor tax IDs you will need for 1099s, which is the request that takes longest to fill.
+
+The [SBA's guidance on staying legally compliant](https://www.sba.gov/business-guide/manage-your-business/stay-legally-compliant) makes a similar point in general terms: compliance is a recurring set of obligations at the federal, state, and local level, not a one-time setup. For a Connecticut real estate business, those three levels are the IRS, the Department of Revenue Services and Secretary of State, and your town.
+
+## The calendar for a Westport real estate owner
+
+Here is a working version for a calendar-year business with rental properties held in LLCs taxed as partnerships, a small payroll, and a few contractors. Entity types and fiscal years change the details, so treat this as a starting draft, not a final answer.
+
+| Date | What is due | Suggested owner | Your buffer date |
+|---|---|---|---|
+| Jan 1 (one-month grace period) | Westport property tax installment, second half | Owner or bookkeeper | Dec 15 |
+| Jan 15 | Q4 federal and Connecticut estimated tax payments for individuals | Owner, with CPA projection | Jan 5 |
+| Jan 31 | W-2s and 1099-NEC filed; 1099-MISC rent statements to recipients; Form 941 and 940; Connecticut annual withholding reconciliation; Connecticut Q4 unemployment report | Payroll provider or bookkeeper | Jan 15 |
+| Mar 15 | Partnership and S corporation returns, or an extension | CPA, with year-end books from your bookkeeper | Books closed Feb 15 |
+| Mar 31 | Connecticut Secretary of State annual report for most entities; 1099-MISC e-filed with the IRS | Owner or office manager | Mar 15 |
+| Apr 15 | Individual returns, Q1 estimates, C corporation returns, or extensions | CPA and owner | Apr 1 |
+| Apr 30, Jul 31, Oct 31 | Form 941 and Connecticut quarterly unemployment reports | Payroll provider | 5 business days before |
+| Jun 15, Sep 15 | Q2 and Q3 estimated payments | Owner | 5 business days before |
+| Jul 1 | Westport property tax installment, first half | Owner or bookkeeper | Jun 15 |
+| Sep 15 and Oct 15 | Extended partnership and S corporation returns; extended individual returns | CPA | Aug 31 and Sep 30 |
+| Nov 1 | Business personal property declaration with the town, if you own taxable equipment or furnishings | Owner or property manager | Oct 15 |
+| Dec 31 | Year-end purchases, retirement contributions, entity elections | Owner and CPA | Dec 1 meeting |
+
+A few lines deserve a closer note for this industry.
+
+**Pass-through entity tax.** Connecticut's pass-through entity tax applies to most partnerships and S corporations and runs on its own estimated payment schedule, separate from your personal estimates. Missing it can cost you a federal deduction benefit as well as add interest, so it gets its own row on the calendars we build.
+
+**Contractor 1099s.** If you pay a plumber, painter, or landscaper $600 or more during the year for your rental business, a 1099-NEC is probably due January 31. The reporting threshold has been changing for 2026 payments, so we confirm it each January rather than relying on memory.
+
+**Short-term rentals.** If you rent a Westport property for stays under 30 days, Connecticut occupancy tax filings come with their own schedule. Those are easy to forget because they sit outside your income tax work.
+
+**Licenses and continuing education.** Agents and brokers have state license renewal and education deadlines. They are not tax filings, but a lapse stops commissions just as effectively. Put them on the same calendar.
+
+## Assign one owner per deadline
+
+A deadline with two owners has none. When a task belongs to "the office," everyone assumes someone else sent the form.
+
+For each row, write one name. Usually it breaks down like this:
+
+- **You, the owner:** estimated payments, property tax installments, and signing returns.
+- **Your bookkeeper:** closing the books monthly, collecting vendor W-9s, and reconciling rent deposits to the ledger.
+- **Your payroll provider:** deposits, quarterly returns, and W-2 and 1099 processing.
+- **Your CPA:** entity returns, extensions, projections, and the year-end planning meeting.
+
+The second part matters just as much: name a backup. At Abramson & Company, several team members know each client well enough to step in for one another, and that is the standard we recommend for your own office too. If your only person who knows the payroll login is on vacation the week of January 31, the calendar has a hole in it.
+
+Our [outsourced accounting](/what-we-do/outsourced-accounting) service bundles bookkeeping, payroll, tax, and audit protection for one fixed monthly fee, so the owner column often reads the same name on every line. Clients also use our secure online platform to see what has been filed and what is waiting on them, in real time.
+
+## Build buffer dates before the penalties start
+
+The government's date is the last possible day. Your date should be earlier, and the gap should reflect how long the task takes and who you are waiting on.
+
+Three examples with real numbers:
+
+- **A late partnership return.** The IRS charges more than $200 per partner, per month, for up to 12 months. A three-member LLC that files four months late faces over $2,400 in penalties before a dollar of tax is counted. A March 1 internal date for a complete set of books is cheap insurance against that.
+- **A late payroll deposit.** Penalties run from 2 percent for deposits one to five days late up to 10 percent after 15 days, and 15 percent if the IRS has already sent a notice. On a $9,000 quarterly deposit, that is $180 to $1,350 for a bookkeeping slip.
+- **A late information return.** Per-form penalties for W-2s and 1099s start around $60 and climb the later you file. Ten contractor forms filed late add up faster than most owners expect.
+
+A workable rule: set the buffer at 10 business days for anything that needs information from someone else, and 5 business days for anything you can do alone. Then decide your extension on March 1, not March 14. An extension is a perfectly good tool, but it extends the time to file, not the time to pay, so the tax estimate still needs to be right.
+
+## A December checklist you can finish in an afternoon
+
+You do not need a software rollout. You need a list and a couple of hours.
+
+1. **Pull last year's filings.** Every return, every notice, every state letter. This tells you which deadlines you actually have, not which ones a generic list says you have.
+2. **List every entity.** Each LLC, S corporation, or sole proprietorship has its own federal, Connecticut, and Secretary of State obligations. A Westport investor with three LLCs has three sets.
+3. **List every person you pay.** Employees, contractors, and property managers. Confirm each contractor has a signed W-9 on file.
+4. **Mark property tax installments.** Check your Westport bills for the July 1 and January 1 dates and the grace period. Confirm with the town if anything on your bill looks different.
+5. **Write the owner and backup beside each line.**
+6. **Set the buffer dates** and put them on a shared calendar with reminders, not in someone's head.
+7. **Book your year-end planning call.** Ask for a tax projection for the current year, while moves are still possible.
+
+Agents and brokerages can run the same list with different inputs: agent 1099s, brokerage split reporting, and quarterly estimates that follow commission timing. Investors will add depreciation schedules and cost segregation. Our [real estate accounting](/specialties/real-estate) team builds calendars around those differences for clients across Westport and Fairfield County.
+
+## Common Questions
+
+**What is a business compliance calendar?**
+
+It is a single schedule of every tax, payroll, and state filing your business owes in a year, with an owner and an internal buffer date for each. It covers federal returns, Connecticut filings, local property tax, and licenses, so nothing depends on someone remembering.
+
+**When should I build my compliance calendar?**
+
+December. Year-end purchases, retirement plan setup, and entity decisions must happen by December 31, and you can still gather vendor tax IDs before the January 31 information-return deadline. Building it in January means your first deadline arrives before the calendar exists.
+
+**Do real estate LLCs have different deadlines than other small businesses?**
+
+Often, yes. An LLC taxed as a partnership files by March 15, a month before individuals. Connecticut's pass-through entity tax adds its own estimates, and rental owners with contractors or short-term stays pick up 1099 and occupancy tax filings that a typical service business may not have.
+
+**What happens if I miss a deadline?**
+
+Penalties vary by filing. A partnership return costs more than $200 per partner per month, and late payroll deposits run from 2 to 15 percent of the amount due. If you have already missed one, call your CPA quickly, because penalty relief is sometimes available for a first-time miss with a clean history.
+
+If you would like a calendar built for your properties, entities, and payroll, [contact our Westport office](/contact). A CPA from our team will walk through your filings with you and set owners and buffer dates before the new year begins.
+
+---
+
+
 ### How to Plan for Unexpected Medical Expenses Without Draining Your Savings
 URL: /resources/why-tax-advantaged-planning-is-the-real-defense-against-medi
 
