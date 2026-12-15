@@ -66,7 +66,7 @@ If you pay independent contractors or other vendors, you may have information re
 
 A helpful habit is to collect a W-9 before you pay a new vendor for the first time. Reporting rules and thresholds change from year to year, so we are happy to confirm what applies to you.
 
-Pull a vendor report from your books, sort by total paid, and check each name against your W-9 file. If anything is missing or a vendor has questions, let us know and we will help you plan next steps.
+Pull a vendor report from your books, sort by total paid, and check each name against your [W-9 file](/resources/the-december-business-admin-audit-back-office-checks-to-fini). If anything is missing or a vendor has questions, let us know and we will help you plan next steps.
 
 ## Settle receivables, payables, and the December closing question
 
