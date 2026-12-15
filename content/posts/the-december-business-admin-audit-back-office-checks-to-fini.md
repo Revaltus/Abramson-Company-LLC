@@ -16,6 +16,7 @@ secondary_keywords: ["December small business tax audit", "year-end bookkeeping 
 canonical_url: https://www.abramsonco.com/resources/the-december-business-admin-audit-back-office-checks-to-fini
 schema_markup: "BlogPosting"
 answer_block: "A year-end business admin checklist covers the back-office items that can cause January and tax-season surprises: collecting W-9s and preparing 1099s, reviewing how workers are classified, checking payroll and withholding, reconciling every account, documenting fixed assets, confirming entity filings, and setting record retention. Real estate, professional service, and retail owners can work through it over four weeks in December, ahead of the December 31 close."
+faq_block: [{"question":"Do I need a W-9 from every vendor?","answer":"Collecting one from every vendor is a helpful habit. A W-9 takes a couple of minutes at the start of a job and is much easier to gather in December than in January. The IRS small business resources explain which payments are reportable, and your CPA can confirm how they apply to you."},{"question":"How do I know whether a worker is an employee or a contractor?","answer":"The IRS looks at behavioral control, financial control, and the overall relationship. States, including Connecticut, may apply their own tests too. If a role is borderline, our team can walk through the facts with you and help you document the approach that fits."},{"question":"Should I reconcile accounts monthly or only at year-end?","answer":"Monthly reconciliation is a great habit because items are easier to trace while they are recent. If some months were skipped, a December catch-up still helps and supports accurate year-end financials and tax returns. Your CPA can review the books once the reconciliations are complete."},{"question":"Is a year-end review helpful if I use a payroll provider?","answer":"Yes. A payroll provider processes the information you give it, so a year-end review of employee details, worker roles, and your books helps everything line up. It is a nice way to confirm your payroll reports and bookkeeping agree before W-2s are filed."},{"question":"Does the checklist apply to professional service providers and retail businesses?","answer":"Yes. Real estate owners, professional service providers, and retail businesses all collect W-9s, review worker roles, check payroll, and reconcile accounts. The vendors and assets differ, such as subcontractors, store fixtures, or rental properties, but the steps are the same."},{"question":"What year-end entity and record items should I check?","answer":"Confirm each entity's Connecticut annual report, registered agent, operating agreement, EIN, and bank account. Then organize records by entity and year. The IRS recordkeeping guidance explains how long to keep different documents, and our team can help you set a simple routine."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Westport, Fairfield County, the tri-state area, and California*
@@ -158,3 +159,24 @@ Yes. A payroll provider processes what you give it. It does not know that an emp
 ## Get your year-end review on the calendar
 
 You do not have to run this audit alone. Abramson & Company has been a CPA-led firm in Westport since 2005. Our team offers bookkeeping, payroll, tax, and advisory services for a fixed monthly fee, and several of us know each client well enough to step in for one another. If you'd like a second set of eyes on your books before December 31, [book a year-end review with our Westport team](/contact) and we'll help you close the year with confidence.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Do I need a W-9 from every vendor?**
+A: Collecting one from every vendor is a helpful habit. A W-9 takes a couple of minutes at the start of a job and is much easier to gather in December than in January. The IRS small business resources explain which payments are reportable, and your CPA can confirm how they apply to you.
+
+**Q: How do I know whether a worker is an employee or a contractor?**
+A: The IRS looks at behavioral control, financial control, and the overall relationship. States, including Connecticut, may apply their own tests too. If a role is borderline, our team can walk through the facts with you and help you document the approach that fits.
+
+**Q: Should I reconcile accounts monthly or only at year-end?**
+A: Monthly reconciliation is a great habit because items are easier to trace while they are recent. If some months were skipped, a December catch-up still helps and supports accurate year-end financials and tax returns. Your CPA can review the books once the reconciliations are complete.
+
+**Q: Is a year-end review helpful if I use a payroll provider?**
+A: Yes. A payroll provider processes the information you give it, so a year-end review of employee details, worker roles, and your books helps everything line up. It is a nice way to confirm your payroll reports and bookkeeping agree before W-2s are filed.
+
+**Q: Does the checklist apply to professional service providers and retail businesses?**
+A: Yes. Real estate owners, professional service providers, and retail businesses all collect W-9s, review worker roles, check payroll, and reconcile accounts. The vendors and assets differ, such as subcontractors, store fixtures, or rental properties, but the steps are the same.
+
+**Q: What year-end entity and record items should I check?**
+A: Confirm each entity's Connecticut annual report, registered agent, operating agreement, EIN, and bank account. Then organize records by entity and year. The IRS recordkeeping guidance explains how long to keep different documents, and our team can help you set a simple routine.
