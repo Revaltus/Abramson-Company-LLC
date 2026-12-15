@@ -85,9 +85,9 @@ Good candidates for internal growth often already handle part of the work in the
 
 ![Small office team learning together during a workplace training session](/content-assets/office-staff-training-session.jpg)
 
-- **Real estate:** An administrative assistant could train toward a transaction coordinator role, or a bookkeeper could build skills in property accounting. See how our CPA team works with [real estate clients](/specialties/real-estate).
-- **Professional service providers:** A junior team member could pursue a certification or specialty course that lets your practice offer a new service to existing clients. See how our CPA team works with [professional service providers](/specialties/professional-service-providers).
-- **Retail:** A sales associate could train for a supervisor or buyer role, helping the store keep its experience in-house. See how our CPA team works with [retail businesses](/specialties/retail).
+- **Real estate:** An administrative assistant could train toward a transaction coordinator role, or a bookkeeper could build skills in property accounting. See how we work with [real estate clients](/specialties/real-estate).
+- **Professional service providers:** A junior team member could pursue a certification or specialty course that lets your practice offer a new service to existing clients. See how we work with [professional service providers](/specialties/professional-service-providers).
+- **Retail:** A sales associate could train for a supervisor or buyer role, helping the store keep its experience in-house. See how we work with [retail businesses](/specialties/retail).
 
 It also helps to talk through growth and compensation together, so the new role and any pay change are clear to everyone before training begins.
 
