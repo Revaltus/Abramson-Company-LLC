@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "categories": [
+    {
+      "id": "c-4aa1ee",
+      "name": "Real Estate",
+      "slug": "real-estate"
+    },
+    {
+      "id": "c-81aba1",
+      "name": "Professional Service Providers",
+      "slug": "professional-service-providers"
+    },
+    {
+      "id": "c-c6beda",
+      "name": "Retail",
+      "slug": "retail"
+    },
+    {
+      "id": "c-198998",
+      "name": "Equine",
+      "slug": "equine"
+    },
+    {
+      "id": "c-af9aee",
+      "name": "Influencers",
+      "slug": "influencers"
+    }
+  ]
+}
