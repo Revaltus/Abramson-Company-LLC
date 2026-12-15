@@ -99,24 +99,6 @@ You do not need a big project. A simple list and a couple of quiet hours will do
 
 Whatever your industry, the same list works with different inputs. Our [real estate accounting](/specialties/real-estate) team and our other specialty teams are happy to help you shape a calendar around your business across Westport and Fairfield County.
 
-## Common Questions
-
-**What is a business compliance calendar?**
-
-It is a single schedule of every tax, payroll, and state filing your business owes in a year, with an owner and an internal buffer date for each. It covers federal returns, Connecticut filings, local property tax, and licenses, so nothing depends on someone remembering.
-
-**When should I build my compliance calendar?**
-
-December. Year-end purchases, retirement plan setup, and entity decisions must happen by December 31, and you can still gather vendor tax IDs before the January 31 information-return deadline. Building it in January means your first deadline arrives before the calendar exists.
-
-**Do real estate LLCs have different deadlines than other small businesses?**
-
-Often, yes. An LLC taxed as a partnership files by March 15, a month before individuals. Connecticut's pass-through entity tax adds its own estimates, and rental owners with contractors or short-term stays pick up 1099 and occupancy tax filings that a typical service business may not have.
-
-**What happens if I miss a deadline?**
-
-Penalties vary by filing. A partnership return costs more than $200 per partner per month, and late payroll deposits run from 2 to 15 percent of the amount due. If you have already missed one, call your CPA quickly, because penalty relief is sometimes available for a first-time miss with a clean history.
-
 If you would like a calendar built for your business, entities, and payroll, [contact our Westport office](/contact). A CPA from our team will walk through your filings with you and set owners and reminder dates before the new year begins.
 
 <!-- block: faq-accordion -->
