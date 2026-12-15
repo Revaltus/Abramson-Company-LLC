@@ -27,7 +27,7 @@ Zero-based budgeting offers a fresh start. Every period begins at zero, and each
 
 ## Why a carry-forward budget can fall short when prices keep rising
 
-A carry-forward budget takes the prior period, adds a small adjustment and calls it a plan. That works when costs move slowly and evenly. When they don't, one across-the-board adjustment is a little off on almost every line.
+A carry-forward budget takes the prior period, adds a small adjustment and uses that as the plan. That works when costs move slowly and evenly. When they don't, one across-the-board adjustment is a little off on almost every line.
 
 It also keeps spending in place by default. A subscription, a marketing channel or a vendor can stay in the budget simply because it was there before. A fresh look is a chance to keep what is working and redirect the rest.
 
@@ -35,14 +35,14 @@ The Federal Reserve [publishes information on monetary policy](https://www.feder
 
 ## How zero-based budgeting works in a real estate business
 
-The method has four steps. None of them is complicated, but all of them take an honest afternoon.
+The method has four steps. The steps are straightforward, and an unhurried afternoon is often enough to work through them.
 
-1. **List every expense from scratch.** Pull twelve months of bank and card activity. Do not start from last year's budget file.
-2. **Attach a purpose to each line.** "Facebook ads" is not a purpose. "Ads that generated two buyer inquiries per listing" is.
+1. **List every expense from scratch.** Pull twelve months of bank and card activity. Consider setting last year's budget file aside for this pass.
+2. **Attach a purpose to each line.** A label like "Facebook ads" can become a clearer purpose, such as "ads meant to bring in buyer inquiries for each listing."
 3. **Price it at today's cost.** Get current quotes for insurance, photography and repairs. Use the renewal notice, not the old invoice.
-4. **Fund in order of priority.** Taxes, debt service and required costs first. Growth spending second. Everything else only if money remains.
+4. **Fund in order of priority.** Many owners start with taxes, debt service and required costs, then growth spending, then everything else as money allows.
 
-The last step is where zero-based budgeting earns its name. Every dollar of expected income gets assigned a job, so income minus assignments equals zero. Nothing floats around unassigned and drifts into spending that nobody chose.
+The last step is where zero-based budgeting earns its name. Every dollar of expected income gets assigned a job, so income minus assignments equals zero. Nothing floats around unassigned and drifts into spending that wasn't a deliberate choice.
 
 Clean, current books make step one much easier. Accurate transaction classification is the raw material here, and it is a big part of what our [outsourced accounting](/what-we-do/outsourced-accounting) team provides.
 
