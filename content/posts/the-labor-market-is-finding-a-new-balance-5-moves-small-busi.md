@@ -30,9 +30,9 @@ Below are the areas worth thinking through for a small business in Westport, Fai
 
 A more balanced market lets you price a role thoughtfully, choose how to structure it, and line up credits and benefits before the first day. Each type of business feels it a little differently:
 
-- **Real estate:** property management and maintenance roles may stay competitive, while agents and referral-based staff follow the transaction cycle.
-- **Professional services:** hiring often follows client workload, so timing a new role to your pipeline matters.
-- **Retail:** staffing tends to move with seasons and foot traffic, which makes flexible hours and seasonal hires part of the plan.
+- **[Real estate](/specialties/real-estate):** property management and maintenance roles may stay competitive, while agents and referral-based staff follow the transaction cycle.
+- **[Professional services](/specialties/professional-service-providers/):** hiring often follows client workload, so timing a new role to your pipeline matters.
+- **[Retail](/specialties/retail/):** staffing tends to move with seasons and foot traffic, which makes flexible hours and seasonal hires part of the plan.
 
 Because of this, one blanket answer to "should I hire, raise, or hold?" rarely fits. Each role deserves its own review.
 
