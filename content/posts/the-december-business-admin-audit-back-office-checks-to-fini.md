@@ -17,6 +17,9 @@ canonical_url: https://www.abramsonco.com/resources/the-december-business-admin-
 schema_markup: "BlogPosting"
 answer_block: "A year-end business admin checklist covers the back-office items that cause January and tax-season problems: collecting W-9s and preparing 1099s, confirming worker classification, reviewing payroll and withholding, reconciling every account, documenting fixed assets, checking entity filings, and setting record retention. Real estate owners should do this property by property over four weeks in December, finishing before the books close on December 31."
 ---
+
+*By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
+
 Most Westport landlords, agents, and property managers spend December asking one question: what can I still deduct? It's a fair question, but the bills that hurt in February rarely come from a missed deduction. They come from a landscaper paid $3,800 with no W-9 on file, a leasing assistant treated as a contractor who works like an employee, or a mortgage account nobody has reconciled since August.
 
 This post is a one-month audit for those back-office gaps. It is written for real estate owners, but the same steps apply to any small business closing its books on December 31. Work through it in order, and you will walk into January with clean records and no scramble.
