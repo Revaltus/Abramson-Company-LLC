@@ -4,7 +4,7 @@ slug: the-year-end-bookkeeping-checklist-that-prevents-costly-fili
 date: 2026-12-14
 content_type: blog
 author: "Ray Abramson, CPA"
-excerpt: "A little attention in December makes tax season smoother. Here is a friendly year-end bookkeeping checklist for small business owners in Westport and Fairfield County, with notes for real estate, professional services, retail, equine, and influencers."
+excerpt: "A little attention in December makes tax season smoother. Here is a friendly year-end bookkeeping checklist for small business owners in Westport and Fairfield County, with notes for real estate, professional services, and retail."
 image: westport-real-estate-owner-year-end-bookkeeping.jpg
 image_alt: "A small business owner reviewing year-end financial records at a desk with a laptop"
 tags: ["year-end bookkeeping", "small business", "tax preparation", "Westport CT"]
@@ -24,7 +24,7 @@ faq_block: [{"question":"When should a small business start its year-end bookkee
 
 Year-end is a great time to give your books a little attention. A tidy December makes tax season smoother and gives you room to make decisions while the year is still open.
 
-This checklist is written for small business owners across Westport and Fairfield County. You are busy running your business, so we have kept it practical, with notes for the industries our team enjoys working with: real estate, professional services, retail, equine, and influencers.
+This checklist is written for small business owners across Westport and Fairfield County. You are busy running your business, so we have kept it practical, with notes for the industries our team enjoys working with: real estate, professional services, and retail.
 
 ## Why December is a great time to tidy your books
 
@@ -104,8 +104,6 @@ Every business is a little different. Here are a few hypothetical examples of wh
 - **Real estate:** Match deposits to closings or rent rolls, and keep each property's records separate.
 - **Professional service providers:** Review client invoices and retainers, and make sure billing and deposits agree.
 - **Retail:** Review sales records, inventory, and point-of-sale reports against your bank deposits.
-- **Equine:** Keep boarding, training, feed, and veterinary expenses organized by horse or by program.
-- **Influencers:** Track brand payments and platform payouts, and separate business spending from personal.
 
 ## The whole checklist on one page
 
