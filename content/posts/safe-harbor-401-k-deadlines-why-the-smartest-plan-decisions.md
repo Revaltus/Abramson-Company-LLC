@@ -1,16 +1,16 @@
 ---
-title: "Safe Harbor 401(k) Deadlines: A Year-End Planning Guide for Small Businesses"
+title: "Safe Harbor 401(k) Deadlines for Small Business Owners: Professional Services, Real Estate, and Retail"
 slug: safe-harbor-401-k-deadlines-why-the-smartest-plan-decisions
 date: 2026-12-15
 content_type: blog
 author: "Ray Abramson, CPA"
-excerpt: "Safe harbor elections and employer contributions have timing windows that can close before year-end. Here is a friendly guide for small businesses, including professional service providers, real estate, and retail."
+excerpt: "Safe harbor elections and employer contributions have timing windows that can close before year-end. Here is a friendly guide for small business owners in professional services, real estate, and retail."
 image: business-owner-reviewing-retirement-plan-with-cpa.jpg
 image_alt: "A small business owner and an accountant reviewing retirement plan documents together at a desk"
 tags: ["401(k) planning", "year-end tax planning", "small business", "professional services", "real estate", "retail"]
 categories: [c-81aba1]
-meta_title: "Safe Harbor 401(k) Deadlines: Small Business Guide"
-meta_description: "Safe harbor 401(k) deadlines can close before year-end. A Westport CPA guide for small businesses in professional services, real estate, and retail."
+meta_title: "Safe Harbor 401(k) Deadlines for Small Business Owners"
+meta_description: "Safe harbor 401(k) deadlines can close before year-end. A Westport CPA guide for small business owners in professional services, real estate, and retail."
 target_keyword: "safe harbor 401(k) deadlines"
 secondary_keywords: ["safe harbor 401(k) notice requirements", "401(k) year-end planning for business owners", "avoid 401(k) nondiscrimination testing failure", "solo and small business 401(k) contribution deadlines", "safe harbor 401(k) deadlines for Real Estate", "401(k) planning for professional service providers", "401(k) planning for retail businesses"]
 canonical_url: https://www.abramsonco.com/resources/safe-harbor-401-k-deadlines-why-the-smartest-plan-decisions
@@ -29,7 +29,7 @@ Whether you run a professional practice, a real estate business, or a retail sho
 
 A 401(k) with employees generally has to pass annual nondiscrimination testing, often called ADP and ACP testing. The tests compare what owners and higher earners contribute with what the rest of the team contributes. When the results are uneven, a plan may need corrections, such as refunds or additional employer contributions.
 
-A safe harbor design is built to simplify that testing in exchange for a required employer contribution. Because the commitment, and sometimes a notice to employees, has to happen within the plan year, fall is when you have the most choices. Planning ahead lets you choose the design that fits your business, rather than reacting to test results later.
+A safe harbor design is built to simplify that testing in exchange for a required employer contribution. Because the commitment, and sometimes a notice to employees, has to happen within the plan year, fall is when you have the most choices. Planning ahead lets you choose the design that fits your business, rather than waiting on test results.
 
 The [IRS 401(k) plan overview](https://www.irs.gov/retirement-plans/plan-sponsor/401k-plan-overview) covers the basics of how these plans work. Below is a general look at the calendar.
 
@@ -55,10 +55,10 @@ The scenarios below are hypothetical illustrations to help you picture the quest
 
 **Real estate.** Picture a property management company or small brokerage where closings tend to cluster late in the year. A few questions often come up:
 
-- Deferrals for an S-corp owner generally run through payroll, not distributions.
+- Owner deferrals for an S-corp generally run through payroll, so payroll timing matters.
 - Licensed agents are often independent contractors, and how they are classified can affect plan coverage.
 - Related entities, such as a brokerage plus a management company, may be treated as one employer for plan purposes.
-- Rental income alone is generally not the kind of compensation a 401(k) is based on.
+- Rental income is treated differently from wages, so it helps to review how your plan defines compensation.
 
 Our [real estate accounting page](/specialties/real-estate) shares more about how we support agents, investors, and property managers.
 
@@ -88,7 +88,7 @@ For a broader seasonal checklist, our posts on the [year-end bookkeeping checkli
 
 ## Let's look at your plan together
 
-If you own a professional practice, a real estate business, or a retail shop in Westport, Fairfield County, or the wider tri-state area, we would be glad to help. A short conversation with our CPA-led team can help you understand your options and what to sign before year-end.
+If you own a professional practice, a real estate business, or a retail shop in Westport, Fairfield County, or the wider tri-state area, we would be glad to help. A short conversation with our CPA-led team can help you understand your options and which decisions are on the table before year-end.
 
 [Schedule a year-end 401(k) review](/contact)
 
