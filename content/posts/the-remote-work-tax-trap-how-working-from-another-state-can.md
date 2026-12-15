@@ -97,7 +97,7 @@ At Abramson & Company, CPA-led payroll, bookkeeping, and tax work sit under one 
 
 The team is also built so that more than one person knows your business. If your usual contact is out when a state notice arrives, someone else already knows your payroll setup and can step in. For firms with a Westport office and a few remote staff, that continuity matters more than most owners expect.
 
-On the tax side, personalized tax strategies mean we look at the actual combination of states involved: what you owe, what credits apply, and how your own residency fits in. We support real estate professionals, professional service providers, and retail businesses across Westport, Fairfield County, the tri-state area, and the Bay Area. See how this fits into our work for [real estate professionals](/specialties/real-estate).
+On the tax side, personalized tax strategies mean we look at the actual combination of states involved: what you owe, what credits apply, and how your own residency fits in. We support real estate professionals, professional service providers, and retail businesses across Westport, Fairfield County, the tri-state area, and the Bay Area.
 
 For federal-level employer guidance, the [IRS Small Business and Self-Employed Tax Center](https://www.irs.gov/businesses/small-businesses-self-employed) is the right starting point for payroll tax basics, though it does not cover state rules.
 
