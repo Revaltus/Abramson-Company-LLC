@@ -16,6 +16,7 @@ secondary_keywords: ["multi-state payroll tax", "remote employee tax nexus", "st
 canonical_url: https://www.abramsonco.com/resources/the-remote-work-tax-trap-how-working-from-another-state-can
 schema_markup: "FAQPage"
 answer_block: "Remote work can create state withholding, unemployment registration, and even business tax nexus wherever an employee physically works. For Westport small businesses in real estate, professional services, and retail, convenience of the employer rules add another layer for team members across the tri-state area. A helpful first step is to list where every employee works and compare it to your state registrations."
+faq_block: [{"question":"Do I have to withhold taxes for another state if my employee works from home there?","answer":"It may be required. Withholding often follows where work is physically performed, and unemployment insurance registration may apply even where there is no state income tax. Rules and thresholds vary by state, so confirm the details for the specific state with a qualified tax professional before deciding."},{"question":"What is the convenience of the employer rule?","answer":"It is a state rule that can treat home workdays as in-state workdays when someone works remotely for personal convenience rather than employer necessity. New York is the best known example. Connecticut applies a reciprocal version, so Westport employers and employees may be affected from either side of the state line."},{"question":"Can one remote employee create tax nexus for my small business?","answer":"Possibly. A team member working in a state can give a business a presence there, which may lead to registration or filing questions. Federal protection under Public Law 86-272 covers only solicitation of orders for tangible goods, so each business should review its own facts."},{"question":"What should I review when an employee moves out of Connecticut?","answer":"Start with the new address and start date in writing. Then review the W-4, state withholding, and unemployment registration in the new state, and confirm that Connecticut withholding is updated. A qualified professional can help you confirm the right steps for your situation."},{"question":"How does remote work affect real estate, professional service, and retail businesses?","answer":"Each specialty sees it differently. Real estate teams may have remote coordinators or agents, professional service providers often have hybrid staff, and retail businesses may have online-store employees. In each case, it helps to match where people work to your state registrations and filings."},{"question":"How can Abramson & Company help with multi-state payroll?","answer":"Our CPA-led team handles payroll, bookkeeping, and tax under one roof, with bundled services for a fixed monthly fee. A secure online platform lets you see records in real time, and more than one team member knows your business well enough to step in when needed."}]
 ---
 
 *By Abramson & Company, LLC, a CPA firm serving clients in Connecticut, the Northeast and nationwide*
@@ -119,3 +120,24 @@ Yes. An employee working in a state can give a business a physical presence ther
 Get the new address and start date in writing, update the W-4 and state withholding the same week, and register for unemployment insurance in the new state if it is required. Then confirm that Connecticut withholding has stopped. Late fixes are possible but cost more than a quick update.
 
 If you have a team member outside Connecticut, or someone is about to move, [schedule a remote work tax review](/contact) and our Westport team will talk through your payroll states, registrations, and residency questions with you.
+
+<!-- block: faq-accordion -->
+## Frequently Asked Questions
+
+**Q: Do I have to withhold taxes for another state if my employee works from home there?**
+A: It may be required. Withholding often follows where work is physically performed, and unemployment insurance registration may apply even where there is no state income tax. Rules and thresholds vary by state, so confirm the details for the specific state with a qualified tax professional before deciding.
+
+**Q: What is the convenience of the employer rule?**
+A: It is a state rule that can treat home workdays as in-state workdays when someone works remotely for personal convenience rather than employer necessity. New York is the best known example. Connecticut applies a reciprocal version, so Westport employers and employees may be affected from either side of the state line.
+
+**Q: Can one remote employee create tax nexus for my small business?**
+A: Possibly. A team member working in a state can give a business a presence there, which may lead to registration or filing questions. Federal protection under Public Law 86-272 covers only solicitation of orders for tangible goods, so each business should review its own facts.
+
+**Q: What should I review when an employee moves out of Connecticut?**
+A: Start with the new address and start date in writing. Then review the W-4, state withholding, and unemployment registration in the new state, and confirm that Connecticut withholding is updated. A qualified professional can help you confirm the right steps for your situation.
+
+**Q: How does remote work affect real estate, professional service, and retail businesses?**
+A: Each specialty sees it differently. Real estate teams may have remote coordinators or agents, professional service providers often have hybrid staff, and retail businesses may have online-store employees. In each case, it helps to match where people work to your state registrations and filings.
+
+**Q: How can Abramson & Company help with multi-state payroll?**
+A: Our CPA-led team handles payroll, bookkeeping, and tax under one roof, with bundled services for a fixed monthly fee. A secure online platform lets you see records in real time, and more than one team member knows your business well enough to step in when needed.
