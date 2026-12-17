@@ -58,7 +58,7 @@ Federal law (Public Law 86-272) protects some out-of-state sellers from income t
 For a Westport small business, the questions to consider look like this:
 
 - **[Real estate](/specialties/real-estate):** a remote leasing coordinator in another state may give a brokerage a presence there.
-- **[Professional services](/specialties/professional-services):** a team member working from another state may lead to a registration question for the practice.
+- **[Professional services](/professional-service-providers):** a team member working from another state may lead to a registration question for the practice.
 - **[Retail](/specialties/retail):** a remote online-store employee may raise new registration and sales tax questions.
 
 None of this means you should avoid hiring talented people wherever they live. It simply helps to plan for registrations and filings before the offer letter goes out.
