@@ -5,7 +5,7 @@ date: 2026-12-15
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "When a team member works from another state, your payroll, withholding, and even your business tax filings can change. Here is what Westport small business owners in real estate, professional services, and retail can review."
-image: remote-employee-home-office-laptop.jpg
+image: remote-work.png
 image_alt: "A remote employee working on a laptop at a home office desk"
 tags: ["Remote work tax", "Multi-state payroll", "Small business", "State tax nexus"]
 categories: [c-81aba1, c-4aa1ee]
@@ -52,8 +52,6 @@ The [AICPA & CIMA state and local tax resources](https://www.aicpa-cima.com/reso
 ## How remote employee tax nexus can reach your business
 
 Payroll is only half of it. An employee working in a state can also create tax nexus for the business: a connection that lets the state require your company to register, file, and sometimes pay income or franchise tax.
-
-![Real estate professionals reviewing contract paperwork at an office desk](/content-assets/real-estate-office-contract-review.jpg)
 
 Federal law (Public Law 86-272) protects some out-of-state sellers from income tax nexus, but only when they solicit orders for tangible goods. It does not cover services. Many real estate, professional service, and retail businesses fall outside that protection, so each situation deserves a closer look.
 
