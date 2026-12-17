@@ -5,8 +5,8 @@ date: 2026-12-15
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "Safe harbor elections and employer contributions have timing windows that can close before year-end. Here is a friendly guide for small business owners in professional services, real estate, and retail."
-image: business-owner-reviewing-retirement-plan-with-cpa.jpg
-image_alt: "A small business owner and an accountant reviewing retirement plan documents together at a desk"
+image: 401k.png
+image_alt: "A senior couple reviews financial and retirement documents in their living room on a laptop."
 tags: ["401(k) planning", "year-end tax planning", "small business", "professional services", "real estate", "retail"]
 categories: [c-81aba1]
 meta_title: "Safe Harbor 401(k) Deadlines for Small Business Owners"
