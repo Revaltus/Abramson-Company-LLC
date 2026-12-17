@@ -89,7 +89,7 @@ Any one of these is a good reason to talk it through. Tax situations are persona
 
 ## How our team supports individual taxpayers
 
-Abramson & Company has served Westport and Fairfield County since 2005. We know property owners, independent professionals, and individuals with more complex returns well. Our [Tax Plus](/what-we-do/personal-income-tax) service covers personal tax preparation, deduction analysis, year-round support, and one tax projection.
+Abramson & Company has served Westport and Fairfield County since 2005. We know property owners, independent professionals, and individuals with more complex returns well. Our [Tax Plus](/tax-plus) service covers personal tax preparation, deduction analysis, year-round support, and one tax projection.
 
 You can share documents on our secure online platform and review them with a CPA in real time. Several team members know each client well enough to step in for one another, so your questions get answered. Audit Protection covers IRS notice handling and state and federal representation. If you prefer everything in one place, bookkeeping, payroll, tax, and advisory can be bundled for a fixed monthly fee.
 
