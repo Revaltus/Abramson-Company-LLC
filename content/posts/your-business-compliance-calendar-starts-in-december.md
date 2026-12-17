@@ -5,8 +5,8 @@ date: 2026-12-14
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "December is a calm, helpful time to plan ahead. Here is a friendly small business compliance calendar for Westport and Fairfield County owners, with an owner and a reminder date for every deadline."
-image: westport-real-estate-owner-compliance-calendar.jpg
-image_alt: "Small business owner marking tax and filing deadlines on a wall calendar at a desk"
+image: small-busines-compliance-calendar.png
+image_alt: "Small business owners review year-end financial data on a desktop computer."
 tags: ["compliance calendar", "small business", "payroll deadlines", "year-end planning"]
 categories: [c-4aa1ee]
 meta_title: "Small Business Compliance Calendar | Westport CT CPA"
@@ -86,8 +86,6 @@ The official date is the last possible day. A reminder date a bit earlier gives 
 ## A December checklist you can finish in an afternoon
 
 You do not need a big project. A simple list and a couple of quiet hours will do.
-
-![Landlord reviewing rental property paperwork and filings at a desk](/content-assets/landlord-reviewing-rental-paperwork.jpg)
 
 1. **Pull last year's filings.** Every return, every notice, every state letter. This shows you which deadlines are specific to your business.
 2. **List every entity.** Each LLC, S corporation, or sole proprietorship has its own federal, Connecticut, and Secretary of State obligations. A business with three entities, for example, would have three sets.
