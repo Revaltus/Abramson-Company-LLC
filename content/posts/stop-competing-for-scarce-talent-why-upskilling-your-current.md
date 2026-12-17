@@ -5,8 +5,8 @@ date: 2026-12-15
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "Hiring in a tight labor market takes time and money. Our Westport CPA team explains how training the people you already have, including Section 127 educational assistance, can be a smart option for real estate, professional service, and retail businesses."
-image: property-manager-reviewing-lease-documents.jpg
-image_alt: "Property manager reviewing lease documents at a desk in a small real estate office"
+image: labor-shortage.png
+image_alt: "A hiring manager meets with potential new employees at a job fair."
 tags: ["Upskilling", "Employee training tax deductions", "Real estate", "Professional services", "Retail", "Section 127"]
 categories: [c-4aa1ee, c-81aba1]
 meta_title: "Upskilling Employees for Small Business | Westport CPA"
@@ -83,8 +83,6 @@ State and local workforce programs may offer more. The Connecticut Department of
 ## Where upskilling can fit in your business
 
 Good candidates for internal growth often already handle part of the work in the role you need to fill. Here are a few hypothetical pairings across the industries we serve:
-
-![Small office team learning together during a workplace training session](/content-assets/office-staff-training-session.jpg)
 
 - **Real estate:** An administrative assistant could train toward a transaction coordinator role, or a bookkeeper could build skills in property accounting. See how we work with [real estate clients](/specialties/real-estate).
 - **Professional service providers:** A junior team member could pursue a certification or specialty course that lets your practice offer a new service to existing clients. See how we work with [professional service providers](/specialties/professional-service-providers).
