@@ -5,8 +5,8 @@ date: 2026-12-15
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "Tax software checks the answers you give it. For individuals with rental property, freelance income, or stock options, the most helpful questions are the ones nobody prompts you to ask."
-image: westport-real-estate-owner-reviewing-tax-return.jpg
-image_alt: "Property owner reviewing tax documents and a laptop at a kitchen table"
+image: diy-tax-filing-mistakes.png
+image_alt: "Man seemingly stressed while reviewing tax documents on his laptop at his kitchen table."
 tags: ["DIY tax filing", "individual taxes", "Westport CPA", "tax planning"]
 categories: [c-4aa1ee, c-81aba1]
 meta_title: "DIY Tax Filing Mistakes for Individual Taxpayers"
@@ -34,8 +34,6 @@ A return with rental, freelance, or investment income is different because the i
 ## Rental property: depreciation, repairs, and passive losses
 
 For individuals who own rental property, the biggest questions are often ones the software does not raise on its own. Depreciation is a good example. Land and buildings are treated differently, and the software generally asks about depreciation only if you tell it you have a depreciable asset.
-
-![House keys resting on closing documents for a rental property purchase](/content-assets/rental-property-closing-documents-keys.jpg)
 
 Here are the rental property questions worth a second look:
 

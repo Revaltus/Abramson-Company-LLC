@@ -5,7 +5,7 @@ date: 2026-12-14
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "Private equity, private credit, and real estate funds are drawing more small business owners. Our Westport CPA team explains K-1 timing, UBTI, liquidity, and estimated tax questions to explore before you commit."
-image: westport-investor-reviewing-private-fund-documents.jpg
+image: private-markets-investing.png
 image_alt: "An investor reviewing fund documents and tax paperwork at a desk"
 tags: ["Investing", "Tax planning", "Real estate", "K-1 reporting"]
 categories: [c-81aba1]
@@ -63,8 +63,6 @@ Our [personal tax planning work](/what-we-do/tax-plus) includes a tax projection
 ## What this means for Westport real estate investors
 
 Real estate professionals in Fairfield County often see these opportunities first, since they know property well. The tax rules for a fund can differ from those on deals you own directly.
-
-![A real estate investor reviewing property plans and investment paperwork](/content-assets/real-estate-investor-reviewing-property-plans.jpg)
 
 **Passive loss rules may apply.** If you invest as a limited partner in a syndicated apartment deal, depreciation may produce a paper loss on your K-1. That loss is generally passive, which means it may offset passive income but not your commission income. Unused losses typically carry forward. Real estate professional status can change the picture, and the IRS outlines the tests in [Publication 925](https://www.irs.gov/publications/p925), so it is worth reviewing together.
 

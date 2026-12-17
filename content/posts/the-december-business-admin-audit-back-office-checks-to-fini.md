@@ -5,8 +5,8 @@ date: 2026-12-15
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "W-9s, worker roles, payroll setups, and account reconciliations are easy to tidy in December. Here is a friendly four-week audit for small business owners in real estate, professional services, and retail."
-image: westport-landlord-reviewing-year-end-records.jpg
-image_alt: "A small business owner reviewing year-end paperwork and a laptop at a desk"
+image: december-busines-audit.png
+image_alt: "A small business owner reviewing year-end financials on a desktop computer."
 tags: ["year-end checklist", "1099 and payroll", "real estate", "professional services", "retail", "Westport CPA"]
 categories: [c-4aa1ee, c-81aba1]
 meta_title: "Year-End Business Admin Checklist for Small Businesses"
@@ -80,8 +80,6 @@ Then compare your payroll reports to your quarterly Form 941 filings and to the 
 
 A bank reconciliation is a simple check: does the balance in your books match the balance the bank reports? The most useful version goes a little further.
 
-![Bank statements and a calculator on a desk during account reconciliation](/content-assets/reconciling-bank-statements-calculator.jpg)
-
 Reconcile each of these through December 31:
 
 - Every operating bank account, one per entity or property if you keep them separate
@@ -95,8 +93,6 @@ It's common for a business expense to be paid from a personal card and reimburse
 ## Repairs, improvements, and fixed assets
 
 December is also when many owners decide what gets expensed and what gets depreciated, whether it's a building repair, retail fixtures, or office equipment. The difference between a repair and an improvement is a documentation question as much as a tax one.
-
-![A contractor replacing shingles on a residential roof](/content-assets/contractor-replacing-roof-on-house.jpg)
 
 A small replacement and a major project are treated differently. The IRS describes options such as the de minimis safe harbor in its [tangible property regulations guidance](https://www.irs.gov/businesses/small-businesses-self-employed/tangible-property-final-regulations), and your CPA can help you decide what fits your business.
 

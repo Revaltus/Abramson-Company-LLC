@@ -5,8 +5,8 @@ date: 2026-12-14
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "When costs shift unevenly, a fresh start can serve your budget better than last year's numbers. See how Westport small businesses in real estate, retail and professional services can rebuild from zero."
-image: westport-real-estate-agent-budget-planning.jpg
-image_alt: "Real estate professional reviewing a budget and expenses at a desk with a laptop and calculator"
+image: zero-based-budgeting.png
+image_alt: "A team of real estate professionals have a budget meeting in a modern office."
 tags: ["Budgeting", "Cash flow", "Real estate", "Tax planning"]
 categories: [c-4aa1ee, c-81aba1]
 meta_title: "Zero-Based Budgeting for Small Businesses in Westport, CT"
@@ -57,8 +57,6 @@ It is also worth reviewing recurring charges line by line. We wrote about how to
 ## Rebuilding a rental property budget from zero
 
 Investors and small landlords often feel rising prices differently. Their costs can be lumpy: a boiler replacement, a roof, a property tax bill, an insurance renewal. A carry-forward budget tends to smooth those into one general "repairs" line, which can make a big expense feel like a surprise.
-
-![Landlord reviewing repair invoices and paperwork for a rental property](/content-assets/landlord-reviewing-rental-repair-invoices.jpg)
 
 A zero-based approach treats each property as its own small business. For a hypothetical two-family rental, start with the fixed items at current prices: property taxes, insurance, debt service and any utilities you cover. Then consider building a repair and capital reserve around the age of the roof, furnace and other major systems, rather than last year's invoices.
 
