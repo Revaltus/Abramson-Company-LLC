@@ -5,7 +5,7 @@ date: 2026-12-14
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "As hiring and wage pressure cool, small business owners in real estate, professional services, and retail have room to plan payroll, explore hiring credits, and think through retention benefits. Here is how our team approaches each decision."
-image: westport-real-estate-team-payroll-planning.jpg
+image: small-business-owners-guide-to-hiring.png
 image_alt: "Small real estate office team meeting around a table to discuss hiring and payroll plans"
 tags: ["Payroll", "Hiring", "Real Estate", "Professional Services", "Retail", "Tax Planning"]
 categories: [c-4aa1ee, c-81aba1]
@@ -39,8 +39,6 @@ Because of this, one blanket answer to "should I hire, raise, or hold?" rarely f
 ## Build the payroll budget before the offer letter
 
 The salary on the offer letter is only part of the cost of a hire. A fully loaded budget usually includes:
-
-![Property manager reviewing payroll figures with a calculator at a desk](/content-assets/property-manager-reviewing-payroll-budget.jpg)
 
 - Base wages
 - Employer Social Security and Medicare taxes
