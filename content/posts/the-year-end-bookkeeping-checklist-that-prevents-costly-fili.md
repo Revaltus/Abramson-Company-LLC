@@ -5,7 +5,7 @@ date: 2026-12-14
 content_type: blog
 author: "Ray Abramson, CPA"
 excerpt: "A little attention in December makes tax season smoother. Here is a friendly year-end bookkeeping checklist for small business owners in Westport and Fairfield County, with notes for real estate, professional services, and retail."
-image: westport-real-estate-owner-year-end-bookkeeping.jpg
+image: year-end-bookkeeping-checklist.png
 image_alt: "A small business owner reviewing year-end financial records at a desk with a laptop"
 tags: ["year-end bookkeeping", "small business", "tax preparation", "Westport CT"]
 categories: [c-81aba1, c-4aa1ee]
@@ -49,8 +49,6 @@ For example, imagine a business that deposits income into one account and pays e
 ## Review how your larger expenses are categorized
 
 Categorizing transactions is a common place for questions to come up, because the tax treatment of different types of spending can vary. Your CPA can help you decide how each item should be handled.
-
-![A contractor renovating a kitchen, the kind of larger project worth reviewing with your CPA at year-end](/content-assets/contractor-renovating-rental-property-kitchen.jpg)
 
 In December, it helps to scan your larger expenses and ask a few questions:
 
