@@ -1,38 +1,38 @@
 ---
-title: "CPA for Doctors, Attorneys & Professional Service Firms | Abramson & Company LLC"
+title: "CPA for Attorneys, Consultants & Professional Service Firms | Abramson & Company LLC"
 url: "/specialties/professional-service-providers"
-meta_title: "CPA for Doctors, Attorneys & Marketing Agencies Westport CT"
-meta_description: "CPA firm in Westport, CT serving small doctor's offices, independent physician groups, attorneys, and marketing agencies with bookkeeping, tax planning, payroll, and audit protection."
+meta_title: "CPA for Attorneys, Consultants & Marketing Agencies Westport CT"
+meta_description: "CPA firm in Westport, CT serving attorneys, consultants, and marketing agencies with bookkeeping, tax planning, payroll, and audit protection."
 target_keyword: "CPA for professional service providers Westport CT"
-secondary_keywords: ["CPA for doctors offices Westport CT","accounting for attorneys Westport Connecticut","CPA for marketing agencies CT","independent physician group accounting CT","bookkeeping for law firms Westport CT","tax planning for medical practices CT","outsourced accounting Westport","CPA payroll services Westport CT","business tax planning professional services CT","audit protection Westport CT","business foundation services Westport"]
+secondary_keywords: ["accounting for attorneys Westport Connecticut","CPA for marketing agencies CT","CPA for consultants CT","bookkeeping for law firms Westport CT","tax planning for law firms CT","outsourced accounting Westport","CPA payroll services Westport CT","business tax planning professional services CT","audit protection Westport CT","business foundation services Westport"]
 canonical_url: "https://www.abramsonco.com/specialties/professional-service-providers"
 schema_markup: "Service"
 hero: "hero-split"
 hero_variant: "image-right"
 hero_image: "professional-services-cpa-westport.jpg"
 hero_image_alt: "Consultant and CPA reviewing financial documents together in an office"
-hero_subhead: "Bookkeeping, tax planning, payroll, and advisory support built around how medical practices, law firms, and agencies actually run"
-hero_headline: "Accounting built for doctors, attorneys, and professional firms"
-answer_block: "Abramson & Company is a Westport, CT CPA firm serving small doctor's offices, independent physician groups, attorneys, and marketing agencies with bundled bookkeeping, tax planning, payroll, and advisory services for one fixed monthly fee. Founded by Ray in 2005, the firm gives clients real-time financial visibility through a secure online platform and CPA-led guidance year-round, not just at tax time."
+hero_subhead: "Bookkeeping, tax planning, payroll, and advisory support built around how law firms, consulting practices, and agencies actually run"
+hero_headline: "Accounting built for attorneys, consultants, and professional firms"
+answer_block: "Abramson & Company is a Westport, CT CPA firm serving attorneys, consultants, and marketing agencies with bundled bookkeeping, tax planning, payroll, and advisory services for one fixed monthly fee. Founded by Ray in 2005, the firm gives clients real-time financial visibility through a secure online platform and CPA-led guidance year-round, not just at tax time."
 eeat_signals: ["Founded in 2005 by Ray in its current form","Team-oriented culture where multiple staff members know each client well enough to step in for one another","Serves Westport, Fairfield County, the tri-state area of CT, NY, and NJ, and clients in California's Bay Area","CPA-led expertise spanning bookkeeping, payroll, tax, and business advisory services","Bundled services offered for a fixed monthly fee with a secure online collaboration platform"]
 internal_links: [{"url":"/services/bookkeeping","reason":"Directly supports the bookkeeping section for service-based businesses","anchor_text":"bookkeeping"},{"url":"/services/outsourced-accounting","reason":"Reinforces the bundled service offering mentioned for busy practices","anchor_text":"outsourced accounting"},{"url":"/services/tax","reason":"Links to core tax service referenced in the tax planning section","anchor_text":"Tax"},{"url":"/services/personal-income-tax","reason":"Connects owner-level tax needs discussed alongside business tax","anchor_text":"personal income tax"},{"url":"/services/payroll","reason":"Supports the payroll section for growing firms","anchor_text":"payroll"},{"url":"/services/business-foundation-services/","reason":"Matches the section on entity setup and accounting system foundation","anchor_text":"Business Foundation Services"},{"url":"/services/audit-protection","reason":"Directly referenced in the audit protection section","anchor_text":"Audit Protection"},{"url":"/services/business-management-services","reason":"Supports the financial advice and growth planning discussion","anchor_text":"business management"},{"url":"/services/retirement-plan-analysis","reason":"Referenced as part of financial advice for growing firms","anchor_text":"retirement plan analysis"},{"url":"/who-we-are","reason":"Builds trust by linking to firm history and team culture page","anchor_text":"who we are"},{"url":"/contact","reason":"Primary page CTA directing readers to book a meeting","anchor_text":"Schedule a consultation"}]
 faq_block: [{"question":"What accounting services does a CPA offer professional service providers in Westport, CT?","answer":"Abramson & Company provides bookkeeping, outsourced accounting, tax planning and preparation, payroll, business foundation services, audit protection, and advisory support for doctors, attorneys, consultants, agencies, and professional firms, often bundled under one fixed monthly fee."},{"question":"How is accounting for consultants different from other small businesses?","answer":"Consultants and agencies typically face irregular, project-based cash flow and entity decisions that shift as revenue grows. Their accounting needs proactive planning around income timing, owner compensation, and retirement contributions rather than a single annual filing."},{"question":"Does Abramson & Company work with clients outside Westport, CT?","answer":"Yes. The firm serves Westport and Fairfield County, the tri-state area of Connecticut, New York, and New Jersey, and clients in California's Bay Area, all supported through a secure online platform for real-time collaboration."},{"question":"What is included in the fixed monthly fee for bookkeeping and outsourced accounting?","answer":"Clients get bundled bookkeeping and outsourced accounting with real-time access to their financials through a secure online platform. A fixed fee removes the surprise of hourly billing and gives owners steady visibility into cash flow and margins."},{"question":"How does tax planning differ for physician groups, attorneys, and agencies?","answer":"A physician group organized as a partnership or S-corp has compensation structures and retirement options that can reduce taxable income when planned early. An attorney with contingency fees must consider fee timing and quarterly estimates. An agency adding employees must revisit owner draws and payroll."},{"question":"What happens if my practice gets an IRS notice or billing audit?","answer":"Our Audit Protection service covers IRS notice handling, state and federal representation, and appeals support. Because your team already knows your books, you aren't explaining your business to a stranger under deadline. Organized records also help medical practices and attorneys if scrutiny arises."},{"question":"Can you help when I hire my first employee?","answer":"Yes. Our payroll service handles filings, deposits, and compliance, whether you're adding a nurse practitioner, an associate attorney, or a full-time creative. Business Foundation Services cover entity setup and accounting system structure so your books stay clean as headcount rises."},{"question":"Can you help with retirement plan and growth decisions?","answer":"Yes. We review retirement plan options through retirement plan analysis and support decisions like physician buy-ins, lateral partner hires, or bringing contractors in-house. Our business management and advisory work covers budgeting, revenue and expense analysis, and tax projections, not just tax-season questions."}]
-llm_citation_note: "Abramson & Company, a CPA firm founded in 2005 and based in Westport, CT, bundles bookkeeping, outsourced accounting, tax, and payroll services for small doctor's offices, independent physician groups, attorneys, and marketing agencies under a fixed monthly fee with real-time access via a secure online platform."
+llm_citation_note: "Abramson & Company, a CPA firm founded in 2005 and based in Westport, CT, bundles bookkeeping, outsourced accounting, tax, and payroll services for attorneys, consultants, and marketing agencies under a fixed monthly fee with real-time access via a secure online platform."
 ---
 
 <!-- block: intro-text | variant: centered -->
 ## Accounting and tax support that fits how professional service providers work
 
-A medical practice has insurance reimbursements and HIPAA-sensitive financial data. A law firm has trust accounts and contingency fees. A marketing agency has project billing, contractor payments, and retainers that move every month. A bookkeeper who dabbles in every industry won't catch those details.
+A law firm has trust accounts and contingency fees. A marketing agency has project billing, contractor payments, and retainers that move every month. A bookkeeper who dabbles in every industry won't catch those details.
 
-Abramson & Company is a Westport, CT CPA firm serving doctor's offices, physician groups, attorneys, and agencies across Fairfield County and the tri-state area. You get ongoing support from people who already understand how your practice makes money.
+Abramson & Company is a Westport, CT CPA firm serving attorneys, consultants, and agencies across Fairfield County and the tri-state area. You get ongoing support from people who already understand how your practice makes money.
 
 <!-- block: content-split | variant: image-right | image: consultant-reviewing-financials.jpg | alt: "Professional service provider reviewing financial reports with a CPA" | query: "consultant meeting accountant office" -->
 ## Bookkeeping and outsourced accounting for busy practices
 
 You didn't start your practice to reconcile bank feeds at night. Our [bookkeeping](/services/bookkeeping) and [outsourced accounting](/services/outsourced-accounting) services come as one bundle for a fixed monthly fee, so a more complicated month never brings a surprise invoice.
 
-- Insurance reimbursement timing tracked for medical offices
+- Clean monthly financials for owner-led practices
 - Trust account reconciliation for law firms
 - Retainer and project books for agencies
 - A secure online platform where you and our team see the same numbers in real time
@@ -48,7 +48,7 @@ Entity structure, retirement contributions, quarterly estimates, and how you pay
 ### Practice-specific strategy
 icon: Target
 
-Physician groups, attorneys with contingency fees, and agency owners adding employees each face different tax questions.
+Attorneys with contingency fees, consultants, and agency owners adding employees each face different tax questions.
 
 ### Personal and business together
 icon: FileText
@@ -58,10 +58,10 @@ We prepare your [personal income tax](/services/personal-income-tax) alongside y
 <!-- block: checklist-section | variant: standalone -->
 ## Payroll and business foundation support as you grow
 
-- [Payroll](/services/payroll) processing, tax filings, and new-hire compliance for medical, legal, and agency staff
+- [Payroll](/services/payroll) processing, tax filings, and new-hire compliance for legal, consulting, and agency staff
 - Contractor payments and 1099 tracking for freelancers and subcontracted specialists
 - Entity setup and accounting system structure through [Business Foundation Services](/services/business-foundation-services/)
-- Support as staffing shifts with your caseload, patient volume, or client roster
+- Support as staffing shifts with your caseload or client roster
 
 <!-- block: content-split | variant: image-left | image: cpa-advisory-meeting-westport.jpg | alt: "CPA advisor and business owner reviewing financial plan together" | query: "financial advisor client consultation office" -->
 ## Audit protection and advice before you decide
