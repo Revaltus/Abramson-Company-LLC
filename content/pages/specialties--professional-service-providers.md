@@ -23,14 +23,14 @@ llm_citation_note: "Abramson & Company, a CPA firm founded in 2005 and based in 
 <!-- block: intro-text | variant: centered -->
 ## Accounting and tax support that fits how professional service providers work
 
-A law firm has trust accounts and contingency fees. A marketing agency has project billing, contractor payments, and retainers that move every month. A bookkeeper who dabbles in every industry won't catch those details.
+A law firm has trust accounts and contingency fees. A marketing agency has project billing, contractor payments, and retainers that move every month. We understand those details and set up your books to fit them.
 
 Abramson & Company is a Westport, CT CPA firm serving attorneys, consultants, and agencies across Fairfield County and the tri-state area. You get ongoing support from people who already understand how your practice makes money.
 
 <!-- block: content-split | variant: image-right | image: consultant-reviewing-financials.jpg | alt: "Professional service provider reviewing financial reports with a CPA" | query: "consultant meeting accountant office" -->
 ## Bookkeeping and outsourced accounting for busy practices
 
-You didn't start your practice to reconcile bank feeds at night. Our [bookkeeping](/services/bookkeeping) and [outsourced accounting](/services/outsourced-accounting) services come as one bundle for a fixed monthly fee, so a more complicated month never brings a surprise invoice.
+You started your practice to do the work you love, and we're glad to handle the bank feeds. Our [bookkeeping](/services/bookkeeping) and [outsourced accounting](/services/outsourced-accounting) services come as one bundle for a fixed monthly fee, so your costs stay predictable, even in a busy month.
 
 - Clean monthly financials for owner-led practices
 - Trust account reconciliation for law firms
@@ -66,7 +66,7 @@ We prepare your [personal income tax](/services/personal-income-tax) alongside y
 <!-- block: content-split | variant: image-left | image: cpa-advisory-meeting-westport.jpg | alt: "CPA advisor and business owner reviewing financial plan together" | query: "financial advisor client consultation office" -->
 ## Audit protection and advice before you decide
 
-An IRS notice is stressful for any practice. Our [Audit Protection](/services/audit-protection) service gives you a direct line to someone who already knows your books.
+If an IRS notice ever arrives, you'll have support. Our [Audit Protection](/services/audit-protection) service gives you a direct line to someone who already knows your books.
 
 We also work with you on [business management](/services/business-management-services) and [retirement plan analysis](/services/retirement-plan-analysis) questions as they come up, not just at tax time.
 
