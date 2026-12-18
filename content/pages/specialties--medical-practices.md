@@ -21,19 +21,19 @@ llm_citation_note: "Abramson & Company, a Westport, CT CPA firm founded in 2005,
 <!-- block: content-split | variant: image-right | image: medical-practice-finances.jpg | alt: "Accountant reviewing financial reports with a physician in a bright medical office" | query: "accountant meeting physician medical office" -->
 ## Accounting that understands your practice
 
-You became a physician or therapist to care for patients. Not to chase invoices, rerun payroll, or wonder what your tax bill will be in April.
+You built your practice to care for patients. We take care of the books, payroll, and tax planning, so you can focus on the work you love and feel confident about your numbers.
 
-Abramson & Company is a Westport, Connecticut CPA firm that has supported business owners since 2005. We provide accounting services for medical practices, from physician offices to speech and occupational therapy clinics, across Fairfield County and the tri-state area. You get a CPA-led team that treats you like a neighbor and explains things in plain English. Several people here know your practice well enough to step in for one another, so you never start over with a stranger.
+Abramson & Company is a Westport, Connecticut CPA firm that has supported business owners since 2005. We provide accounting services for medical practices, from physician offices to speech and occupational therapy clinics, across Fairfield County and the tri-state area. You get a CPA-led team that treats you like a neighbor and explains things in plain English. Several people here know your practice well enough to step in for one another, so you always hear from a familiar face.
 
 <!-- block: service-cards | variant: 3-col -->
 ## Bookkeeping, payroll, tax and advisory under one roof
 
-Most practices juggle a bookkeeper, a payroll company, and a tax preparer who rarely talk to each other. Here, one CPA-led team handles all of it, so your numbers agree and your questions have one place to go.
+Bringing everything together makes your practice easier to manage. Here, one CPA-led team handles it all, so your numbers line up and your questions have one friendly place to go.
 
 ### Bookkeeping
 icon: Receipt
 
-Transactions classified, expenses tracked, bills paid, and invoices sent, then rolled into reports you can actually read. Your books stay current, so decisions never wait on a cleanup.
+Transactions classified, expenses tracked, bills paid, and invoices sent, then rolled into reports you can actually read. Your books stay current, so you can make decisions with up-to-date information.
 
 ### Payroll
 icon: Users
@@ -51,9 +51,9 @@ icon: ChartLine
 Monthly financial statements and budget reports, plus tax planning and business consulting. Useful when you're weighing a new hire, a second location, or a partner buy-in.
 
 <!-- block: checklist-section | variant: standalone -->
-## One fixed monthly fee, no surprises
+## One fixed monthly fee you can plan around
 
-Your services can be bundled into a single fixed monthly fee. You know the cost before the month starts, and a quick question never turns into a surprise line item.
+Your services can be bundled into a single fixed monthly fee. You know the cost before the month starts, and a quick question is always welcome.
 
 - **Budget with confidence.** The same predictable amount every month, so accounting stops being a variable.
 - **Ask freely.** A call about a new hire or an odd bill is part of the relationship, not a billable event.
@@ -63,7 +63,7 @@ Your services can be bundled into a single fixed monthly fee. You know the cost 
 <!-- block: content-split | variant: image-left | image: tax-planning-session.jpg | alt: "CPA and practice owner discussing tax planning documents at a desk" | query: "CPA tax planning client meeting" -->
 ## Tax strategies built around your practice
 
-A generic return treats a physician group, a solo therapist, and a retail owner the same way. Yours shouldn't be. Your strategy starts with how the practice is structured, how income reaches you, and where you want the practice to go.
+Every practice is different, and your tax strategy should reflect that. Yours starts with how the practice is structured, how income reaches you, and where you want the practice to go.
 
 That can mean a deduction analysis, a tax projection (Tax Plus includes one), a check on whether your entity type still fits, or a retirement plan review through our [Business Foundation Services](/what-we-do/business-foundation-services). Guidance runs year-round, so choices about equipment, staffing, or a second office are made with the tax impact already modeled.
 
@@ -75,7 +75,7 @@ Your schedule is set by patients, not office hours. Our secure online platform l
 - Upload documents from the office or from home.
 - See current financial information without waiting for the next monthly call.
 - Ask a question and hear back from someone who already knows your file.
-- Keep sensitive practice and payroll data in a protected portal instead of scattered email attachments.
+- Keep sensitive practice and payroll data together in one protected portal.
 
 <!-- block: cta-banner | variant: image-bg | image: practice-team-consultation.jpg | query: "medical practice owner consultation office" -->
 ## Spend less time on paperwork and more with patients
