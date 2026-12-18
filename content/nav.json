@@ -37,6 +37,10 @@
         {
           "label": "Retail",
           "url": "/specialties/retail"
+        },
+        {
+          "label": "Medical Practices",
+          "url": "/specialties/medical-practices"
         }
       ]
     },
