@@ -33,7 +33,7 @@ Clients come to Abramson & Company because they want someone to call when a deci
 <!-- block: service-cards | variant: 3-col -->
 ## Accounting, tax, payroll, and advisory services under one roof
 
-Whether you're closing real estate deals, billing clients for professional services, managing a production schedule, or running a retail floor, you shouldn't have to juggle three separate vendors just to stay on top of your books. Abramson & Company bundles the services small businesses actually need into one fixed monthly fee, so you always know what you're paying and who to call. No surprise invoices at tax time, and no re-explaining your business to a new provider every January.
+Whether you're closing real estate deals, billing clients for professional services, seeing patients as a doctor or therapist, managing a production schedule, or running a retail floor, you shouldn't have to juggle three separate vendors just to stay on top of your books. Abramson & Company bundles the services small businesses actually need into one fixed monthly fee, so you always know what you're paying and who to call. No surprise invoices at tax time, and no re-explaining your business to a new provider every January.
 
 ### Outsourced Accounting
 icon: FileText
