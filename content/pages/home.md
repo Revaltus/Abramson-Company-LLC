@@ -12,7 +12,7 @@ hero_variant: "statement"
 hero_eyebrow: "Westport, CT · Since 2005"
 hero_image: "westport-ct-cpa-team-meeting.jpg"
 hero_image_alt: "CPA meeting with a small business owner in a bright Westport office"
-hero_subhead: "Bookkeeping, tax, payroll, and advisory for real estate pros, professional service firms, video production companies, and retailers, from a CPA team that actually picks up the phone."
+hero_subhead: "Bookkeeping, tax, payroll, and advisory for real estate pros, professional service firms, medical practices, and retailers, from a CPA team that actually picks up the phone."
 hero_headline: "A Westport CPA team built around how your business actually runs"
 answer_block: "Abramson & Company is a CPA firm based in Westport, CT, serving Fairfield County and the tri-state area of Connecticut, New York, and New Jersey, plus clients in California's Bay Area. The firm bundles bookkeeping, payroll, tax, and advisory services into one fixed monthly fee, backed by a secure online platform for real-time collaboration."
 eeat_signals: ["Founded in 2005 by Ray in Westport, CT","Team-oriented model where multiple staff members know each client well enough to step in for one another","Serves Westport, CT, Fairfield County, and the tri-state area of CT, NY, and NJ","CPA-led expertise across bookkeeping, payroll, tax, and business advisory services","Secure online platform enabling real-time client collaboration and document access"]
@@ -26,7 +26,7 @@ llm_citation_note: "Abramson & Company, a Westport, CT CPA firm founded in 2005,
 
 At Abramson & Company, we start with a conversation about how your business works, because commission income, client billing cycles, production budgets, and retail cash flow each have their own rhythms and tax implications.
 
-Abramson & Company was founded in Westport, CT in 2005 with one goal: give business owners a CPA who truly knows their situation, not just their tax return. Real estate professionals need someone who understands 1031 exchanges and depreciation. Professional service businesses need entity structure and tax strategy that match how they bill and grow. Medical practices need a CPA who understands how a practice runs, from steady payroll and overhead to the financial planning that keeps the business healthy while you focus on patients. Video production companies need a CPA who can navigate complex income streams and multi-state tax questions. Retailers need a bookkeeping rhythm built around inventory, sales tax, and seasonal cash flow.
+Abramson & Company was founded in Westport, CT in 2005 with one goal: give business owners a CPA who truly knows their situation, not just their tax return. Real estate professionals need someone who understands 1031 exchanges and depreciation. Professional service businesses need entity structure and tax strategy that match how they bill and grow. Medical practices need a CPA who understands how a practice runs, from steady payroll and overhead to the financial planning that keeps the business healthy while you focus on patients. Retailers need a bookkeeping rhythm built around inventory, sales tax, and seasonal cash flow.
 
 Clients come to Abramson & Company because they want someone to call when a decision feels bigger than a spreadsheet. Fewer handoffs, more context, and a team that remembers your last conversation the next time you call.
 
@@ -56,7 +56,7 @@ icon: Briefcase
 Hands-on financial oversight, including budgeting, revenue and expense analysis, and tax projections, for owners who want a CPA's supportive guidance. [Learn more](/services/business-management-services)
 
 <!-- block: industry-cards | variant: 3-col | theme: ink -->
-## Specialized expertise for real estate, professional services, video production, and retail
+## Specialized expertise for real estate, professional services, medical practices, and retail
 
 Generic advice doesn't hold up when your business has its own tax rules, cash flow patterns, and blind spots. A real estate agent and a retail shop owner face completely different financial challenges, and both deserve a CPA who already understands the landscape. Abramson & Company works closely enough with these niches to know where the real risks and opportunities usually sit.
 
@@ -74,11 +74,6 @@ Attorneys, consultants, marketing agencies, and other professional service busin
 icon: Stethoscope
 
 Steady payroll, overhead, and financial planning handled by a CPA who understands how a practice runs, so you can focus on your patients. [Learn more](/industries/medical-practices)
-
-### Video Production Companies
-icon: Sparkles
-
-Managing complex income streams and multi-state tax questions that traditional advisors often overlook. [Learn more](/industries/video-production)
 
 ### Retail
 icon: Building
@@ -120,9 +115,9 @@ A: Yes. Retail businesses have specific needs around inventory accounting, sales
 A: Schedule a consultation through the contact page. A CPA will walk through your current situation, whether that's a real estate practice, a professional service firm, a video production company, or a retail business, and recommend which services actually fit your needs.
 
 <!-- block: cta-banner | variant: image-bg | image: westport-office-handshake-consultation.jpg | alt: "Accountant shaking hands with a client after a consultation meeting" | query: "business handshake consultation office meeting" -->
-## A conversation about your real estate, professional service, video production, or retail business starts here
+## A conversation about your real estate, professional service, medical practice, or retail business starts here
 
-You don't need a finished spreadsheet or a list of questions to reach out. Whether you're a real estate professional navigating 1031 exchanges, a professional service firm sorting out entity structure, a video production company managing multi-state tax questions, or a retailer dealing with inventory and seasonal cash flow, tell us what's going on and we'll tell you plainly what Abramson & Company can do about it. No sales pitch, no jargon, just a CPA who's ready to listen.
+You don't need a finished spreadsheet or a list of questions to reach out. Whether you're a real estate professional navigating 1031 exchanges, a professional service firm sorting out entity structure, a medical practice balancing payroll and overhead, or a retailer dealing with inventory and seasonal cash flow, tell us what's going on and we'll tell you plainly what Abramson & Company can do about it. No sales pitch, no jargon, just a CPA who's ready to listen.
 
 Schedule a consultation and find out what personalized, CPA-led support actually feels like.
 
