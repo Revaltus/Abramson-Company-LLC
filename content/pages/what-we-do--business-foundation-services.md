@@ -61,10 +61,10 @@ icon: Briefcase
 
 Consultants and attorneys need setups that match how they bill and plan to scale.
 
-### Video Production Companies
-icon: Video
+### Medical Practices
+icon: Stethoscope
 
-Project-based revenue, equipment, and contractors shape entity choice from day one.
+Ownership structure, staffing, and insurance billing shape the right entity and accounting setup from day one.
 
 ### Retail Businesses
 icon: Building2
