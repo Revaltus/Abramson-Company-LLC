@@ -1,5 +1,5 @@
 ---
-title: "Medical Practices | Abramson & Company LLC"
+title: "Reliable Advice From a Team Experienced in Serving Medical Practices"
 url: "/specialties/medical-practices"
 meta_title: "Accounting Services for Medical Practices | Westport CT"
 meta_description: "CPA-led accounting services for medical practices in Westport and Fairfield County: bookkeeping, payroll, tax, and advisory for one predictable monthly fee."
