@@ -70,6 +70,11 @@ icon: Briefcase
 
 Attorneys, consultants, marketing agencies, and other professional service businesses need entity structure and tax strategy that match how they bill and grow. [Learn more](/industries/professional-service-providers)
 
+### Medical Practices
+icon: Stethoscope
+
+Steady payroll, overhead, and financial planning handled by a CPA who understands how a practice runs, so you can focus on your patients. [Learn more](/industries/medical-practices)
+
 ### Video Production Companies
 icon: Sparkles
 
