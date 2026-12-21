@@ -33,7 +33,7 @@ Bringing everything together makes your practice easier to manage. Here, one CPA
 ### Bookkeeping
 icon: Receipt
 
-Transactions classified, expenses tracked, bills paid, and invoices sent, then rolled into reports you can actually read. Your books stay current, so you can make decisions with up-to-date information.
+Transactions classified, expenses tracked, and bills paid, then rolled into reports you can read. Your books stay current, so you can make decisions with up-to-date information.
 
 ### Payroll
 icon: Users
