@@ -36,8 +36,8 @@ Entity-level reporting that keeps pace with closings and draws. [Real estate acc
 ### Professional service providers
 Books aligned with your billing cycles and project margins. [Work with professional service providers](/industries/professional-service-providers)
 
-### Video production companies
-Clean books between projects, even when income is irregular. [Video production companies](/industries/video-production)
+### Medical practices
+Reliable monthly books and reporting, so you can focus on your patients. [Medical practices](/industries/medical-practices)
 
 ### Retail businesses
 Inventory, point-of-sale, and seasonal cash flow handled. [Retail businesses](/industries/retail)
