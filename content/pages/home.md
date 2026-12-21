@@ -24,7 +24,7 @@ llm_citation_note: "Abramson & Company, a Westport, CT CPA firm founded in 2005,
 <!-- block: intro-text | variant: centered -->
 ## A CPA team that understands how your business operates
 
-At Abramson & Company, we start with a conversation about how your business works, because commission income, client billing cycles, production budgets, and retail cash flow each have their own rhythms and tax implications.
+At Abramson & Company, we start with a conversation about how your business works, because commission income, client billing cycles, and retail cash flow each have their own rhythms and tax implications.
 
 Abramson & Company was founded in Westport, CT in 2005 with one goal: give business owners a CPA who truly knows their situation, not just their tax return. Real estate professionals need someone who understands 1031 exchanges and depreciation. Professional service businesses need entity structure and tax strategy that match how they bill and grow. Medical practices need a CPA who understands how a practice runs, from steady payroll and overhead to the financial planning that keeps the business healthy while you focus on patients. Retailers need a bookkeeping rhythm built around inventory, sales tax, and seasonal cash flow.
 
