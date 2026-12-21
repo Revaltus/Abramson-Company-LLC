@@ -66,8 +66,8 @@ Entity-level and property-level reporting for [real estate](/industries/real-est
 ### Retail
 Current numbers on cost of goods, inventory, and vendor terms for [retail](/industries/retail) owners.
 
-### Video Production
-Reporting built around project timelines and cost tracking.
+### Medical Practices
+Clear financial reporting, payroll coordination, and tax planning so you can focus on your patients.
 
 <!-- block: process-steps | variant: horizontal -->
 ## How we get started
