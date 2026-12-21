@@ -38,7 +38,7 @@ Transactions classified, expenses tracked, and bills paid, then rolled into repo
 ### Payroll
 icon: Users
 
-Payroll processing and payroll tax filings for clinical and front-office staff. That includes W-2 and 1099 processing, electronic pay access for employees and employers, and pension and garnishment remittance.
+Payroll processing and payroll tax filings for clinical and front-office staff. That includes W-2 and 1099 processing and electronic pay access for employees and employers
 
 ### Tax
 icon: FileCheck
